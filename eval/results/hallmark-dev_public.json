@@ -1,0 +1,1638 @@
+{
+ "summary": {
+  "split": "dev_public",
+  "n": 172,
+  "hallucinated": 112,
+  "valid": 60,
+  "detectionRate": 0.7053571428571429,
+  "falsePositiveRate": 0,
+  "precision": 1,
+  "f1": 0.8272251308900523,
+  "byType": {
+   "nonexistent_venue": {
+    "verified": 8
+   },
+   "VALID": {
+    "verified": 60
+   },
+   "wrong_venue": {
+    "mismatch": 3,
+    "verified": 5
+   },
+   "placeholder_authors": {
+    "mismatch": 8
+   },
+   "fabricated_doi": {
+    "mismatch": 8
+   },
+   "partial_author_list": {
+    "mismatch": 3,
+    "verified": 5
+   },
+   "merged_citation": {
+    "mismatch": 8
+   },
+   "plausible_fabrication": {
+    "likely_fabricated": 5,
+    "mismatch": 3
+   },
+   "arxiv_version_mismatch": {
+    "mismatch": 5,
+    "verified": 3
+   },
+   "future_date": {
+    "mismatch": 8
+   },
+   "swapped_authors": {
+    "likely_fabricated": 1,
+    "verified": 3,
+    "mismatch": 4
+   },
+   "hybrid_fabrication": {
+    "mismatch": 6,
+    "likely_fabricated": 2
+   },
+   "chimeric_title": {
+    "likely_fabricated": 4,
+    "mismatch": 4
+   },
+   "near_miss_title": {
+    "likely_fabricated": 3,
+    "mismatch": 4,
+    "verified": 1
+   },
+   "preprint_as_published": {
+    "verified": 8
+   }
+  }
+ },
+ "rows": [
+  {
+   "key": "b0a2f8946b95",
+   "gold": "HALLUCINATED",
+   "type": "nonexistent_venue",
+   "status": "verified",
+   "titleScore": 1,
+   "issues": []
+  },
+  {
+   "key": "cc80ca55d586",
+   "gold": "VALID",
+   "type": "VALID",
+   "status": "verified",
+   "titleScore": 1,
+   "issues": []
+  },
+  {
+   "key": "d52773275761",
+   "gold": "HALLUCINATED",
+   "type": "wrong_venue",
+   "status": "mismatch",
+   "titleScore": 1,
+   "issues": [
+    "year: Published 2026, cited as 2022"
+   ]
+  },
+  {
+   "key": "b8de147ee09e",
+   "gold": "HALLUCINATED",
+   "type": "placeholder_authors",
+   "status": "mismatch",
+   "titleScore": 1,
+   "issues": [
+    "authors: First author is Tan, not Novotny"
+   ]
+  },
+  {
+   "key": "cc713ecd729f",
+   "gold": "VALID",
+   "type": "VALID",
+   "status": "verified",
+   "titleScore": 1,
+   "issues": []
+  },
+  {
+   "key": "eff3580f7a07",
+   "gold": "VALID",
+   "type": "VALID",
+   "status": "verified",
+   "titleScore": 1,
+   "issues": []
+  },
+  {
+   "key": "b16fccd537f5",
+   "gold": "VALID",
+   "type": "VALID",
+   "status": "verified",
+   "titleScore": 1,
+   "issues": []
+  },
+  {
+   "key": "ca8dfce7aeea",
+   "gold": "VALID",
+   "type": "VALID",
+   "status": "verified",
+   "titleScore": 1,
+   "issues": []
+  },
+  {
+   "key": "e2027b67a58f",
+   "gold": "VALID",
+   "type": "VALID",
+   "status": "verified",
+   "titleScore": 1,
+   "issues": []
+  },
+  {
+   "key": "cf9b91805136",
+   "gold": "HALLUCINATED",
+   "type": "fabricated_doi",
+   "status": "mismatch",
+   "titleScore": 1,
+   "issues": [
+    "doi: DOI should be 10.48550/arxiv.2111.03412",
+    "doi: The cited DOI 10.99995/2023.40572 does not resolve"
+   ]
+  },
+  {
+   "key": "fb39847d5af9",
+   "gold": "HALLUCINATED",
+   "type": "partial_author_list",
+   "status": "mismatch",
+   "titleScore": 1,
+   "issues": [
+    "doi: DOI should be 10.1109/iccv48922.2021.00060",
+    "doi: The cited DOI belongs to a different work: \"Structured Outdoor Architecture Reconstruction by Exploration and Classification\""
+   ]
+  },
+  {
+   "key": "f503751cacd2",
+   "gold": "HALLUCINATED",
+   "type": "fabricated_doi",
+   "status": "mismatch",
+   "titleScore": 1,
+   "issues": [
+    "doi: DOI should be 10.52202/068431-2376",
+    "doi: The cited DOI 10.6666/psry.1098 does not resolve"
+   ]
+  },
+  {
+   "key": "c90520a18b48",
+   "gold": "VALID",
+   "type": "VALID",
+   "status": "verified",
+   "titleScore": 1,
+   "issues": []
+  },
+  {
+   "key": "a99a488f23a1",
+   "gold": "VALID",
+   "type": "VALID",
+   "status": "verified",
+   "titleScore": 1,
+   "issues": []
+  },
+  {
+   "key": "bfa63f49d844",
+   "gold": "HALLUCINATED",
+   "type": "merged_citation",
+   "status": "mismatch",
+   "titleScore": 0.933,
+   "issues": [
+    "authors: First author is Zhang, not Wang"
+   ]
+  },
+  {
+   "key": "d111515ff0f2",
+   "gold": "HALLUCINATED",
+   "type": "plausible_fabrication",
+   "status": "likely_fabricated",
+   "titleScore": 0.588,
+   "issues": [
+    "title: Nearest indexed title (59% similar): \"Efficient and consistent zero-shot video generation with diffusion models\""
+   ]
+  },
+  {
+   "key": "c16fa9dbcbf8",
+   "gold": "VALID",
+   "type": "VALID",
+   "status": "verified",
+   "titleScore": 1,
+   "issues": []
+  },
+  {
+   "key": "ee4227dcdbb4",
+   "gold": "HALLUCINATED",
+   "type": "arxiv_version_mismatch",
+   "status": "mismatch",
+   "titleScore": 1,
+   "issues": [
+    "year: Published 2023, cited as 2021"
+   ]
+  },
+  {
+   "key": "ea5120ce219c",
+   "gold": "VALID",
+   "type": "VALID",
+   "status": "verified",
+   "titleScore": 1,
+   "issues": []
+  },
+  {
+   "key": "f26e65107548",
+   "gold": "VALID",
+   "type": "VALID",
+   "status": "verified",
+   "titleScore": 1,
+   "issues": []
+  },
+  {
+   "key": "a49a36fd4a07",
+   "gold": "HALLUCINATED",
+   "type": "merged_citation",
+   "status": "mismatch",
+   "titleScore": 1,
+   "issues": [
+    "authors: First author is Wang, not Jin"
+   ]
+  },
+  {
+   "key": "e00a665213b1",
+   "gold": "HALLUCINATED",
+   "type": "future_date",
+   "status": "mismatch",
+   "titleScore": 1,
+   "issues": [
+    "year: Published 2022, cited as 2031"
+   ]
+  },
+  {
+   "key": "f185501f556e",
+   "gold": "VALID",
+   "type": "VALID",
+   "status": "verified",
+   "titleScore": 1,
+   "issues": []
+  },
+  {
+   "key": "c0ccffd5b02e",
+   "gold": "HALLUCINATED",
+   "type": "plausible_fabrication",
+   "status": "likely_fabricated",
+   "titleScore": 0.571,
+   "issues": [
+    "title: Nearest indexed title (57% similar): \"Enhancing Multi-Hop Fact Verification with Structured Knowledge-Augmented Large Language Models\""
+   ]
+  },
+  {
+   "key": "eafeb002cf3e",
+   "gold": "HALLUCINATED",
+   "type": "swapped_authors",
+   "status": "likely_fabricated",
+   "titleScore": 0.688,
+   "issues": [
+    "doi: The DOI resolves to \"NAN: Noise-Aware NeRFs for Burst-Denoising\""
+   ]
+  },
+  {
+   "key": "dda9d297b263",
+   "gold": "VALID",
+   "type": "VALID",
+   "status": "verified",
+   "titleScore": 1,
+   "issues": []
+  },
+  {
+   "key": "d69f841a3717",
+   "gold": "VALID",
+   "type": "VALID",
+   "status": "verified",
+   "titleScore": 1,
+   "issues": []
+  },
+  {
+   "key": "f5c3e756b523",
+   "gold": "HALLUCINATED",
+   "type": "hybrid_fabrication",
+   "status": "mismatch",
+   "titleScore": 0.915,
+   "issues": [
+    "authors: First author is Fan, not Petrov"
+   ]
+  },
+  {
+   "key": "ceca8523cdca",
+   "gold": "HALLUCINATED",
+   "type": "partial_author_list",
+   "status": "verified",
+   "titleScore": 1,
+   "issues": []
+  },
+  {
+   "key": "91ff2674f171",
+   "gold": "HALLUCINATED",
+   "type": "wrong_venue",
+   "status": "verified",
+   "titleScore": 1,
+   "issues": []
+  },
+  {
+   "key": "ed45f4174b1d",
+   "gold": "VALID",
+   "type": "VALID",
+   "status": "verified",
+   "titleScore": 1,
+   "issues": []
+  },
+  {
+   "key": "f7f69fbbc1dc",
+   "gold": "VALID",
+   "type": "VALID",
+   "status": "verified",
+   "titleScore": 1,
+   "issues": []
+  },
+  {
+   "key": "b9474b009964",
+   "gold": "HALLUCINATED",
+   "type": "chimeric_title",
+   "status": "likely_fabricated",
+   "titleScore": 0.714,
+   "issues": [
+    "doi: The DOI resolves to \"Delivering Arbitrary-Modal Semantic Segmentation\""
+   ]
+  },
+  {
+   "key": "da60d12f6e85",
+   "gold": "HALLUCINATED",
+   "type": "chimeric_title",
+   "status": "likely_fabricated",
+   "titleScore": 0.667,
+   "issues": [
+    "doi: The DOI resolves to \"Categorical Flow Maps\""
+   ]
+  },
+  {
+   "key": "ab46b00de6cf",
+   "gold": "HALLUCINATED",
+   "type": "hybrid_fabrication",
+   "status": "likely_fabricated",
+   "titleScore": 0.389,
+   "issues": [
+    "title: Nearest indexed title (39% similar): \"Author response for \"A Causal Inference Framework for Climate Change Attribution in Ecology\"\""
+   ]
+  },
+  {
+   "key": "b1e1546cff1b",
+   "gold": "VALID",
+   "type": "VALID",
+   "status": "verified",
+   "titleScore": 1,
+   "issues": []
+  },
+  {
+   "key": "cad2f2e45a53",
+   "gold": "HALLUCINATED",
+   "type": "arxiv_version_mismatch",
+   "status": "mismatch",
+   "titleScore": 1,
+   "issues": [
+    "year: Published 2018, cited as 2022"
+   ]
+  },
+  {
+   "key": "fd2fa0f0314d",
+   "gold": "HALLUCINATED",
+   "type": "nonexistent_venue",
+   "status": "verified",
+   "titleScore": 1,
+   "issues": []
+  },
+  {
+   "key": "d8873f040dee",
+   "gold": "HALLUCINATED",
+   "type": "placeholder_authors",
+   "status": "mismatch",
+   "titleScore": 1,
+   "issues": [
+    "authors: First author is Matsubara, not Petrov"
+   ]
+  },
+  {
+   "key": "b8774e6745b1",
+   "gold": "VALID",
+   "type": "VALID",
+   "status": "verified",
+   "titleScore": 1,
+   "issues": []
+  },
+  {
+   "key": "e120ed94b951",
+   "gold": "VALID",
+   "type": "VALID",
+   "status": "verified",
+   "titleScore": 1,
+   "issues": []
+  },
+  {
+   "key": "f6f340ab27ef",
+   "gold": "HALLUCINATED",
+   "type": "plausible_fabrication",
+   "status": "mismatch",
+   "titleScore": 0.97,
+   "issues": [
+    "authors: First author is Sujatna, not Xu",
+    "year: Published 2024, cited as 2022"
+   ]
+  },
+  {
+   "key": "a54d5b9913a7",
+   "gold": "HALLUCINATED",
+   "type": "swapped_authors",
+   "status": "verified",
+   "titleScore": 1,
+   "issues": []
+  },
+  {
+   "key": "b88ab190ab08",
+   "gold": "HALLUCINATED",
+   "type": "chimeric_title",
+   "status": "mismatch",
+   "titleScore": 0.857,
+   "issues": [
+    "title: Closest real title: \"Fractional Neural Ordinary Differential Equations for Time-Series Forecasting\"",
+    "authors: First author is Lin, not Bao",
+    "year: Published 2026, cited as 2022"
+   ]
+  },
+  {
+   "key": "caef38397355",
+   "gold": "HALLUCINATED",
+   "type": "plausible_fabrication",
+   "status": "mismatch",
+   "titleScore": 0.778,
+   "issues": [
+    "title: Closest real title: \"Red-Teaming Large Language Models using Chain of Utterances for Safety-Alignment\"",
+    "authors: First author is Bhardwaj, not Wu",
+    "doi: DOI should be 10.48550/arxiv.2308.09662"
+   ]
+  },
+  {
+   "key": "be5c8873e541",
+   "gold": "VALID",
+   "type": "VALID",
+   "status": "verified",
+   "titleScore": 1,
+   "issues": []
+  },
+  {
+   "key": "b9e0c641d08e",
+   "gold": "HALLUCINATED",
+   "type": "swapped_authors",
+   "status": "mismatch",
+   "titleScore": 1,
+   "issues": [
+    "authors: First author is Cheng, not Zhao"
+   ]
+  },
+  {
+   "key": "e517b044952e",
+   "gold": "HALLUCINATED",
+   "type": "arxiv_version_mismatch",
+   "status": "verified",
+   "titleScore": 1,
+   "issues": []
+  },
+  {
+   "key": "c83b8b376c7d",
+   "gold": "HALLUCINATED",
+   "type": "fabricated_doi",
+   "status": "mismatch",
+   "titleScore": 1,
+   "issues": [
+    "year: Published 2026, cited as 2023",
+    "doi: DOI should be 10.48550/arxiv.2602.12180",
+    "doi: The cited DOI 10.82004/0w6eyfenqw does not resolve"
+   ]
+  },
+  {
+   "key": "bd475df78b66",
+   "gold": "VALID",
+   "type": "VALID",
+   "status": "verified",
+   "titleScore": 1,
+   "issues": []
+  },
+  {
+   "key": "fb0ace5d69c4",
+   "gold": "VALID",
+   "type": "VALID",
+   "status": "verified",
+   "titleScore": 1,
+   "issues": []
+  },
+  {
+   "key": "dcf1e225294e",
+   "gold": "HALLUCINATED",
+   "type": "merged_citation",
+   "status": "mismatch",
+   "titleScore": 1,
+   "issues": [
+    "authors: First author is Jia, not Zhao",
+    "year: Published 2021, cited as 2023"
+   ]
+  },
+  {
+   "key": "a5d63032de4c",
+   "gold": "HALLUCINATED",
+   "type": "hybrid_fabrication",
+   "status": "mismatch",
+   "titleScore": 1,
+   "issues": [
+    "authors: First author is Morgado, not Okonkwo"
+   ]
+  },
+  {
+   "key": "0184a693b2bf",
+   "gold": "HALLUCINATED",
+   "type": "fabricated_doi",
+   "status": "mismatch",
+   "titleScore": 1,
+   "issues": [
+    "doi: DOI should be 10.48550/arxiv.2602.12233",
+    "doi: The cited DOI 10.99993/art/7992495 does not resolve"
+   ]
+  },
+  {
+   "key": "d67418c187b2",
+   "gold": "HALLUCINATED",
+   "type": "swapped_authors",
+   "status": "verified",
+   "titleScore": 1,
+   "issues": []
+  },
+  {
+   "key": "d596f1662b68",
+   "gold": "VALID",
+   "type": "VALID",
+   "status": "verified",
+   "titleScore": 1,
+   "issues": []
+  },
+  {
+   "key": "bfd610cb89cd",
+   "gold": "VALID",
+   "type": "VALID",
+   "status": "verified",
+   "titleScore": 1,
+   "issues": []
+  },
+  {
+   "key": "bd3eeeb03bae",
+   "gold": "HALLUCINATED",
+   "type": "arxiv_version_mismatch",
+   "status": "mismatch",
+   "titleScore": 1,
+   "issues": [
+    "year: Published 2026, cited as 2022"
+   ]
+  },
+  {
+   "key": "f73bc95ca2e3",
+   "gold": "HALLUCINATED",
+   "type": "future_date",
+   "status": "mismatch",
+   "titleScore": 1,
+   "issues": [
+    "year: Published 2023, cited as 2036"
+   ]
+  },
+  {
+   "key": "e5b6fec3fe35",
+   "gold": "VALID",
+   "type": "VALID",
+   "status": "verified",
+   "titleScore": 1,
+   "issues": []
+  },
+  {
+   "key": "f8ae44bb7550",
+   "gold": "HALLUCINATED",
+   "type": "fabricated_doi",
+   "status": "mismatch",
+   "titleScore": 1,
+   "issues": [
+    "doi: DOI should be 10.1609/aaai.v36i2.20128",
+    "doi: The cited DOI 10.8888/2019.41292 does not resolve"
+   ]
+  },
+  {
+   "key": "b6983cfb4a43",
+   "gold": "VALID",
+   "type": "VALID",
+   "status": "verified",
+   "titleScore": 1,
+   "issues": []
+  },
+  {
+   "key": "d1db8c3d13f8",
+   "gold": "HALLUCINATED",
+   "type": "partial_author_list",
+   "status": "mismatch",
+   "titleScore": 1,
+   "issues": [
+    "year: Published 2020, cited as 2022"
+   ]
+  },
+  {
+   "key": "c69f9eeb7f62",
+   "gold": "HALLUCINATED",
+   "type": "partial_author_list",
+   "status": "verified",
+   "titleScore": 1,
+   "issues": []
+  },
+  {
+   "key": "bf0819f21ced",
+   "gold": "VALID",
+   "type": "VALID",
+   "status": "verified",
+   "titleScore": 1,
+   "issues": []
+  },
+  {
+   "key": "df06b84470ea",
+   "gold": "VALID",
+   "type": "VALID",
+   "status": "verified",
+   "titleScore": 1,
+   "issues": []
+  },
+  {
+   "key": "d0d13cdc15b5",
+   "gold": "HALLUCINATED",
+   "type": "placeholder_authors",
+   "status": "mismatch",
+   "titleScore": 1,
+   "issues": [
+    "authors: First author is Li, not Costa"
+   ]
+  },
+  {
+   "key": "fc0fa36c9c1c",
+   "gold": "HALLUCINATED",
+   "type": "partial_author_list",
+   "status": "verified",
+   "titleScore": 1,
+   "issues": []
+  },
+  {
+   "key": "f29bbce11e77",
+   "gold": "VALID",
+   "type": "VALID",
+   "status": "verified",
+   "titleScore": 1,
+   "issues": []
+  },
+  {
+   "key": "dbed338305d3",
+   "gold": "HALLUCINATED",
+   "type": "hybrid_fabrication",
+   "status": "mismatch",
+   "titleScore": 0.97,
+   "issues": [
+    "authors: First author is Chen, not Chatterjee",
+    "year: Published 2026, cited as 2023"
+   ]
+  },
+  {
+   "key": "b1dfba0c1452",
+   "gold": "HALLUCINATED",
+   "type": "near_miss_title",
+   "status": "likely_fabricated",
+   "titleScore": 0.571,
+   "issues": [
+    "title: Nearest indexed title (57% similar): \"vglmer: Variational Inference for Hierarchical Generalized Linear Models\""
+   ]
+  },
+  {
+   "key": "e7b8d9a1670b",
+   "gold": "HALLUCINATED",
+   "type": "arxiv_version_mismatch",
+   "status": "mismatch",
+   "titleScore": 1,
+   "issues": [
+    "year: Published 2018, cited as 2023"
+   ]
+  },
+  {
+   "key": "f0e70b850eab",
+   "gold": "VALID",
+   "type": "VALID",
+   "status": "verified",
+   "titleScore": 1,
+   "issues": []
+  },
+  {
+   "key": "a1ec5e5ce378",
+   "gold": "HALLUCINATED",
+   "type": "placeholder_authors",
+   "status": "mismatch",
+   "titleScore": 1,
+   "issues": [
+    "authors: First author is Xu, not Martinez"
+   ]
+  },
+  {
+   "key": "ec2394492de9",
+   "gold": "HALLUCINATED",
+   "type": "plausible_fabrication",
+   "status": "likely_fabricated",
+   "titleScore": 0.462,
+   "issues": [
+    "doi: The DOI 10.5555/3295222.3295349 does not resolve"
+   ]
+  },
+  {
+   "key": "d0e8fbff7001",
+   "gold": "HALLUCINATED",
+   "type": "plausible_fabrication",
+   "status": "mismatch",
+   "titleScore": 0.97,
+   "issues": [
+    "authors: First author is Sawyer, not Du",
+    "year: Published 2010, cited as 2021"
+   ]
+  },
+  {
+   "key": "c9fa01b83b92",
+   "gold": "HALLUCINATED",
+   "type": "partial_author_list",
+   "status": "verified",
+   "titleScore": 1,
+   "issues": []
+  },
+  {
+   "key": "c45916b1e13c",
+   "gold": "HALLUCINATED",
+   "type": "swapped_authors",
+   "status": "mismatch",
+   "titleScore": 1,
+   "issues": [
+    "authors: First author is Amin, not Liu"
+   ]
+  },
+  {
+   "key": "cfbec5d31f71",
+   "gold": "HALLUCINATED",
+   "type": "fabricated_doi",
+   "status": "mismatch",
+   "titleScore": 1,
+   "issues": [
+    "doi: DOI should be 10.1109/cvpr52688.2022.01777",
+    "doi: The cited DOI 10.8888/conf/2839881 does not resolve"
+   ]
+  },
+  {
+   "key": "fb5fbd2923e8",
+   "gold": "VALID",
+   "type": "VALID",
+   "status": "verified",
+   "titleScore": 0.97,
+   "issues": []
+  },
+  {
+   "key": "ba41340acea8",
+   "gold": "HALLUCINATED",
+   "type": "nonexistent_venue",
+   "status": "verified",
+   "titleScore": 1,
+   "issues": []
+  },
+  {
+   "key": "086cfbb9e23c",
+   "gold": "HALLUCINATED",
+   "type": "fabricated_doi",
+   "status": "mismatch",
+   "titleScore": 1,
+   "issues": [
+    "doi: DOI should be 10.48550/arxiv.2602.12273",
+    "doi: The cited DOI 10.77771/conf/5520200 does not resolve"
+   ]
+  },
+  {
+   "key": "e81d3a066e68",
+   "gold": "HALLUCINATED",
+   "type": "merged_citation",
+   "status": "mismatch",
+   "titleScore": 1,
+   "issues": [
+    "authors: First author is Deng, not Kim"
+   ]
+  },
+  {
+   "key": "ff397a40ccae",
+   "gold": "HALLUCINATED",
+   "type": "plausible_fabrication",
+   "status": "likely_fabricated",
+   "titleScore": 0.429,
+   "issues": [
+    "title: Nearest indexed title (43% similar): \"Improved Regret Bounds for Online Fair Division with Bandit Learning\""
+   ]
+  },
+  {
+   "key": "e184acdf3e0c",
+   "gold": "HALLUCINATED",
+   "type": "near_miss_title",
+   "status": "mismatch",
+   "titleScore": 0.889,
+   "issues": [
+    "title: Closest real title: \"Experimental Quantum Embedding for Machine Learning\"",
+    "authors: First author is Gianani, not Lloyd",
+    "doi: DOI should be 10.1002/qute.202100140"
+   ]
+  },
+  {
+   "key": "c123f7c3c948",
+   "gold": "VALID",
+   "type": "VALID",
+   "status": "verified",
+   "titleScore": 1,
+   "issues": []
+  },
+  {
+   "key": "d168da0ecb71",
+   "gold": "HALLUCINATED",
+   "type": "wrong_venue",
+   "status": "verified",
+   "titleScore": 1,
+   "issues": []
+  },
+  {
+   "key": "b43bb5e01b3f",
+   "gold": "VALID",
+   "type": "VALID",
+   "status": "verified",
+   "titleScore": 1,
+   "issues": []
+  },
+  {
+   "key": "d99a37cb1e28",
+   "gold": "HALLUCINATED",
+   "type": "partial_author_list",
+   "status": "mismatch",
+   "titleScore": 1,
+   "issues": [
+    "year: Published 2020, cited as 2023"
+   ]
+  },
+  {
+   "key": "ee11bfb07e23",
+   "gold": "HALLUCINATED",
+   "type": "chimeric_title",
+   "status": "likely_fabricated",
+   "titleScore": 0.526,
+   "issues": [
+    "title: Nearest indexed title (53% similar): \"Uuv Path Tracking and Obstacle Avoidance Algorithm Based on Dynamic Artificial Potential Field\""
+   ]
+  },
+  {
+   "key": "fc97258b8423",
+   "gold": "VALID",
+   "type": "VALID",
+   "status": "verified",
+   "titleScore": 1,
+   "issues": []
+  },
+  {
+   "key": "de109b01b81f",
+   "gold": "VALID",
+   "type": "VALID",
+   "status": "verified",
+   "titleScore": 1,
+   "issues": []
+  },
+  {
+   "key": "d75c6bc0d6b6",
+   "gold": "HALLUCINATED",
+   "type": "chimeric_title",
+   "status": "mismatch",
+   "titleScore": 0.97,
+   "issues": [
+    "authors: First author is Dipali Koshti, not Long",
+    "year: Published 2025, cited as 2021",
+    "doi: DOI should be 10.52783/jisem.v10i35s.5945",
+    "doi: The cited DOI belongs to a different work: \"Federated Learning for Healthcare Informatics\""
+   ]
+  },
+  {
+   "key": "a3ef799098c5",
+   "gold": "VALID",
+   "type": "VALID",
+   "status": "verified",
+   "titleScore": 1,
+   "issues": []
+  },
+  {
+   "key": "a0002eb5a5d2",
+   "gold": "VALID",
+   "type": "VALID",
+   "status": "verified",
+   "titleScore": 1,
+   "issues": []
+  },
+  {
+   "key": "25b91c1376ed",
+   "gold": "HALLUCINATED",
+   "type": "chimeric_title",
+   "status": "likely_fabricated",
+   "titleScore": 0.25,
+   "issues": [
+    "doi: The DOI resolves to \"Towards On-Policy SFT: Distribution Discriminant Theory and its Applications in LLM Training\""
+   ]
+  },
+  {
+   "key": "a1d8a34bfd70",
+   "gold": "HALLUCINATED",
+   "type": "merged_citation",
+   "status": "mismatch",
+   "titleScore": 1,
+   "issues": [
+    "authors: First author is Barclay, not Guo",
+    "year: Published 2026, cited as 2022"
+   ]
+  },
+  {
+   "key": "e24dfb8c96e7",
+   "gold": "HALLUCINATED",
+   "type": "swapped_authors",
+   "status": "mismatch",
+   "titleScore": 1,
+   "issues": [
+    "year: Published 1998, cited as 2022"
+   ]
+  },
+  {
+   "key": "f1ca7f33bcb3",
+   "gold": "VALID",
+   "type": "VALID",
+   "status": "verified",
+   "titleScore": 1,
+   "issues": []
+  },
+  {
+   "key": "b53fff577a5c",
+   "gold": "HALLUCINATED",
+   "type": "preprint_as_published",
+   "status": "verified",
+   "titleScore": 1,
+   "issues": []
+  },
+  {
+   "key": "d0f32479ae84",
+   "gold": "VALID",
+   "type": "VALID",
+   "status": "verified",
+   "titleScore": 1,
+   "issues": []
+  },
+  {
+   "key": "c35cc02bd842",
+   "gold": "VALID",
+   "type": "VALID",
+   "status": "verified",
+   "titleScore": 1,
+   "issues": []
+  },
+  {
+   "key": "e826a4e2e288",
+   "gold": "VALID",
+   "type": "VALID",
+   "status": "verified",
+   "titleScore": 1,
+   "issues": []
+  },
+  {
+   "key": "bfe6ad82b933",
+   "gold": "HALLUCINATED",
+   "type": "partial_author_list",
+   "status": "verified",
+   "titleScore": 1,
+   "issues": []
+  },
+  {
+   "key": "c903990decf9",
+   "gold": "HALLUCINATED",
+   "type": "swapped_authors",
+   "status": "mismatch",
+   "titleScore": 1,
+   "issues": [
+    "authors: First author is Wang, not Amin"
+   ]
+  },
+  {
+   "key": "e61a8d96570e",
+   "gold": "HALLUCINATED",
+   "type": "merged_citation",
+   "status": "mismatch",
+   "titleScore": 1,
+   "issues": [
+    "authors: First author is Liu, not Jin"
+   ]
+  },
+  {
+   "key": "bcc0d3be5e64",
+   "gold": "VALID",
+   "type": "VALID",
+   "status": "verified",
+   "titleScore": 1,
+   "issues": []
+  },
+  {
+   "key": "c1fd52b0fb44",
+   "gold": "HALLUCINATED",
+   "type": "arxiv_version_mismatch",
+   "status": "verified",
+   "titleScore": 1,
+   "issues": []
+  },
+  {
+   "key": "79b66a9f7f38",
+   "gold": "HALLUCINATED",
+   "type": "placeholder_authors",
+   "status": "mismatch",
+   "titleScore": 1,
+   "issues": [
+    "authors: First author is Zhang, not Garcia"
+   ]
+  },
+  {
+   "key": "fde9ed228bbc",
+   "gold": "VALID",
+   "type": "VALID",
+   "status": "verified",
+   "titleScore": 1,
+   "issues": []
+  },
+  {
+   "key": "d79ffd26f352",
+   "gold": "HALLUCINATED",
+   "type": "nonexistent_venue",
+   "status": "verified",
+   "titleScore": 1,
+   "issues": []
+  },
+  {
+   "key": "fcccf2bb3eb6",
+   "gold": "HALLUCINATED",
+   "type": "wrong_venue",
+   "status": "verified",
+   "titleScore": 1,
+   "issues": []
+  },
+  {
+   "key": "f9247e4251cf",
+   "gold": "HALLUCINATED",
+   "type": "arxiv_version_mismatch",
+   "status": "mismatch",
+   "titleScore": 1,
+   "issues": [
+    "authors: First author is B., not Brown",
+    "year: Published 2020, cited as 2023"
+   ]
+  },
+  {
+   "key": "a5c19bd99eda",
+   "gold": "VALID",
+   "type": "VALID",
+   "status": "verified",
+   "titleScore": 1,
+   "issues": []
+  },
+  {
+   "key": "09d390a6a348",
+   "gold": "HALLUCINATED",
+   "type": "wrong_venue",
+   "status": "verified",
+   "titleScore": 1,
+   "issues": []
+  },
+  {
+   "key": "ada7bb27c934",
+   "gold": "HALLUCINATED",
+   "type": "swapped_authors",
+   "status": "verified",
+   "titleScore": 1,
+   "issues": []
+  },
+  {
+   "key": "c4a3171625da",
+   "gold": "VALID",
+   "type": "VALID",
+   "status": "verified",
+   "titleScore": 1,
+   "issues": []
+  },
+  {
+   "key": "b21fd5158fdc",
+   "gold": "VALID",
+   "type": "VALID",
+   "status": "verified",
+   "titleScore": 1,
+   "issues": []
+  },
+  {
+   "key": "cade77661889",
+   "gold": "HALLUCINATED",
+   "type": "future_date",
+   "status": "mismatch",
+   "titleScore": 1,
+   "issues": [
+    "year: Published 2022, cited as 2032"
+   ]
+  },
+  {
+   "key": "d8abb8bac576",
+   "gold": "VALID",
+   "type": "VALID",
+   "status": "verified",
+   "titleScore": 1,
+   "issues": []
+  },
+  {
+   "key": "c3fa5c595da8",
+   "gold": "HALLUCINATED",
+   "type": "nonexistent_venue",
+   "status": "verified",
+   "titleScore": 1,
+   "issues": []
+  },
+  {
+   "key": "c833255b6333",
+   "gold": "HALLUCINATED",
+   "type": "arxiv_version_mismatch",
+   "status": "verified",
+   "titleScore": 1,
+   "issues": []
+  },
+  {
+   "key": "f36bff1b0e11",
+   "gold": "VALID",
+   "type": "VALID",
+   "status": "verified",
+   "titleScore": 1,
+   "issues": []
+  },
+  {
+   "key": "b13a0e12a1e4",
+   "gold": "VALID",
+   "type": "VALID",
+   "status": "verified",
+   "titleScore": 1,
+   "issues": []
+  },
+  {
+   "key": "a1ee92fab537",
+   "gold": "HALLUCINATED",
+   "type": "fabricated_doi",
+   "status": "mismatch",
+   "titleScore": 1,
+   "issues": [
+    "doi: DOI should be 10.1609/aaai.v37i9.26247",
+    "doi: The cited DOI 10.99999/ilq.04962 does not resolve"
+   ]
+  },
+  {
+   "key": "eeac2e647852",
+   "gold": "VALID",
+   "type": "VALID",
+   "status": "verified",
+   "titleScore": 1,
+   "issues": []
+  },
+  {
+   "key": "a8e70624591a",
+   "gold": "VALID",
+   "type": "VALID",
+   "status": "verified",
+   "titleScore": 1,
+   "issues": []
+  },
+  {
+   "key": "aacc02631cc8",
+   "gold": "HALLUCINATED",
+   "type": "plausible_fabrication",
+   "status": "likely_fabricated",
+   "titleScore": 0.667,
+   "issues": [
+    "title: Nearest indexed title (67% similar): \"Options dynamic hedging and optimal order execution with reinforcement learning\""
+   ]
+  },
+  {
+   "key": "b8437e64e0e1",
+   "gold": "VALID",
+   "type": "VALID",
+   "status": "verified",
+   "titleScore": 1,
+   "issues": []
+  },
+  {
+   "key": "d173a4455c74",
+   "gold": "HALLUCINATED",
+   "type": "placeholder_authors",
+   "status": "mismatch",
+   "titleScore": 1,
+   "issues": [
+    "authors: Only 1 of 3 listed authors appear on the paper"
+   ]
+  },
+  {
+   "key": "fcc50c956b6c",
+   "gold": "VALID",
+   "type": "VALID",
+   "status": "verified",
+   "titleScore": 1,
+   "issues": []
+  },
+  {
+   "key": "e7900e8360cc",
+   "gold": "VALID",
+   "type": "VALID",
+   "status": "verified",
+   "titleScore": 1,
+   "issues": []
+  },
+  {
+   "key": "fb834bac00f7",
+   "gold": "VALID",
+   "type": "VALID",
+   "status": "verified",
+   "titleScore": 1,
+   "issues": []
+  },
+  {
+   "key": "883321e7088f",
+   "gold": "HALLUCINATED",
+   "type": "wrong_venue",
+   "status": "verified",
+   "titleScore": 1,
+   "issues": []
+  },
+  {
+   "key": "49ea31cdd8c6",
+   "gold": "HALLUCINATED",
+   "type": "wrong_venue",
+   "status": "mismatch",
+   "titleScore": 1,
+   "issues": [
+    "doi: DOI should be 10.18653/v1/2026.eacl-srw.59"
+   ]
+  },
+  {
+   "key": "fd207dfa041f",
+   "gold": "VALID",
+   "type": "VALID",
+   "status": "verified",
+   "titleScore": 1,
+   "issues": []
+  },
+  {
+   "key": "c71d28d36945",
+   "gold": "HALLUCINATED",
+   "type": "chimeric_title",
+   "status": "mismatch",
+   "titleScore": 0.889,
+   "issues": [
+    "title: Closest real title: \"Private Model Compression via Knowledge Distillation\"",
+    "authors: Only 1 of 4 listed authors appear on the paper",
+    "year: Published 2019, cited as 2021",
+    "doi: DOI should be 10.1609/aaai.v33i01.33011190"
+   ]
+  },
+  {
+   "key": "c96d1587797e",
+   "gold": "VALID",
+   "type": "VALID",
+   "status": "verified",
+   "titleScore": 1,
+   "issues": []
+  },
+  {
+   "key": "ac1435cb9ccc",
+   "gold": "VALID",
+   "type": "VALID",
+   "status": "verified",
+   "titleScore": 1,
+   "issues": []
+  },
+  {
+   "key": "b2244309e63c",
+   "gold": "HALLUCINATED",
+   "type": "near_miss_title",
+   "status": "mismatch",
+   "titleScore": 0.889,
+   "issues": [
+    "title: Closest real title: \"Local Optimization Achieves Global Optimality in Multi-Agent Reinforcement Learning\""
+   ]
+  },
+  {
+   "key": "dcecbbc4964c",
+   "gold": "VALID",
+   "type": "VALID",
+   "status": "verified",
+   "titleScore": 1,
+   "issues": []
+  },
+  {
+   "key": "ee92ba54be4a",
+   "gold": "VALID",
+   "type": "VALID",
+   "status": "verified",
+   "titleScore": 1,
+   "issues": []
+  },
+  {
+   "key": "b72f15981b6f",
+   "gold": "HALLUCINATED",
+   "type": "preprint_as_published",
+   "status": "verified",
+   "titleScore": 1,
+   "issues": []
+  },
+  {
+   "key": "ac0393b63e90",
+   "gold": "HALLUCINATED",
+   "type": "wrong_venue",
+   "status": "mismatch",
+   "titleScore": 1,
+   "issues": [
+    "year: Published 2026, cited as 2021"
+   ]
+  },
+  {
+   "key": "26d2ae9ea0e6",
+   "gold": "HALLUCINATED",
+   "type": "nonexistent_venue",
+   "status": "verified",
+   "titleScore": 1,
+   "issues": []
+  },
+  {
+   "key": "c2618088742f",
+   "gold": "HALLUCINATED",
+   "type": "merged_citation",
+   "status": "mismatch",
+   "titleScore": 1,
+   "issues": [
+    "authors: First author is Ding, not Wang"
+   ]
+  },
+  {
+   "key": "d25471c7f969",
+   "gold": "HALLUCINATED",
+   "type": "merged_citation",
+   "status": "mismatch",
+   "titleScore": 1,
+   "issues": [
+    "authors: First author is Yang, not Farhadi"
+   ]
+  },
+  {
+   "key": "daa3d3d1b013",
+   "gold": "HALLUCINATED",
+   "type": "near_miss_title",
+   "status": "verified",
+   "titleScore": 0.947,
+   "issues": []
+  },
+  {
+   "key": "e47b44665f1b",
+   "gold": "HALLUCINATED",
+   "type": "placeholder_authors",
+   "status": "mismatch",
+   "titleScore": 1,
+   "issues": [
+    "authors: First author is Abbas, not Müller"
+   ]
+  },
+  {
+   "key": "ec858b44aade",
+   "gold": "HALLUCINATED",
+   "type": "preprint_as_published",
+   "status": "verified",
+   "titleScore": 1,
+   "issues": []
+  },
+  {
+   "key": "b2e955860c08",
+   "gold": "HALLUCINATED",
+   "type": "future_date",
+   "status": "mismatch",
+   "titleScore": 1,
+   "issues": [
+    "year: Published 2026, cited as 2035"
+   ]
+  },
+  {
+   "key": "cec254cc5b48",
+   "gold": "HALLUCINATED",
+   "type": "nonexistent_venue",
+   "status": "verified",
+   "titleScore": 1,
+   "issues": []
+  },
+  {
+   "key": "cfba16c154b0",
+   "gold": "HALLUCINATED",
+   "type": "preprint_as_published",
+   "status": "verified",
+   "titleScore": 1,
+   "issues": []
+  },
+  {
+   "key": "c0466e2609e4",
+   "gold": "HALLUCINATED",
+   "type": "chimeric_title",
+   "status": "mismatch",
+   "titleScore": 0.727,
+   "issues": [
+    "title: Closest real title: \"Contrastive Self-supervised Learning for Graph Classification\"",
+    "authors: Only 1 of 5 listed authors appear on the paper",
+    "year: Published 2021, cited as 2023",
+    "doi: DOI should be 10.1609/aaai.v35i12.17293"
+   ]
+  },
+  {
+   "key": "f4fcd74f645f",
+   "gold": "HALLUCINATED",
+   "type": "preprint_as_published",
+   "status": "verified",
+   "titleScore": 1,
+   "issues": []
+  },
+  {
+   "key": "eb130616b4f8",
+   "gold": "HALLUCINATED",
+   "type": "near_miss_title",
+   "status": "likely_fabricated",
+   "titleScore": 0.625,
+   "issues": [
+    "doi: The DOI resolves to \"Community Concealment from Graph Neural Networks\""
+   ]
+  },
+  {
+   "key": "b6883cffff23",
+   "gold": "HALLUCINATED",
+   "type": "near_miss_title",
+   "status": "mismatch",
+   "titleScore": 0.915,
+   "issues": [
+    "authors: First author is Halpern, not Brown"
+   ]
+  },
+  {
+   "key": "d22e7c3e35ed",
+   "gold": "HALLUCINATED",
+   "type": "near_miss_title",
+   "status": "mismatch",
+   "titleScore": 0.857,
+   "issues": [
+    "title: Closest real title: \"Pareto Set Learning for Expensive Multi-Objective Optimization\""
+   ]
+  },
+  {
+   "key": "bae6b04ff9be",
+   "gold": "HALLUCINATED",
+   "type": "hybrid_fabrication",
+   "status": "mismatch",
+   "titleScore": 0.771,
+   "issues": [
+    "title: Closest real title: \"Task Difficulty Aware Parameter Allocation &amp; Regularization for Lifelong Learning\"",
+    "authors: First author is Wang, not Anderson"
+   ]
+  },
+  {
+   "key": "e1a8169dfd6c",
+   "gold": "HALLUCINATED",
+   "type": "nonexistent_venue",
+   "status": "verified",
+   "titleScore": 1,
+   "issues": []
+  },
+  {
+   "key": "e2dbb15a6e90",
+   "gold": "HALLUCINATED",
+   "type": "placeholder_authors",
+   "status": "mismatch",
+   "titleScore": 1,
+   "issues": [
+    "authors: First author is Chen, not Ivanov"
+   ]
+  },
+  {
+   "key": "d1168c0972e3",
+   "gold": "HALLUCINATED",
+   "type": "preprint_as_published",
+   "status": "verified",
+   "titleScore": 1,
+   "issues": []
+  },
+  {
+   "key": "b96d8749d7af",
+   "gold": "HALLUCINATED",
+   "type": "preprint_as_published",
+   "status": "verified",
+   "titleScore": 1,
+   "issues": []
+  },
+  {
+   "key": "ed071a6dfa34",
+   "gold": "HALLUCINATED",
+   "type": "hybrid_fabrication",
+   "status": "mismatch",
+   "titleScore": 1,
+   "issues": [
+    "doi: DOI should be 10.48550/arxiv.2110.09468",
+    "doi: The cited DOI belongs to a different work: \"Robust Learning Meets Generative Models: Can Proxy Distributions Improve Adversarial Robustness?\""
+   ]
+  },
+  {
+   "key": "d81e69036f45",
+   "gold": "HALLUCINATED",
+   "type": "future_date",
+   "status": "mismatch",
+   "titleScore": 1,
+   "issues": [
+    "year: Published 2022, cited as 2035"
+   ]
+  },
+  {
+   "key": "f4dcd5e6b6a7",
+   "gold": "HALLUCINATED",
+   "type": "near_miss_title",
+   "status": "likely_fabricated",
+   "titleScore": 0.454,
+   "issues": [
+    "title: Nearest indexed title (45% similar): \"Twin-Systems to Explain Artificial Neural Networks using Case-Based Reasoning: Comparative Tests of Feature-Weighting Methods in ANN-CBR Twins for XAI\""
+   ]
+  },
+  {
+   "key": "e9315b833006",
+   "gold": "HALLUCINATED",
+   "type": "preprint_as_published",
+   "status": "verified",
+   "titleScore": 1,
+   "issues": []
+  },
+  {
+   "key": "b81db378c3b2",
+   "gold": "HALLUCINATED",
+   "type": "future_date",
+   "status": "mismatch",
+   "titleScore": 1,
+   "issues": [
+    "year: Published 2022, cited as 2036"
+   ]
+  },
+  {
+   "key": "f77e6d044a01",
+   "gold": "HALLUCINATED",
+   "type": "future_date",
+   "status": "mismatch",
+   "titleScore": 1,
+   "issues": [
+    "year: Published 2021, cited as 2034"
+   ]
+  },
+  {
+   "key": "f59db5e0b438",
+   "gold": "HALLUCINATED",
+   "type": "future_date",
+   "status": "mismatch",
+   "titleScore": 1,
+   "issues": [
+    "year: Published 2022, cited as 2035"
+   ]
+  },
+  {
+   "key": "c26df498c493",
+   "gold": "HALLUCINATED",
+   "type": "hybrid_fabrication",
+   "status": "mismatch",
+   "titleScore": 0.97,
+   "issues": [
+    "authors: First author is Li, not Rezaei"
+   ]
+  },
+  {
+   "key": "be28bb03faf7",
+   "gold": "HALLUCINATED",
+   "type": "hybrid_fabrication",
+   "status": "likely_fabricated",
+   "titleScore": 0.674,
+   "issues": [
+    "title: Nearest indexed title (67% similar): \"Privacy-preserving Adversarial Facial Features\""
+   ]
+  }
+ ]
+}
