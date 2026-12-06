@@ -1,6 +1,7 @@
 // Citation-support evaluation on SciFact dev through the app's own checkSupport().
 // Data is downloaded, not redistributed: https://github.com/allenai/scifact
-// Usage: node eval/scifact.ts  (downloads to eval/data/scifact/ on first run)
+// Usage: node eval/scifact.ts [split=dev] [maxClaims=all]  (downloads to eval/data/scifact/ on first run)
+// dev was used to choose the model and thresholds; the first train claims serve as a held-out check.
 import { execFileSync } from 'node:child_process';
 import fs from 'node:fs';
 import { loadModels } from '../src/core/hf-models.ts';
@@ -18,7 +19,8 @@ interface Claim { id: number; claim: string; cited_doc_ids: number[]; evidence?:
 interface Doc { doc_id: number; title: string; abstract: string[] }
 const read = <T>(f: string): T[] => fs.readFileSync(`${dir}data/${f}`, 'utf8').trim().split('\n').map((l) => JSON.parse(l) as T);
 const corpus = new Map(read<Doc>('corpus.jsonl').map((d) => [d.doc_id, d]));
-const claims = read<Claim>('claims_dev.jsonl');
+const [split = 'dev', maxClaims] = process.argv.slice(2);
+const claims = read<Claim>(`claims_${split}.jsonl`).slice(0, maxClaims ? Number(maxClaims) : undefined);
 const docIds = [...corpus.keys()];
 
 // Gold: SUPPORT / CONTRADICT / NOINFO for cited abstracts, plus one randomly swapped abstract per claim (wrong paper).
@@ -63,4 +65,4 @@ const summary = {
   msPerPair: Math.round(ms / rows.length),
 };
 console.log(JSON.stringify(summary, null, 1));
-fs.writeFileSync(new URL('./results/scifact-dev.json', import.meta.url), JSON.stringify({ summary, rows }, null, 1));
+fs.writeFileSync(new URL(`./results/scifact-${split}${maxClaims ? `-${maxClaims}` : ''}.json`, import.meta.url), JSON.stringify({ summary, rows }, null, 1));

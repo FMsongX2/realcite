@@ -1,0 +1,439 @@
+{
+ "summary": {
+  "claims": 30,
+  "withVerifiedReplacement": 14,
+  "rate": 0.4666666666666667,
+  "openalexRemaining": 590
+ },
+ "rows": [
+  {
+   "claim": "1,000 genomes project enables mapping of genetic sequence variation consisting of rare variants with larger penetrance effects than common variants.",
+   "query": "genomes project enables mapping genetic sequence variation consisting rare variants",
+   "verified": []
+  },
+  {
+   "claim": "1/2000 in UK have abnormal PrP positivity.",
+   "query": "have abnormal prp positivity",
+   "verified": []
+  },
+  {
+   "claim": "ADAR1 binds to Dicer to cleave pre-miRNA.",
+   "query": "adar1 binds dicer cleave pre mirna",
+   "verified": [
+    {
+     "title": "Antagonistic and stimulative roles of ADAR1 in RNA silencing",
+     "doi": "10.4161/rna.25947",
+     "score": 0.773,
+     "evidence": "ADAR1 in the Dicer complex promotes pre-miRNA cleavage by Dicer and facilitates loading of miRNA onto RNA-induced silencing complexes, giving rise to an unsuspected stimulative function of ADAR1 on miRNA processing and RNAi mechanisms. ADAR1 differentiates its functions in RNA editing and RNAi by formation of either ADAR1-ADAR1 homodimer or Dicer-ADAR1 heterodimer complexes."
+    }
+   ]
+  },
+  {
+   "claim": "AIRE is expressed in some skin tumors.",
+   "query": "aire expressed some skin tumors",
+   "verified": []
+  },
+  {
+   "claim": "ALDH1 expression is associated with poorer prognosis in breast cancer.",
+   "query": "aldh1 expression associated poorer prognosis breast cancer",
+   "verified": [
+    {
+     "title": "ALDH1 Expression and Vasculogenic Mimicry Are Positively Associated with Poor Prognosis in Patients with Breast Cancer",
+     "doi": "10.1159/000493227",
+     "score": 0.99,
+     "evidence": "Both ALDH1 expression and VM were negatively related to the status of the estrogen receptor and progesterone receptor and were statistically increased in triple-negative breast cancer. Patients with ALDH1 expression or VM displayed poorer disease-free survival (DFS) and overall survival (OS) than ALDH1-negative or VM-negative patients, with the worst OS and DFS observed in ALDH1/VM-double-positive patients."
+    },
+    {
+     "title": "Abstract P2-06-12: The expression of aldehyde dehydrogenase1 in cytoplasm or stroma of breast cancer is associated with clinical prognosis",
+     "doi": "10.1158/1538-7445.sabcs14-p2-06-12",
+     "score": 0.985,
+     "evidence": "Background: Previous studies have shown that ALDH1 expression in breast tumor cells was associated with poor prognosis. Whether tumor microenvironment affect prognosis of breast cancer patients is unknown by far."
+    },
+    {
+     "title": "Association of aldehyde dehydrogenase 1 expression and biologically aggressive features in breast cancer",
+     "doi": "10.4149/neo_2014_045",
+     "score": 0.969,
+     "evidence": "Several studies have reported that ALDH1 expression is associated with poor prognosis in breast cancer. We aimed, therefore, to determine the prognostic value of ALDH1 expression and its association with several biomarkers in breast cancer tissue using immunohistochemistry."
+    },
+    {
+     "title": "Effect of ALDH1 on prognosis and chemoresistance by breast cancer subtype",
+     "score": 0.856,
+     "evidence": "cancers had significantly shorter disease-free survival (P \\ 0001) and overall survival (P = 0.044). ALDH1 expression significantly affected prognosis of luminal types, but not TNBC and HER2-enriched types."
+    },
+    {
+     "title": "Evaluation of ALDH1 expression in ipsilateral breast cancer recurrence",
+     "doi": "10.3892/ol.2016.5538",
+     "score": 0.787,
+     "evidence": "IBTRs that expressed ALDH1 and Ki-67 had a poorer prognosis and this expression pattern was significantly associated with DFS (P=0.0073). The percentages of ALDH1 positive expression in each tissue subtype were as follows: Luminal A, 20%; luminal B, 24%; human epidermal growth factor 2 (HER2), 35%; triple-negative, 21%."
+    }
+   ]
+  },
+  {
+   "claim": "APOE4 expression in iPSC-derived neurons increases AlphaBeta production and tau phosphorylation causing GABA neuron degeneration.",
+   "query": "apoe4 expression ipsc derived neurons increases alphabeta production tau phosphorylation",
+   "verified": []
+  },
+  {
+   "claim": "Activation of PPM1D suppresses p53 function.",
+   "query": "activation ppm1d suppresses p53 function",
+   "verified": [
+    {
+     "title": "Gain-of-function mutations of PPM1D/Wip1 impair the p53-dependent G1 checkpoint",
+     "doi": "10.1083/jcb.201210031",
+     "score": 0.993,
+     "evidence": "The DNA damage response (DDR) pathway and its core component tumor suppressor p53 block cell cycle progression after genotoxic stress and represent an intrinsic barrier preventing cancer development. The serine/threonine phosphatase PPM1D/Wip1 inactivates p53 and promotes termination of the DDR pathway."
+    },
+    {
+     "title": "PPM1D suppresses p53-dependent transactivation and cell death by inhibiting the Integrated Stress Response",
+     "doi": "10.1038/s41467-022-35089-5",
+     "score": 0.988,
+     "evidence": "Pharmacological induction of eIF2α phosphorylation synergizes with MDM2 inhibition to induce cell death and halt tumor growth in mice. These results demonstrate that PPM1D inhibits both the p53 network and the integrated stress response controlled by eIF2α-ATF4, with clear therapeutic implications."
+    },
+    {
+     "title": "The role of the PPM1D gene in tumor pathogenesis",
+     "doi": "10.18097/pbmcr1495",
+     "score": 0.978,
+     "evidence": "Amplification, overexpression, or mutations of the PPM1D gene have a significant impact on cell responses to stress factors and genetic instability as well as impairments of processes of double-strand break repair, nucleotide excision repair, base excision repair, cell cycle, and apoptosis. PPM1D dephosphorylates and thus inactivates p53, proteins that respond to DNA strand integrity damage, cell cycle checkpoint proteins, and apoptotic proteins."
+    },
+    {
+     "title": "PPM1D dephosphorylates Chk1 and p53 and abrogates cell cycle checkpoints",
+     "doi": "10.1101/gad.1291305",
+     "score": 0.94,
+     "evidence": "The ATM (ataxia-telangiectasia mutated) and ATR (ataxia-telangiectasia and Rad3-related) kinases respond to DNA damage by phosphorylating cellular target proteins that activate DNA repair pathways and cell cycle checkpoints in order to maintain genomic integrity. Here we show that the oncogenic p53-induced serine/threonine phosphatase, PPM1D (or Wip1), dephosphorylates two ATM/ATR targets, Chk1 and p53."
+    },
+    {
+     "title": "Truncated PPM1D impairs stem cell response to genotoxic stress and promotes growth of APC-deficient tumors in the mouse colon",
+     "doi": "10.1038/s41419-019-2057-4",
+     "score": 0.891,
+     "evidence": "Next, we developed a mouse model by introducing a truncating mutation in the PPM1D locus and tested contribution of the oncogenic PPM1DT allele to colon tumorigenesis. We found that p53 pathway was suppressed in colon stem cells harboring PPM1DT resulting in proliferation advantage under genotoxic stress condition."
+    },
+    {
+     "title": "The role of PPM1D in cancer and advances in studies of its inhibitors",
+     "doi": "10.1016/j.biopha.2020.109956",
+     "score": 0.872,
+     "evidence": "Among them, the serine/threonine phosphatase PPM1D, also referred to as wild-type p53-induced phosphatase 1 (Wip1) or protein phosphatase 2C delta (PP2Cδ), is emerging as an important oncoprotein due to its negative regulation on a number of crucial cancer suppressor pathways. Initially identified as a p53-regulated gene, PPM1D has been afterwards found amplified and more recently mutated in many human cancers such as breast cancer."
+    }
+   ]
+  },
+  {
+   "claim": "All hematopoietic stem cells segregate their chromosomes randomly.",
+   "query": "all hematopoietic stem cells segregate their chromosomes randomly",
+   "verified": []
+  },
+  {
+   "claim": "Angiotensin converting enzyme inhibitors are associated with increased risk for functional renal insufficiency.",
+   "query": "angiotensin converting enzyme inhibitors associated increased risk functional renal insufficiency",
+   "verified": [
+    {
+     "title": "Long-term follow-up of acute renal failure caused by angiotensin converting enzyme inhibitors",
+     "doi": "10.1016/s0895-7061(98)00117-4",
+     "score": 0.93,
+     "evidence": "In both groups, after resolution of ARF, plasma creatinine concentration returned to baseline level and the course of renal function was not significantly worsened. In conclusion, ARF associated with ACE inhibitors is likely to occur in many patients without renal artery stenosis after unexpected dehydration, especially in older patients with congestive heart failure."
+    },
+    {
+     "title": "Resistive index as a predictor of renal progression in patients with moderate renal dysfunction regardless of angiotensin converting enzyme inhibitor or angiotensin receptor antagonist medication",
+     "doi": "10.23876/j.krcp.2017.36.1.58",
+     "score": 0.925,
+     "evidence": "BACKGROUND: Previous studies have shown that a higher resistive index (RI) on renal duplex ultrasonography was related with renal progression and acute kidney injury, especially in patients with chronic kidney disease (CKD) using an angiotensin converting enzyme inhibitor (ACEI) or angiotensin receptor antagonist (ARB). We evaluated whether a RI value is a predictive factor for renal progression regardless of ACEI or ARB medication in patients with moderate renal dysfunction."
+    }
+   ]
+  },
+  {
+   "claim": "Antibiotic induced alterations in the gut microbiome reduce resistance against Clostridium difficile",
+   "query": "antibiotic induced alterations gut microbiome reduce resistance against clostridium difficile",
+   "verified": [
+    {
+     "title": "Colonization Resistance of the Gut Microbiota against Clostridium difficile",
+     "doi": "10.3390/antibiotics4030337",
+     "score": 0.999,
+     "evidence": "Antibiotics strongly disrupt the human gut microbiota, which in consequence loses its colonization resistance capacity, allowing infection by opportunistic pathogens such as Clostridium difficile. This bacterium is the main cause of antibiotic-associated diarrhea and a current problem in developed countries, since its incidence and severity have increased during the last years."
+    },
+    {
+     "title": "Clostridium difficile and the microbiota",
+     "doi": "10.1172/jci72336",
+     "score": 0.998,
+     "evidence": "Both human and animal models have demonstrated the importance of the gut microbiota's capability of providing colonization resistance against C. difficile. Risk factors for disease development include antibiotic use, which disrupts the gut microbiota, leading to the loss of colonization resistance and subsequent CDI."
+    },
+    {
+     "title": "Interactions Between the Gastrointestinal Microbiome and Clostridium difficile",
+     "doi": "10.1146/annurev-micro-091014-104115",
+     "score": 0.998,
+     "evidence": "Antibiotics have significant and long-lasting effects on the intestinal microbiota and consequently reduce colonization resistance against pathogens, including Clostridium difficile. By altering the community structure of the gut microbiome, antibiotics alter the intestinal metabolome, which includes both host- and microbe-derived metabolites."
+    },
+    {
+     "title": "Impact of antibiotics on the human microbiome and consequences for host health",
+     "doi": "10.1002/mbo3.1260",
+     "score": 0.994,
+     "evidence": "It is well established that the gut microbiota plays an important role in host health and is perturbed by several factors including antibiotics. Antibiotic-induced changes in microbial composition can have a negative impact on host health including reduced microbial diversity, changes in functional attributes of the microbiota, formation, and selection of antibiotic-resistant strains making hosts more susceptible to infection with pathogens such as Clostridioides difficile."
+    },
+    {
+     "title": "Effects of β-Lactam Antibiotics and Fluoroquinolones on Human Gut Microbiota in Relation to Clostridium difficile Associated Diarrhea",
+     "doi": "10.1371/journal.pone.0089417",
+     "score": 0.982,
+     "evidence": "Severe alterations of the gut microbiome with loss of resistance to colonization against C. difficile are thought to be the major trigger, but there is no clear concept of how C. difficile infection evolves and which microbiological factors are involved. We sequenced 16S rRNA amplicons generated from DNA and RNA/cDNA of fecal samples from three groups of individuals by FLX technology: (i) healthy controls (no antibiotic therapy); (ii) individuals receiving antibiotic therapy (Ampicillin/Sulbactam, cephalosporins, and fluoroquinolones with subsequent development of C. difficile infection or (iii) individuals receiving antibiotic therapy without C. difficile infection."
+    }
+   ]
+  },
+  {
+   "claim": "Antiretroviral therapy reduces rates of tuberculosis across a broad range of CD4 strata.",
+   "query": "antiretroviral therapy reduces rates tuberculosis across broad range cd4 strata",
+   "verified": [
+    {
+     "title": "The effect of tuberculosis treatment at the time of combination antiretroviral therapy (cART) initiation on response to cART among HIV-infected individuals",
+     "doi": "10.17615/bsa7-ag52",
+     "score": 0.814,
+     "evidence": "Among 199 children initiating cART (median age 2.1 years), TB treatment was not associated with time to virologic suppression (adjusted hazard ratio [aHR] 1.36 [0.94-1.96]) or virologic rebound (23% vs. 24%, aHR 1.53 [0.71-3.30]). Those receiving TB treatment had lower median CD4 cell percentage (CD4%) until 12 months, but similar median increases in CD4% as children not receiving TB treatment over 24 months of follow-up."
+    }
+   ]
+  },
+  {
+   "claim": "Articles published in open access format are more likely to be cited than traditional journals.",
+   "query": "articles published open access format more likely cited than traditional",
+   "verified": [
+    {
+     "title": "Will Open Access Get Me Cited? An Analysis of the Efficacy of Open Access Publishing in Political Science",
+     "doi": "10.1017/s1049096514001668",
+     "score": 0.996,
+     "evidence": "Our primary hypothesis is that OA articles will be cited at higher rates than articles that are toll access (TA), which means available only to paying customers. We test this hypothesis by analyzing the mean citation rates of OA and TA articles from eight top-ranked political science journals."
+    },
+    {
+     "title": "Open access research outputs receive more diverse citations",
+     "doi": "10.1007/s11192-023-04894-0",
+     "score": 0.911,
+     "evidence": "Open access through disciplinary or institutional repositories showed a stronger effect than open access via publisher platforms. This study adds a new perspective to our understanding of how citations can be used to explore the effects of open access."
+    },
+    {
+     "title": "Altmetrics and Open Access",
+     "doi": "10.18452/20766",
+     "score": 0.883,
+     "evidence": "Furthermore, articles by publishers with higher percentages of open access content gained higher Altmetric Attention Scores than articles distributed by those with medium or low percentages. In a future study additional databases could be included as well as data from years to come."
+    }
+   ]
+  },
+  {
+   "claim": "Assembly of invadopodia is triggered by focal generation of phosphatidylinositol-3,4-biphosphate and the activation of the nonreceptor tyrosine kinase Src.",
+   "query": "assembly invadopodia triggered focal generation phosphatidylinositol biphosphate activation nonreceptor tyrosine",
+   "verified": []
+  },
+  {
+   "claim": "Asymptomatic visual impairment screening in elderly populations does not lead to improved vision.",
+   "query": "asymptomatic visual impairment screening elderly populations does not lead improved",
+   "verified": [
+    {
+     "title": "Screening for Impaired Visual Acuity in Older Adults: Updated Evidence Report and Systematic Review for the US Preventive Services Task Force",
+     "doi": "10.1001/jama.2022.6381",
+     "score": 0.984,
+     "evidence": "Conclusions and Relevance: This review found that effective treatments are available for common causes of impaired visual acuity in older adults. However, direct evidence found no significant association between vision screening vs no screening in primary care and improved visual outcomes."
+    },
+    {
+     "title": "Screening for Impaired Visual Acuity in Older Adults: Updated Evidence Report and Systematic Review for the US Preventive Services Task Force",
+     "doi": "10.1001/jama.2016.0783",
+     "score": 0.969,
+     "evidence": "CONCLUSIONS AND RELEVANCE: Screening can identify persons with impaired visual acuity, and effective treatments are available for common causes of impaired visual acuity, such as uncorrected refractive error, cataracts, and dry or wet AMD. However, direct evidence found no significant difference between vision screening in older adults in primary care settings vs no screening for improving visual acuity or other clinical outcomes."
+    },
+    {
+     "title": "Frailty and Visual Impairment in Elderly Individuals: Improving Outcomes and Modulating Cognitive Decline Through Collaborative Care Between Geriatricians and Ophthalmologists",
+     "doi": "10.3390/diseases12110273",
+     "score": 0.821,
+     "evidence": "Additionally, subjective cognitive decline (SCD) is common in older adults with vision loss and may precede clinical dementia. This sense of declining cognitive ability can worsen anxiety and depression, further contributing to frailty."
+    }
+   ]
+  },
+  {
+   "claim": "Auditory entrainment is strengthened when people see congruent visual and auditory information.",
+   "query": "auditory entrainment strengthened when people see congruent visual information",
+   "verified": [
+    {
+     "title": "Multi-Level Audio-Visual Interactions in Speech and Language Perception",
+     "score": 0.995,
+     "evidence": "When visual information is concordant with auditory information, it provides an advantage that is measurable in behavioral response times and evoked auditory fields (Chapter 3) and in increased entrainment to multisensory periodic stimuli reflected by steady-state responses (Chapter 4). When the audio-visual information is incongruent, the combination can often, but not always, combine to form a third, non-physically present percept (known as the McGurk effect)."
+    },
+    {
+     "title": "Musicians have enhanced subcortical auditory and audiovisual processing of speech and music",
+     "doi": "10.1073/pnas.0701498104",
+     "score": 0.984,
+     "evidence": "Phase-locking to stimulus periodicity, which likely underlies perception of pitch, was enhanced in musicians and strongly correlated with length of musical practice. In addition, viewing videos of speech (lip-reading) and music (instrument being played) enhanced temporal and frequency encoding in the auditory brainstem, particularly in musicians."
+    },
+    {
+     "title": "More than meets the eye : Processing of visual and auditory information in the sensory cortex",
+     "score": 0.892,
+     "evidence": "When we see a cup fall and break on the floor, the image of the cup breaking and the sound of breaking pottery is bound together into a single sensory experience. This integration happens automatically and seemingly without any effort on our part."
+    },
+    {
+     "title": "Synchronization with audio and visual stimuli: Exploring multisensory integration and the role of spatio-temporal information",
+     "score": 0.787,
+     "evidence": "The aim of this thesis was to establish the role of spatial and temporal information in the control of rhythmic actions. Study 1 revealed that the presence of spatial information significantly improved synchronization with a continuous visual stimulus."
+    }
+   ]
+  },
+  {
+   "claim": "Autologous transplantation of mesenchymal stem cells causes fewer opportunistic infections than induction therapy with anti-interleukin-2 receptor antibodies.",
+   "query": "autologous transplantation mesenchymal stem cells causes fewer opportunistic infections than",
+   "verified": []
+  },
+  {
+   "claim": "Autologous transplantation of mesenchymal stem cells has lower rates of rejection than induction therapy with anti-interleukin-2 receptor antibodies.",
+   "query": "autologous transplantation mesenchymal stem cells has lower rates rejection than",
+   "verified": []
+  },
+  {
+   "claim": "Autophagy declines in aged organisms.",
+   "query": "autophagy declines aged organisms",
+   "verified": [
+    {
+     "title": "Autophagy-related proteins: Potential diagnostic and prognostic biomarkers of aging-related diseases",
+     "doi": "10.1016/j.arr.2023.101967",
+     "score": 0.996,
+     "evidence": "Autophagy is generally considered as a pro-survival mechanism, although its deregulation has been linked to non-apoptotic cell death. Autophagy efficiency declines with age, thus contributing to many different pathophysiological conditions, such as cancer, cardiomyopathy, diabetes, liver disease, autoimmune diseases, infections, and neurodegeneration."
+    },
+    {
+     "title": "Autophagy and Aging: Roles in Skeletal Muscle, Eye, Brain and Hepatic Tissue",
+     "doi": "10.3389/fcell.2021.752962",
+     "score": 0.994,
+     "evidence": "Indeed, autophagic activity declines with age and enhanced autophagy may prevent the progression of many age-related diseases and prolong life span. All tissues experience changes during aging, while the role of autophagy in different tissues varies."
+    },
+    {
+     "title": "Molecular Mechanisms of Autophagy Decline during Aging",
+     "doi": "10.3390/cells13161364",
+     "score": 0.993,
+     "evidence": "Macroautophagy (hereafter autophagy) is a cellular recycling process that degrades cytoplasmic components, such as protein aggregates and mitochondria, and is associated with longevity and health in multiple organisms. While mounting evidence supports that autophagy declines with age, the underlying molecular mechanisms remain unclear."
+    },
+    {
+     "title": "Autophagy - An Emerging Anti-Aging Mechanism?",
+     "doi": "10.4172/2161-0681.s4-006",
+     "score": 0.993,
+     "evidence": "The cell's capacity for autophagic degradation also declines with age, and this in itself may contribute to the aging process. Studies in model organisms ranging from yeast to mice have shown that single-gene mutations can extend lifespan in an evolutionarily conserved fashion, and provide evidence that the aging process can be modulated."
+    },
+    {
+     "title": "The crosstalking between aging and autophagy",
+     "score": 0.98,
+     "evidence": "Recent studies from model organisms demonstrate that there is close relationship between aging and autophagy. Normal aging and phathological aging are often associated with a reduced autophagic potential."
+    },
+    {
+     "title": "Autophagy in stem cell aging",
+     "doi": "10.1111/acel.12655",
+     "score": 0.978,
+     "evidence": "In particular, two independent studies in muscle and hematopoietic stem cells demonstrate the relevance of the autophagy impairment for stem cell exhaustion and aging. In this review, we summarize the main results of these works, which helped to elucidate the impact of autophagy in stem cell activity as well as in age-associated diseases."
+    }
+   ]
+  },
+  {
+   "claim": "Bariatric surgery has a positive impact on mental health.",
+   "query": "bariatric surgery has positive impact mental health",
+   "verified": [
+    {
+     "title": "The Impact of Bariatric Surgery on Psychological Health",
+     "doi": "10.1155/2013/837989",
+     "score": 0.993,
+     "evidence": "A review of the literature identified a trend suggesting improvements in psychological health after bariatric surgery. Majority of mental health gain is likely attributed to weight loss and resultant gains in body image, self-esteem, and self-concept; however, other important factors contributing to postoperative mental health include a patient's sense of taking control of his/her life and support from health care staff."
+    }
+   ]
+  },
+  {
+   "claim": "Birth-weight is positively associated with breast cancer.",
+   "query": "birth weight positively associated breast cancer",
+   "verified": [
+    {
+     "title": "Birth weight as a predictor of breast cancer: a case–control study in Norway",
+     "doi": "10.1038/sj.bjc.6600011",
+     "score": 0.992,
+     "evidence": "Based on conditional logistic regression analysis, breast cancer risk was positively associated with birth weight and with birth length (P for trend=0.02). Birth weights in the highest quartile (3730 g or more) were associated with 40% higher risk (odds ratio, 1.4, 95% confidence interval, 1.1-1.9) of breast cancer compared to birth weights in the lowest quartile (less than 3090 g)."
+    },
+    {
+     "title": "Birth weight and risk of breast cancer in a cohort of 106,504 women",
+     "doi": "10.1002/ijc.11481",
+     "score": 0.989,
+     "evidence": "Birth weight is positively associated with risk of breast cancer, indicating that prenatal factors are important in the etiology of breast cancer."
+    },
+    {
+     "title": "Birth weight is associated with postmenopausal breast cancer risk in Swedish women",
+     "doi": "10.1038/sj.bjc.6602203",
+     "score": 0.982,
+     "evidence": "The results from this study suggest that higher birth weight is a risk factor for postmenopausal breast cancer (OR 1.06, CI 1.00-1.12, per 100 g), independent of selected early-life and adult factors."
+    },
+    {
+     "title": "Birth weight and breast cancer risk",
+     "doi": "10.1038/sj.bjc.6603122",
+     "score": 0.966,
+     "evidence": "Exploring whether the positive association between birth weight and breast cancer risk differs by other breast cancer risk factors may help inform speculation about biological mechanism. In these data, high birth weight was associated with breast cancer risk in younger and in more educated women, but was not associated overall."
+    }
+   ]
+  },
+  {
+   "claim": "CHEK2 is not associated with breast cancer.",
+   "query": "chek2 not associated breast cancer",
+   "verified": []
+  },
+  {
+   "claim": "CX3CR1 on the Th2 cells promotes T cell survival",
+   "query": "cx3cr1 th2 cells promotes cell survival",
+   "verified": [
+    {
+     "title": "CX3CR1 is required for airway inflammation by promoting T helper cell survival and maintenance in inflamed lung",
+     "doi": "10.1186/1479-5876-9-s2-p3",
+     "score": 0.976,
+     "evidence": "Transfer of wild-type CD4-positive T cells into CX3CR1-deficient mice restored the cardinal features of asthma, and CX3CR1-blocking reagents prevented airway inflammation in CX3CR1-deficient recipients injected with wild-type Th2 cells. We found that CX3CR1 signaling promoted Th2 survival in the inflamed lungs, and injection of B cell leukemia/lymphoma-2 protein (BCl-2)-transduced CX3CR1-deficient Th2 cells into CX3CR1-deficient mice restored asthma."
+    },
+    {
+     "title": "CX3CL1 (fractalkine) and its receptor CX3CR1 regulate atopic dermatitis by controlling effector T cell retention in inflamed skin",
+     "doi": "10.1084/jem.20121350",
+     "score": 0.834,
+     "evidence": "CX3CR1 deficiency affected neither antigen presentation nor T cell proliferation in vivo upon skin sensitization, but CX3CR1 expression by both Th2 and Th1 cells was required to induce AD. Surprisingly, unlike in allergic asthma, where CX3CL1 and CX3CR1 regulate the pathology by controlling effector CD4(+) T cell survival within inflamed tissues, adoptive transfer experiments established CX3CR1 as a key regulator of CD4(+) T cell retention in inflamed skin, indicating a new function for this chemokine receptor."
+    }
+   ]
+  },
+  {
+   "claim": "CX3CR1 on the Th2 cells promotes airway inflammation.",
+   "query": "cx3cr1 th2 cells promotes airway inflammation",
+   "verified": []
+  },
+  {
+   "claim": "Carriers of the alcohol aldehyde dehydrogenase deficiency mutation drink less that non-carries.",
+   "query": "carriers alcohol aldehyde dehydrogenase deficiency mutation drink less that non",
+   "verified": []
+  },
+  {
+   "claim": "Cell autonomous sex determination in somatic cells occurs in Passeriformes.",
+   "query": "cell autonomous sex determination somatic cells occurs passeriformes",
+   "verified": []
+  },
+  {
+   "claim": "Cellular aging closely links to an older appearance.",
+   "query": "cellular aging closely links older appearance",
+   "verified": []
+  },
+  {
+   "claim": "Chenodeosycholic acid treatment increases whole-body energy expenditure.",
+   "query": "chenodeosycholic acid treatment increases whole body energy expenditure",
+   "verified": []
+  },
+  {
+   "claim": "Chronic aerobic exercise alters endothelial function, improving vasodilating mechanisms mediated by NO.",
+   "query": "chronic aerobic exercise alters endothelial function improving vasodilating mechanisms mediated",
+   "verified": []
+  },
+  {
+   "claim": "Combining phosphatidylinositide 3-kinase and MEK 1/2 inhibitors is effective at treating KRAS mutant tumors.",
+   "query": "combining phosphatidylinositide kinase mek inhibitors effective treating kras mutant tumors",
+   "verified": [
+    {
+     "title": "Combined inhibition of MEK and Aurora A kinase in KRAS/PIK3CA double-mutant colorectal cancer models",
+     "doi": "10.3389/fphar.2015.00120",
+     "score": 0.898,
+     "evidence": "Increased synergistic activity of the drug combination was identified in colorectal cancer cell lines with concomitant KRAS and PIK3CA mutations. Anti-proliferative effects were observed upon treatment of these double-mutant cell lines with the drug combination, and tumor growth inhibition was observed in double-mutant human tumor xenografts, though effects were variable within this subset."
+    },
+    {
+     "title": "Overcoming Adaptive Resistance to KRAS and MEK Inhibitors by Co-targeting mTORC1/2 Complexes in Pancreatic Cancer",
+     "doi": "10.1016/j.xcrm.2020.100131",
+     "score": 0.884,
+     "evidence": "Although inhibition of mTORC1/2 results in a compensatory increase in ERK phosphorylation, combinatorial treatment of PDAC cells with either KRAS (G12C) or MEK inhibitors, together with mTORC1/2 inhibitors, results in synergistic cytotoxicity and cell death reflected by inhibition of pERK and pRictor/pAKT and of downstream regulators of protein synthesis and cell survival."
+    }
+   ]
+  },
+  {
+   "claim": "Commelina yellow mottle virus' (ComYMV) genome consists of 7489 baise pairs.",
+   "query": "commelina yellow mottle virus comymv genome consists baise pairs",
+   "verified": []
+  }
+ ]
+}

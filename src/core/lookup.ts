@@ -12,6 +12,7 @@ export interface Work {
   doi?: string;
   url: string;
   abstract?: string;
+  abstractSource?: string; // where the abstract text came from
   type?: string;
   citedBy?: number;
 }
@@ -68,6 +69,7 @@ export function fromOpenAlex(w: OpenAlexWork): Work {
     doi,
     url: doi ? `https://doi.org/${doi}` : w.id,
     abstract: rebuildAbstract(w.abstract_inverted_index),
+    abstractSource: w.abstract_inverted_index ? 'OpenAlex' : undefined,
     type: w.type ?? undefined,
     citedBy: w.cited_by_count,
   };
@@ -144,4 +146,37 @@ export async function searchOpenAlex(net: Net, query: string, perPage = 15): Pro
     `https://api.openalex.org/works?search=${encodeURIComponent(query)}&per-page=${perPage}&filter=has_abstract:true&select=${OA_SELECT}`,
   );
   return (res?.results ?? []).map(fromOpenAlex);
+}
+
+interface EuropePmcSearch {
+  resultList?: { result?: { abstractText?: string; title?: string }[] };
+}
+
+function stripTags(s: string): string {
+  return s.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim();
+}
+
+/**
+ * Many publishers withhold abstracts from OpenAlex. Fill the gap from Europe PMC (life sciences),
+ * Crossref (publisher-deposited JATS) and Semantic Scholar, in that order. Returns the work unchanged if none has one.
+ */
+export async function withAbstract(net: Net, w: Work): Promise<Work> {
+  if (w.abstract || !w.doi) return w;
+  const epmc = await net.json<EuropePmcSearch>(
+    `https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=${encodeURIComponent(`DOI:"${w.doi}"`)}&resultType=core&format=json&pageSize=1`,
+  );
+  const ep = epmc?.resultList?.result?.[0]?.abstractText;
+  if (ep && ep.length > 40) return { ...w, abstract: stripTags(ep), abstractSource: 'Europe PMC' };
+  const cr = await net.json<{ message: { abstract?: string } }>(`https://api.crossref.org/works/${encodeURIComponent(w.doi)}`);
+  const ca = cr?.message.abstract;
+  if (ca && ca.length > 40) return { ...w, abstract: stripTags(ca).replace(/^abstract\s*/i, ''), abstractSource: 'Crossref' };
+  try {
+    const s2 = await net.json<{ abstract?: string | null }>(
+      `https://api.semanticscholar.org/graph/v1/paper/DOI:${encodeURIComponent(w.doi)}?fields=abstract`,
+    );
+    if (s2?.abstract && s2.abstract.length > 40) return { ...w, abstract: s2.abstract, abstractSource: 'Semantic Scholar' };
+  } catch {
+    /* rate limited: leave without abstract */
+  }
+  return w;
 }

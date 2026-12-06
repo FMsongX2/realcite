@@ -49,12 +49,19 @@ function sameFamily(a: string, b: string): boolean {
   return a === b || (a.length >= 4 && b.length >= 4 && (a.includes(b) || b.includes(a)));
 }
 
-function authorIssues(entry: RefEntry, w: Work): Issue[] {
+function authorIssues(entry: RefEntry, w: Work, versions: Work[]): Issue[] {
   if (!entry.authors.length || !w.authors.length) return [];
   const real = w.authors.map(familyKey).filter(Boolean);
+  // Index records differ (and are sometimes truncated); an author on any version of the paper counts.
+  const known = versions.flatMap((v) => v.authors.map(familyKey)).filter(Boolean);
   const given = entry.authors.map(familyKey).filter((a) => a && !/^(etal|others)$/.test(a));
   if (!given.length) return [];
-  const missing = entry.authors.filter((_, i) => given[i] && !real.some((r) => sameFamily(given[i], r)));
+  // Versions that disagree on author count signal an incomplete record: then do not blame authors beyond the longest list.
+  const lengths = new Set(versions.map((v) => v.authors.length).filter((n) => n > 0));
+  const longest = Math.max(...lengths, real.length);
+  const missing = entry.authors.filter(
+    (_, i) => given[i] && (lengths.size < 2 || i < longest) && !known.some((r) => sameFamily(given[i], r)),
+  );
   if (!real.slice(0, 2).some((r) => sameFamily(given[0], r)))
     return [{ field: 'authors', message: `First author is ${w.authors[0]}, not ${entry.authors[0]}` }];
   if (missing.length)
@@ -64,13 +71,28 @@ function authorIssues(entry: RefEntry, w: Work): Issue[] {
   return [];
 }
 
-function fieldIssues(entry: RefEntry, w: Work): Issue[] {
-  const issues = authorIssues(entry, w);
-  if (entry.year && w.year && Math.abs(entry.year - w.year) > 1)
-    issues.push({ field: 'year', message: `Published ${w.year}, cited as ${entry.year}` });
-  if (entry.year && entry.year > new Date().getFullYear())
-    issues.push({ field: 'year', message: `Cited year ${entry.year} is in the future` });
-  if (entry.doi && w.doi && entry.doi !== w.doi && !w.doi.startsWith('10.48550/'))
+function isPreprint(w: Work): boolean {
+  return (!!w.venue && isPreprintVenue(w.venue)) || !!w.doi?.startsWith('10.48550/') || w.type === 'posted-content' || w.type === 'preprint';
+}
+
+/**
+ * Field comparison against the chosen record. `versions` are all indexed records with the same title;
+ * `doiConfirmed` means the cited DOI itself resolves to this title (an alternate but valid DOI).
+ */
+function fieldIssues(entry: RefEntry, w: Work, versions: Work[] = [w], doiConfirmed = false): Issue[] {
+  const issues = authorIssues(entry, w, versions);
+  const cited = entry.year;
+  const yearOk =
+    !cited ||
+    versions.some((v) => !v.year || Math.abs(cited - v.year) <= 1) ||
+    // Only a preprint was found: the journal or proceedings version usually appears later.
+    (versions.every(isPreprint) &&
+      !isPreprintVenue(entry.venue ?? 'arxiv') &&
+      versions.some((v) => v.year !== undefined && v.year < cited && cited - v.year <= 4));
+  if (!yearOk) issues.push({ field: 'year', message: `Published ${w.year}, cited as ${cited}` });
+  if (cited && cited > new Date().getFullYear())
+    issues.push({ field: 'year', message: `Cited year ${cited} is in the future` });
+  if (entry.doi && w.doi && entry.doi !== w.doi && !doiConfirmed && !w.doi.startsWith('10.48550/'))
     issues.push({ field: 'doi', message: `DOI should be ${w.doi}` });
   return issues;
 }
@@ -128,9 +150,11 @@ export async function checkExistence(net: Net, entry: RefEntry): Promise<Existen
   if (best && best.s >= THRESHOLDS.titleSame) {
     const versions = scored.filter((x) => x.s >= THRESHOLDS.titleSame).map((x) => x.w);
     // Prefer the version whose authors and year agree with the citation, so field checks are fair.
+    const doiConfirmed = !!(entry.doi && doiRecord && entry.title && titleSimilarity(entry.title, doiRecord.title) >= THRESHOLDS.titleSame);
     const match =
-      versions.map((w) => ({ w, n: fieldIssues(entry, w).length })).sort((a, b) => a.n - b.n)[0]?.w ?? best.w;
-    const issues = fieldIssues(entry, match);
+      versions.map((w) => ({ w, n: fieldIssues(entry, w, versions, doiConfirmed).length })).sort((a, b) => a.n - b.n)[0]?.w ??
+      best.w;
+    const issues = fieldIssues(entry, match, versions, doiConfirmed);
     const venue = await venueIssue(net, entry, versions);
     if (venue) issues.push(venue);
     if (doiPointsElsewhere)

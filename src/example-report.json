@@ -1,0 +1,484 @@
+{
+ "refs": [
+  {
+   "entry": {
+    "index": 0,
+    "raw": "Diekelmann, S., & Born, J. (2010). The memory function of sleep. Nature Reviews Neuroscience, 11(2), 114-126. https://doi.org/10.1038/nrn2762",
+    "doi": "10.1038/nrn2762",
+    "authors": [
+     "Diekelmann",
+     "Born"
+    ],
+    "etAl": false,
+    "year": 2010,
+    "title": "The memory function of sleep",
+    "venue": "Nature Reviews Neuroscience"
+   },
+   "existence": {
+    "status": "verified",
+    "match": {
+     "source": "openalex",
+     "title": "The memory function of sleep",
+     "authors": [
+      "Diekelmann",
+      "Born"
+     ],
+     "year": 2010,
+     "venue": "Nature reviews. Neuroscience",
+     "doi": "10.1038/nrn2762",
+     "url": "https://doi.org/10.1038/nrn2762",
+     "type": "review",
+     "citedBy": 4782
+    },
+    "titleScore": 1,
+    "issues": [],
+    "reason": "Title, authors and year match an indexed record."
+   }
+  },
+  {
+   "entry": {
+    "index": 1,
+    "raw": "Hershner, S. D., & Chervin, R. D. (2014). Causes and consequences of sleepiness among college students. Nature and Science of Sleep, 6, 73-84.",
+    "authors": [
+     "Hershner",
+     "Chervin"
+    ],
+    "etAl": false,
+    "year": 2014,
+    "title": "Causes and consequences of sleepiness among college students",
+    "venue": "Nature and Science of Sleep"
+   },
+   "existence": {
+    "status": "verified",
+    "match": {
+     "source": "crossref",
+     "title": "Causes and consequences of sleepiness among college students",
+     "authors": [
+      "Hershner",
+      "Chervin"
+     ],
+     "year": 2014,
+     "venue": "Nature and Science of Sleep",
+     "doi": "10.2147/nss.s62907",
+     "url": "https://doi.org/10.2147/nss.s62907",
+     "type": "journal-article"
+    },
+    "titleScore": 1,
+    "issues": [],
+    "reason": "Title, authors and year match an indexed record."
+   }
+  },
+  {
+   "entry": {
+    "index": 2,
+    "raw": "Thompson, R., & Nguyen, L. (2021). Bedtime screen light and next-day alertness in undergraduates: A randomized controlled trial. Journal of Sleep and Learning, 12(3), 45-61. https://doi.org/10.1016/j.jsl.2021.03.004",
+    "doi": "10.1016/j.jsl.2021.03.004",
+    "authors": [
+     "Thompson",
+     "Nguyen"
+    ],
+    "etAl": false,
+    "year": 2021,
+    "title": "Bedtime screen light and next-day alertness in undergraduates: A randomized controlled trial",
+    "venue": "Journal of Sleep and Learning"
+   },
+   "existence": {
+    "status": "likely_fabricated",
+    "titleScore": 0.4444444444444445,
+    "issues": [
+     {
+      "field": "doi",
+      "message": "The DOI 10.1016/j.jsl.2021.03.004 does not resolve"
+     }
+    ],
+    "reason": "No indexed work has this title, and its DOI is invalid or belongs to another paper."
+   }
+  },
+  {
+   "entry": {
+    "index": 3,
+    "raw": "Walker, M. P., & Stickgold, R. (2004). Sleep-dependent learning and memory consolidation. Neuron, 44(1), 121-133.",
+    "authors": [
+     "Walker",
+     "Stickgold"
+    ],
+    "etAl": false,
+    "year": 2004,
+    "title": "Sleep-dependent learning and memory consolidation",
+    "venue": "Neuron"
+   },
+   "existence": {
+    "status": "verified",
+    "match": {
+     "source": "crossref",
+     "title": "Sleep-Dependent Learning and Memory Consolidation",
+     "authors": [
+      "Walker",
+      "Stickgold"
+     ],
+     "year": 2004,
+     "venue": "Neuron",
+     "doi": "10.1016/j.neuron.2004.08.031",
+     "url": "https://doi.org/10.1016/j.neuron.2004.08.031",
+     "type": "journal-article"
+    },
+    "titleScore": 1,
+    "issues": [],
+    "reason": "Title, authors and year match an indexed record."
+   }
+  },
+  {
+   "entry": {
+    "index": 4,
+    "raw": "Yoo, S.-S., Hu, P. T., Gujar, N., Jolesz, F. A., & Walker, M. P. (2005). A deficit in the ability to form new human memories without sleep. Nature Neuroscience, 10(3), 385-392.",
+    "authors": [
+     "Yoo",
+     "Hu",
+     "Gujar",
+     "Jolesz",
+     "Walker"
+    ],
+    "etAl": false,
+    "year": 2005,
+    "title": "A deficit in the ability to form new human memories without sleep",
+    "venue": "Nature Neuroscience"
+   },
+   "existence": {
+    "status": "mismatch",
+    "match": {
+     "source": "crossref",
+     "title": "A deficit in the ability to form new human memories without sleep",
+     "authors": [
+      "Yoo",
+      "Hu",
+      "Gujar",
+      "Jolesz",
+      "Walker"
+     ],
+     "year": 2007,
+     "venue": "Nature Neuroscience",
+     "doi": "10.1038/nn1851",
+     "url": "https://doi.org/10.1038/nn1851",
+     "type": "journal-article"
+    },
+    "titleScore": 1,
+    "issues": [
+     {
+      "field": "year",
+      "message": "Published 2007, cited as 2005"
+     }
+    ],
+    "reason": "The paper exists, but the citation details do not match the indexed record."
+   }
+  }
+ ],
+ "sentences": [
+  {
+   "sentence": {
+    "original": "Sleep plays an active role in consolidating newly learned memories (Diekelmann & Born, 2010).",
+    "text": "Sleep plays an active role in consolidating newly learned memories.",
+    "refIndexes": [
+     0
+    ]
+   },
+   "checks": [
+    {
+     "refIndex": 0,
+     "support": {
+      "status": "supported",
+      "evidence": "Consolidation during sleep promotes both quantitative and qualitative changes of memory representations. Through specific patterns of neuromodulatory activity and electric field potential oscillations, slow-wave sleep (SWS) and rapid eye movement (REM) sleep support system consolidation and synaptic consolidation, respectively.",
+      "score": 0.9427304086459348,
+      "relevance": 0.7374096867594058,
+      "abstractSource": "Europe PMC"
+     }
+    }
+   ],
+   "needsRepair": false
+  },
+  {
+   "sentence": {
+    "original": "Sleepiness is common among college students and is associated with lower grades (Hershner & Chervin, 2014).",
+    "text": "Sleepiness is common among college students and is associated with lower grades.",
+    "refIndexes": [
+     1
+    ]
+   },
+   "checks": [
+    {
+     "refIndex": 1,
+     "support": {
+      "status": "supported",
+      "evidence": "Daytime sleepiness, sleep deprivation, and irregular sleep schedules are highly prevalent among college students, as 50% report daytime sleepiness and 70% attain insufficient sleep. The consequences of sleep deprivation and daytime sleepiness are especially problematic to college students and can result in lower grade point averages, increased risk of academic failure, compromised learning, impaired mood, and increased risk of motor vehicle accidents.",
+      "score": 0.9972976257197735,
+      "relevance": 0.71053167846308,
+      "abstractSource": "OpenAlex"
+     }
+    }
+   ],
+   "needsRepair": false
+  },
+  {
+   "sentence": {
+    "original": "Reading on a light-emitting screen before bed delays sleep onset and reduces alertness the next morning (Thompson & Nguyen, 2021).",
+    "text": "Reading on a light-emitting screen before bed delays sleep onset and reduces alertness the next morning.",
+    "refIndexes": [
+     2
+    ]
+   },
+   "checks": [
+    {
+     "refIndex": 2,
+     "support": null
+    }
+   ],
+   "needsRepair": true,
+   "repair": {
+    "query": "reading light emitting screen before bed delays sleep onset reduces",
+    "verified": [
+     {
+      "work": {
+       "source": "openalex",
+       "title": "Evening use of light-emitting eReaders negatively affects sleep, circadian timing, and next-morning alertness",
+       "authors": [
+        "Chang",
+        "Aeschbach",
+        "Duffy",
+        "Czeisler"
+       ],
+       "year": 2014,
+       "venue": "Proceedings of the National Academy of Sciences",
+       "doi": "10.1073/pnas.1418490112",
+       "url": "https://doi.org/10.1073/pnas.1418490112",
+       "abstract": "In the past 50 y, there has been a decline in average sleep duration and quality, with adverse consequences on general health. A representative survey of 1,508 American adults recently revealed that 90% of Americans used some type of electronics at least a few nights per week within 1 h before bedtime. Mounting evidence from countries around the world shows the negative impact of such technology use on sleep. This negative impact on sleep may be due to the short-wavelength-enriched light emitted by these electronic devices, given that artificial-light exposure has been shown experimentally to produce alerting effects, suppress melatonin, and phase-shift the biological clock. A few reports have shown that these devices suppress melatonin levels, but little is known about the effects on circadian phase or the following sleep episode, exposing a substantial gap in our knowledge of how this increasingly popular technology affects sleep. Here we compare the biological effects of reading an electronic book on a light-emitting device (LE-eBook) with reading a printed book in the hours before bedtime. Participants reading an LE-eBook took longer to fall asleep and had reduced evening sleepiness, reduced melatonin secretion, later timing of their circadian clock, and reduced next-morning alertness than when reading a printed book. These results demonstrate that evening exposure to an LE-eBook phase-delays the circadian clock, acutely suppresses melatonin, and has important implications for understanding the impact of such technologies on sleep, performance, health, and safety.",
+       "abstractSource": "OpenAlex",
+       "type": "article",
+       "citedBy": 1994
+      },
+      "support": {
+       "status": "supported",
+       "evidence": "Here we compare the biological effects of reading an electronic book on a light-emitting device (LE-eBook) with reading a printed book in the hours before bedtime. Participants reading an LE-eBook took longer to fall asleep and had reduced evening sleepiness, reduced melatonin secretion, later timing of their circadian clock, and reduced next-morning alertness than when reading a printed book.",
+       "score": 0.9889837431033524,
+       "relevance": 0.7222048824450815,
+       "abstractSource": "OpenAlex"
+      }
+     },
+     {
+      "work": {
+       "source": "openalex",
+       "title": "Unrestricted evening use of light-emitting tablet computers delays self-selected bedtime and disrupts circadian timing and alertness",
+       "authors": [
+        "Chinoy",
+        "Duffy",
+        "Czeisler"
+       ],
+       "year": 2018,
+       "venue": "Physiological Reports",
+       "doi": "10.14814/phy2.13692",
+       "url": "https://doi.org/10.14814/phy2.13692",
+       "abstract": "Consumer electronic devices play an important role in modern society. Technological advancements continually improve their utility and portability, making possible the near-constant use of electronic devices during waking hours. For most people, this includes the evening hours close to bedtime. Evening exposure to light-emitting (LE) devices can adversely affect circadian timing, sleep, and alertness, even when participants maintain a fixed 8-hour sleep episode in darkness and the duration of evening LE-device exposure is limited. Here, we tested the effects of evening LE-device use when participants were allowed to self-select their bedtimes, with wake times fixed as on work/school days. Nine healthy adults (3 women, 25.7 ± 3.0 years) participated in a randomized and counterbalanced study comparing five consecutive evenings of unrestricted LE-tablet computer use versus evenings reading from printed materials. On evenings when using LE-tablets, participants' self-selected bedtimes were on average half an hour later (22:03 ± 00:48 vs. 21:32 ± 00:27 h; P = 0.030), and they showed suppressed melatonin levels (54.17 ± 18.00 vs. 9.75 ± 22.75%; P < 0.001), delayed timing of melatonin secretion onset (20:23 ± 01:06 vs. 19:35 ± 00:59 h; P < 0.001), and later sleep onset (22:25 ± 00:54 vs. 21:54 ± 00:25 h; P = 0.041). When using LE-tablets, participants rated themselves as less sleepy in the evenings (P = 0.030) and less alert in the first hour after awakening on the following mornings (P < 0.001). These findings demonstrate that evening use of LE-tablets can induce delays in self-selected bedtimes, suppress melatonin secretion, and impair next-morning alertness, which may impact the health, performance, and safety of users.",
+       "abstractSource": "OpenAlex",
+       "type": "article",
+       "citedBy": 144
+      },
+      "support": {
+       "status": "supported",
+       "evidence": "When using LE-tablets, participants rated themselves as less sleepy in the evenings (P = 0.030) and less alert in the first hour after awakening on the following mornings (P < 0.001). These findings demonstrate that evening use of LE-tablets can induce delays in self-selected bedtimes, suppress melatonin secretion, and impair next-morning alertness, which may impact the health, performance, and safety of users.",
+       "score": 0.9486306436403003,
+       "relevance": 0.6690075738605729,
+       "abstractSource": "OpenAlex"
+      }
+     },
+     {
+      "work": {
+       "source": "openalex",
+       "title": "Pre-bedtime activities and light-emitting screen use in university students and their relationships with self-reported sleep duration and quality",
+       "authors": [
+        "Huiberts",
+        "Opperhuizen",
+        "Schlangen"
+       ],
+       "year": 2022,
+       "venue": "Lighting Research & Technology",
+       "doi": "10.1177/14771535221074725",
+       "url": "https://doi.org/10.1177/14771535221074725",
+       "abstract": "In a three-day field study among 61 university students, we collected data on self-reported light-emitting screen activities (watching TV/series and using social media) and other behaviours (physical activity and food intake) during the 2 hours before bedtime and examined interrelations with self-reported sleep duration and quality. Students spent on average 19 minutes on screens using social media and 29 minutes watching TV/series before going to bed. Linear mixed model analyses revealed that a 10-minute increase in pre-bedtime social media use was associated with a significant decrease in sleep duration of 7 minutes, while 10 extra minutes of watching TV/series tended to increase sleep duration by 3 minutes. Physical activity and food intake before bedtime, and total screen time in bed were not significantly related to sleep duration. Subjective sleep quality was not significantly correlated with any of the investigated pre-sleep activities. In line with previous research, these findings suggest that the influence of pre-bedtime light-emitting screen use on sleep duration might be (partly) attributable to differences in screen activities. Discriminating between various types of screen activities is important when researching and developing recommendations for pre-bedtime behavioural strategies that are supportive for sleep, (school) performance and health.",
+       "abstractSource": "OpenAlex",
+       "type": "article",
+       "citedBy": 15
+      },
+      "support": {
+       "status": "supported",
+       "evidence": "Students spent on average 19 minutes on screens using social media and 29 minutes watching TV/series before going to bed. Linear mixed model analyses revealed that a 10-minute increase in pre-bedtime social media use was associated with a significant decrease in sleep duration of 7 minutes, while 10 extra minutes of watching TV/series tended to increase sleep duration by 3 minutes.",
+       "score": 0.7267726117486373,
+       "relevance": 0.6260368842496183,
+       "abstractSource": "OpenAlex"
+      }
+     }
+    ],
+    "related": [
+     {
+      "work": {
+       "source": "openalex",
+       "title": "Two hours of evening reading on a self-luminous tablet vs. reading a physical book does not alter sleep after daytime bright light exposure",
+       "authors": [
+        "Rångtell",
+        "Ekstrand",
+        "Rapp",
+        "Lagermalm",
+        "Liethof",
+        "Búcaro",
+        "Lingfors",
+        "Broman",
+        "Schiöth",
+        "Benedict"
+       ],
+       "year": 2016,
+       "venue": "Sleep Medicine",
+       "doi": "10.1016/j.sleep.2016.06.016",
+       "url": "https://doi.org/10.1016/j.sleep.2016.06.016",
+       "abstract": "BACKGROUND: The use of electronic devices emitting blue light during evening hours has been associated with sleep disturbances in humans, possibly due to the blue light-mediated suppression of the sleep-promoting hormone melatonin. However, experimental results have been mixed. The present study therefore sought to investigate if reading on a self-luminous tablet during evening hours would alter sleepiness, melatonin secretion, nocturnal sleep, as well as electroencephalographic power spectral density during early slow-wave sleep. METHODS: Following a constant bright light exposure over 6.5 hours (~569 lux), 14 participants (six females) read a novel either on a tablet or as physical book for two hours (21:00-23:00). Evening concentrations of saliva melatonin were repeatedly measured. Sleep (23:15-07:15) was recorded by polysomnography. Sleepiness was assessed before and after nocturnal sleep. About one week later, experiments were repeated; participants who had read the novel on a tablet in the first experimental session continued reading the same novel in the physical book, and vice versa. RESULTS: There were no differences in sleep parameters and pre-sleep saliva melatonin levels between the tablet reading and physical book reading conditions. CONCLUSIONS: Bright light exposure during daytime has previously been shown to abolish the inhibitory effects of evening light stimulus on melatonin secretion. Our results could therefore suggest that exposure to bright light during the day - as in the present study - may help combat sleep disturbances associated with the evening use of electronic devices emitting blue light. However, this needs to be validated by future studies with larger sample populations.",
+       "abstractSource": "OpenAlex",
+       "type": "article",
+       "citedBy": 102
+      },
+      "support": {
+       "status": "not_addressed",
+       "evidence": "Sleepiness was assessed before and after nocturnal sleep. About one week later, experiments were repeated; participants who had read the novel on a tablet in the first experimental session continued reading the same novel in the physical book, and vice versa.",
+       "score": 0.16940969155871444,
+       "relevance": 0.6556934615705229,
+       "abstractSource": "OpenAlex"
+      }
+     },
+     {
+      "work": {
+       "source": "openalex",
+       "title": "Bigger, Brighter, Bluer-Better? Current Light-Emitting Devices – Adverse Sleep Properties and Preventative Strategies",
+       "authors": [
+        "Gringras",
+        "Middleton",
+        "Skene",
+        "Revell"
+       ],
+       "year": 2015,
+       "venue": "Frontiers in Public Health",
+       "doi": "10.3389/fpubh.2015.00233",
+       "url": "https://doi.org/10.3389/fpubh.2015.00233",
+       "abstract": "OBJECTIVE: In an effort to enhance the efficiency, brightness, and contrast of light-emitting (LE) devices during the day, displays often generate substantial short-wavelength (blue-enriched) light emissions that can adversely affect sleep. We set out to verify the extent of such short-wavelength emissions, produced by a tablet (iPad Air), e-reader (Kindle Paperwhite 1st generation), and smartphone (iPhone 5s) and to determine the impact of strategies designed to reduce these light emissions. SETTING: University of Surrey dedicated chronobiology facility. METHODS: First, the spectral power of all the LE devices was assessed when displaying identical text. Second, we compared the text output with that of \"Angry Birds\" - a popular top 100 \"App Store\" game. Finally, we measured the impact of two strategies that attempt to reduce the output of short-wavelength light emissions. The first strategy employed an inexpensive commercially available pair of orange-tinted \"blue-blocking\" glasses. The second strategy tested an app designed to be \"sleep-aware\" whose designers deliberately attempted to reduce short-wavelength light emissions. RESULTS: All the LE devices shared very similar enhanced short-wavelength peaks when displaying text. This included the output from the backlit Kindle Paperwhite device. The spectra when comparing text to the Angry Birds game were also very similar, although the text emissions were higher intensity. Both the orange-tinted glasses and the \"sleep-aware\" app significantly reduced short-wavelength emissions. CONCLUSION: The LE devices tested were all bright and characterized by short-wavelength enriched emissions. Since this type of light is likely to cause the most disruption to sleep as it most effectively suppresses melatonin and increases alertness, there needs to be the recognition that at night-time \"brighter and bluer\" is not synonymous with \"better.\" Ideally future software design could be better optimized when night-time use is anticipated, and hardware should allow an automatic \"bedtime mode\" that shifts blue and green light emissions to yellow and red as well as reduce backlight/light intensity.",
+       "abstractSource": "OpenAlex",
+       "type": "article",
+       "citedBy": 122
+      },
+      "support": {
+       "status": "not_addressed",
+       "evidence": "Since this type of light is likely to cause the most disruption to sleep as it most effectively suppresses melatonin and increases alertness, there needs to be the recognition that at night-time \"brighter and bluer\" is not synonymous with \"better.\" Ideally future software design could be better optimized when night-time use is anticipated, and hardware should allow an automatic \"bedtime mode\" that shifts blue and green light emissions to yellow and red as well as reduce backlight/light intensity.",
+       "score": 0.4531708980009552,
+       "relevance": 0.6540567259303062,
+       "abstractSource": "OpenAlex"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "sentence": {
+    "original": "Drinking coffee fully compensates for a night of lost sleep before an exam (Walker & Stickgold, 2004).",
+    "text": "Drinking coffee fully compensates for a night of lost sleep before an exam.",
+    "refIndexes": [
+     3
+    ]
+   },
+   "checks": [
+    {
+     "refIndex": 3,
+     "support": {
+      "status": "not_addressed",
+      "evidence": "While the functions of sleep remain largely unknown, one of the most exciting and contentious hypotheses is that sleep contributes importantly to memory.",
+      "score": 0.339591498019402,
+      "relevance": 0.42639058007948794,
+      "abstractSource": "Europe PMC"
+     }
+    }
+   ],
+   "needsRepair": true,
+   "repair": {
+    "query": "drinking coffee fully compensates night lost sleep before exam",
+    "verified": [],
+    "related": [
+     {
+      "work": {
+       "source": "openalex",
+       "title": "Associations among Chronotype, Social Jetlag and Academic Performance",
+       "authors": [
+        "Smit"
+       ],
+       "year": 2014,
+       "venue": "Summit (Simon Fraser University)",
+       "url": "https://openalex.org/W406295556",
+       "abstract": "Individual circadian rhythms are integral to performance in daily life; particularly in societies dominated by imposed social clocks. Evening types, despite delayed circadian phase are forced to wake early for social obligations, putting them at risk for chronic sleep restriction, and asynchrony in phase of learning. The present study recruited 1800+ university students to complete the Morningness-Eveningness Questionnaire, Munich Chronotype Questionnaire and/or sleep diaries. Evening types showed the highest levels of social jetlag and greatest percentage of sleep lost on work days. Assessments of chronotype by MEQ and MCTQ remained consistent over multiple measurements regardless of keeping a sleep diary; however chronotype assessment did change based on season, with the latest midsleep times occurring in the summer semester. Later midsleep time on free days (MCTQ MSF) was predictive of lower GPA in females; this relationship was not mediated by social jetlag. Considerations regarding measures of chronotype are discussed.",
+       "abstractSource": "OpenAlex",
+       "type": "article",
+       "citedBy": 1
+      },
+      "support": {
+       "status": "not_addressed",
+       "evidence": "Considerations regarding measures of chronotype are discussed.",
+       "score": 0.24825576284936368,
+       "relevance": 0.44003428972732667,
+       "abstractSource": "OpenAlex"
+      }
+     },
+     {
+      "work": {
+       "source": "openalex",
+       "title": "Selective attention to sleep in heavy and light social drinkers",
+       "authors": [
+        "Woods",
+        "Harvey",
+        "Ellis",
+        "Biello",
+        "Espie"
+       ],
+       "year": 2008,
+       "venue": "Journal of Sleep Research",
+       "url": "https://openalex.org/W1942600544",
+       "abstract": "Introduction: Espie et al. (2006) propose a route into primary psychophysiological insomnia (PI) along the attention-intention-effort pathway which focuses on the inhibition of sleep-wake automaticity. A contributing factor to this is selective attention to sleep (alongside explicit intention to sleep and effort in the sleep engagement process). Previous research has established selective attention to sleep in PI by demonstrating altered attentional processing of sleep stimuli in PI compared to normal sleepers. With alcohol dependent individuals, who have also developed insomnia, having a 60% relapse rate compared to 30% in those without insomnia (Brower et al. 2001), understanding sleep in this population is relevant to both alcohol dependence research as well as research into development and maintenance of insomnia. Method: An ICB flicker paradigm was employed to investigate whether selective attention to sleep was present along the alcohol consumption spectrum. A between subjects design was used to analyse responses of heavy (more than 20 units per week) and light (less than 10 units per week) social drinkers obtained from a computer task presenting images of sleep salient, alcohol salient and neutral images. Results: We found a significant effect of stimulus type (sleep, alcohol or neutral) but no main effect of alcohol consumption (heavy or light). A significant interaction was found between sleep (poor or normal) and alcohol consumption. On further analysis, it was found that those poor sleepers who consumed higher levels of alcohol were significantly faster at identifying the sleep salient stimulus compared to poor sleepers who consumed lower amounts of alcohol. Conclusion: This study suggests that poor sleepers who consume higher amounts of alcohol show an attentional bias towards sleep compared to normal sleepers, irrespective of alcohol consumption level, and poor sleepers who consume lower levels of alcohol. Further research is called for to understand the underlying mechanism behind the selective attention in this particular group and whether this effect is mediated by the individuals’ relationship with alcohol or sleep profile.",
+       "abstractSource": "OpenAlex",
+       "type": "article",
+       "citedBy": 1
+      },
+      "support": {
+       "status": "not_addressed",
+       "evidence": "On further analysis, it was found that those poor sleepers who consumed higher levels of alcohol were significantly faster at identifying the sleep salient stimulus compared to poor sleepers who consumed lower amounts of alcohol. Conclusion: This study suggests that poor sleepers who consume higher amounts of alcohol show an attentional bias towards sleep compared to normal sleepers, irrespective of alcohol consumption level, and poor sleepers who consume lower levels of alcohol.",
+       "score": 0.06560856183528008,
+       "relevance": 0.399236477963665,
+       "abstractSource": "OpenAlex"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "sentence": {
+    "original": "A single night of sleep deprivation impairs the hippocampus's ability to form new memories (Yoo et al., 2005).",
+    "text": "A single night of sleep deprivation impairs the hippocampus's ability to form new memories.",
+    "refIndexes": [
+     4
+    ]
+   },
+   "checks": [
+    {
+     "refIndex": 4,
+     "support": {
+      "status": "supported",
+      "evidence": "Whether sleep before learning is equally essential for the initial formation of new memories, however, remains an open question. We report that a single night of sleep deprivation produces a significant deficit in hippocampal activity during episodic memory encoding, resulting in worse subsequent retention.",
+      "score": 0.9909756059773489,
+      "relevance": 0.7796238737342184,
+      "abstractSource": "Europe PMC"
+     }
+    }
+   ],
+   "needsRepair": false
+  }
+ ],
+ "bodyProvided": true
+}

@@ -57,7 +57,7 @@ h1 { margin: 0; font-size: 2rem; letter-spacing: -0.02em; }
 .panel { margin-bottom: 1.25rem; }
 h2 { font-size: 1.25rem; margin: 0 0 0.5rem; }
 h3 { font-size: 1.05rem; margin: 1.5rem 0 0.5rem; }
-h5 { margin: 0.25rem 0; font-size: 0.95rem; }
+h4 { margin: 0.25rem 0; font-size: 0.95rem; }
 .hint, .small { color: var(--muted); font-size: 0.9rem; }
 
 textarea, input[type='password'] {
@@ -105,7 +105,10 @@ progress { width: 100%; height: 0.6rem; margin-top: 0.5rem; }
 .checks li, .repair li { margin: 0.35rem 0; }
 blockquote { margin: 0.35rem 0 0.35rem 0; padding: 0.35rem 0.75rem; border-left: 3px solid var(--line); color: var(--muted); font-size: 0.9rem; }
 .repair { margin-top: 0.6rem; padding: 0.6rem 0.75rem; border-radius: 0.5rem; background: var(--ok-bg); }
+.repair.none { background: var(--unk-bg); }
 .repair a { font-weight: 600; }
+blockquote footer { margin-top: 0.2rem; }
+.note { margin: 0.25rem 0; }
 .refs { padding-left: 0; list-style: none; }
 .ref .raw { margin: 0.4rem 0; font-size: 0.92rem; }
 .ref-head { display: flex; gap: 0.6rem; align-items: center; }

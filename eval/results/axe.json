@@ -1,0 +1,8 @@
+{
+ "tool": "axe-core 4.10.2",
+ "date": "2026-12-07",
+ "page": "local build, example results loaded, dark color scheme, 1280px",
+ "violations": [],
+ "passes": 42,
+ "fixed_before_this_run": ["heading-order (h5 under h3 in repair box)"]
+}

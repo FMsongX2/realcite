@@ -1,6 +1,6 @@
 // Orchestrates parse -> existence -> abstract -> support -> repair and reports progress through callbacks.
 
-import { workByDoi, type Work } from './lookup.ts';
+import { withAbstract, workByDoi, type Work } from './lookup.ts';
 import type { Models } from './models.ts';
 import type { Net } from './net.ts';
 import { parseDocument, type CitingSentence, type RefEntry } from './parse.ts';
@@ -62,6 +62,7 @@ export async function runPipeline(
     const ok = refs[i].existence.status === 'verified' || refs[i].existence.status === 'mismatch';
     let w: Work | null = ok && m ? m : null;
     if (w && !w.abstract && w.doi) w = (await workByDoi(net, w.doi)) ?? w;
+    if (w && !w.abstract) w = await withAbstract(net, w);
     fullWork.set(i, w);
     return w;
   }

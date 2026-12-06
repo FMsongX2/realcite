@@ -11,6 +11,7 @@ export interface SupportResult {
   evidence?: string; // best abstract sentence (or window)
   score: number; // probability backing the status
   relevance: number; // embedding cosine between claim and abstract
+  abstractSource?: string;
 }
 
 /**
@@ -39,6 +40,11 @@ export function evidenceWindows(abstract: string): string[] {
 }
 
 export async function checkSupport(models: Models, claim: string, work: Work): Promise<SupportResult> {
+  const r = await judge(models, claim, work);
+  return { ...r, abstractSource: work.abstractSource };
+}
+
+async function judge(models: Models, claim: string, work: Work): Promise<SupportResult> {
   if (!work.abstract) return { status: 'no_abstract', score: 0, relevance: 0 };
   const windows = evidenceWindows(work.abstract);
   if (!windows.length) return { status: 'no_abstract', score: 0, relevance: 0 };
@@ -56,8 +62,9 @@ export async function checkSupport(models: Models, claim: string, work: Work): P
     if (s.contradiction > bestC) [bestC, cIdx] = [s.contradiction, i];
   });
   const t = SUPPORT_THRESHOLDS;
-  if (bestE >= t.entail && bestE >= bestC) return { status: 'supported', evidence: windows[eIdx], score: bestE, relevance };
+  // Topic check first: a chance sentence-level entailment from an unrelated paper is not support.
   if (relevance < t.offTopic) return { status: 'off_topic', evidence: windows[eIdx], score: 1 - relevance, relevance };
+  if (bestE >= t.entail && bestE >= bestC) return { status: 'supported', evidence: windows[eIdx], score: bestE, relevance };
   if (bestC >= t.contradict && relevance >= t.contradictRelevance)
     return { status: 'contradicted', evidence: windows[cIdx], score: bestC, relevance };
   return { status: 'not_addressed', evidence: windows[eIdx], score: 1 - Math.max(bestE, bestC), relevance };

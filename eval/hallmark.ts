@@ -1,5 +1,6 @@
 // Existence-check evaluation on a stratified sample of the HALLMARK benchmark (MIT).
-// Usage: node eval/hallmark.ts <hallmark.jsonl> <split-name> [perType=8] [valid=60]
+// Usage: node eval/hallmark.ts <hallmark.jsonl> <run-name> [perType=8] [valid=60] [exclude-results.json]
+// The optional exclude file lists entries already used by an earlier run, so a re-measurement uses unseen entries only.
 import fs from 'node:fs';
 import { Net } from '../src/core/net.ts';
 import { parseReferences } from '../src/core/parse.ts';
@@ -14,8 +15,16 @@ interface Row {
   fields: Record<string, string>;
 }
 
-const [file, split = 'dev_public', perTypeArg = '8', validArg = '60'] = process.argv.slice(2);
-const rows: Row[] = fs.readFileSync(file, 'utf8').trim().split('\n').map((l) => JSON.parse(l));
+const [file, split = 'dev_public', perTypeArg = '8', validArg = '60', excludeFile] = process.argv.slice(2);
+const used = new Set<string>(
+  excludeFile ? (JSON.parse(fs.readFileSync(excludeFile, 'utf8')) as { rows: { key: string }[] }).rows.map((r) => r.key) : [],
+);
+const rows: Row[] = fs
+  .readFileSync(file, 'utf8')
+  .trim()
+  .split('\n')
+  .map((l) => JSON.parse(l) as Row)
+  .filter((r) => !used.has(r.bibtex_key));
 
 // Deterministic stratified sample: first N per hallucination type in a seeded shuffle.
 let seed = 20261207;

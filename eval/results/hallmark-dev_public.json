@@ -4,20 +4,19 @@
   "n": 172,
   "hallucinated": 112,
   "valid": 60,
-  "detectionRate": 0.7053571428571429,
+  "detectionRate": 0.9732142857142857,
   "falsePositiveRate": 0,
   "precision": 1,
-  "f1": 0.8272251308900523,
+  "f1": 0.9864253393665159,
   "byType": {
    "nonexistent_venue": {
-    "verified": 8
+    "mismatch": 8
    },
    "VALID": {
     "verified": 60
    },
    "wrong_venue": {
-    "mismatch": 3,
-    "verified": 5
+    "mismatch": 8
    },
    "placeholder_authors": {
     "mismatch": 8
@@ -26,8 +25,7 @@
     "mismatch": 8
    },
    "partial_author_list": {
-    "mismatch": 3,
-    "verified": 5
+    "mismatch": 8
    },
    "merged_citation": {
     "mismatch": 8
@@ -37,16 +35,16 @@
     "mismatch": 3
    },
    "arxiv_version_mismatch": {
-    "mismatch": 5,
-    "verified": 3
+    "mismatch": 7,
+    "verified": 1
    },
    "future_date": {
     "mismatch": 8
    },
    "swapped_authors": {
     "likely_fabricated": 1,
-    "verified": 3,
-    "mismatch": 4
+    "mismatch": 6,
+    "verified": 1
    },
    "hybrid_fabrication": {
     "mismatch": 6,
@@ -62,7 +60,7 @@
     "verified": 1
    },
    "preprint_as_published": {
-    "verified": 8
+    "mismatch": 8
    }
   }
  },
@@ -71,9 +69,11 @@
    "key": "b0a2f8946b95",
    "gold": "HALLUCINATED",
    "type": "nonexistent_venue",
-   "status": "verified",
+   "status": "mismatch",
    "titleScore": 1,
-   "issues": []
+   "issues": [
+    "venue: Published in IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings, not Annual Workshop on AI Safety and Alignment"
+   ]
   },
   {
    "key": "cc80ca55d586",
@@ -90,7 +90,8 @@
    "status": "mismatch",
    "titleScore": 1,
    "issues": [
-    "year: Published 2026, cited as 2022"
+    "year: Published 2026, cited as 2022",
+    "venue: Published in International Conference on Machine Learning, not UAI"
    ]
   },
   {
@@ -150,7 +151,6 @@
    "status": "mismatch",
    "titleScore": 1,
    "issues": [
-    "doi: DOI should be 10.48550/arxiv.2111.03412",
     "doi: The cited DOI 10.99995/2023.40572 does not resolve"
    ]
   },
@@ -161,6 +161,7 @@
    "status": "mismatch",
    "titleScore": 1,
    "issues": [
+    "authors: Author list is incomplete: the paper has 9 authors, 8 cited",
     "doi: DOI should be 10.1109/iccv48922.2021.00060",
     "doi: The cited DOI belongs to a different work: \"Structured Outdoor Architecture Reconstruction by Exploration and Classification\""
    ]
@@ -199,7 +200,8 @@
    "status": "mismatch",
    "titleScore": 0.933,
    "issues": [
-    "authors: First author is Zhang, not Wang"
+    "authors: First author is Zhang, not Wang",
+    "venue: Published in International Conference on Machine Learning, not ICLR"
    ]
   },
   {
@@ -227,7 +229,8 @@
    "status": "mismatch",
    "titleScore": 1,
    "issues": [
-    "year: Published 2023, cited as 2021"
+    "year: Published 2023, cited as 2021",
+    "venue: Published in IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings, not ACL"
    ]
   },
   {
@@ -253,7 +256,8 @@
    "status": "mismatch",
    "titleScore": 1,
    "issues": [
-    "authors: First author is Wang, not Jin"
+    "authors: First author is Wang, not Jin",
+    "venue: Published in Proceedings of the AAAI Conference on Artificial Intelligence, not NeurIPS"
    ]
   },
   {
@@ -263,7 +267,8 @@
    "status": "mismatch",
    "titleScore": 1,
    "issues": [
-    "year: Published 2022, cited as 2031"
+    "year: Published 2022, cited as 2031",
+    "year: Cited year 2031 is in the future"
    ]
   },
   {
@@ -324,17 +329,21 @@
    "key": "ceca8523cdca",
    "gold": "HALLUCINATED",
    "type": "partial_author_list",
-   "status": "verified",
+   "status": "mismatch",
    "titleScore": 1,
-   "issues": []
+   "issues": [
+    "authors: Author list is incomplete: the paper has 5 authors, 2 cited"
+   ]
   },
   {
    "key": "91ff2674f171",
    "gold": "HALLUCINATED",
    "type": "wrong_venue",
-   "status": "verified",
+   "status": "mismatch",
    "titleScore": 1,
-   "issues": []
+   "issues": [
+    "venue: Only found as a preprint, not as published in ICLR"
+   ]
   },
   {
    "key": "ed45f4174b1d",
@@ -394,19 +403,19 @@
    "key": "cad2f2e45a53",
    "gold": "HALLUCINATED",
    "type": "arxiv_version_mismatch",
-   "status": "mismatch",
+   "status": "verified",
    "titleScore": 1,
-   "issues": [
-    "year: Published 2018, cited as 2022"
-   ]
+   "issues": []
   },
   {
    "key": "fd2fa0f0314d",
    "gold": "HALLUCINATED",
    "type": "nonexistent_venue",
-   "status": "verified",
+   "status": "mismatch",
    "titleScore": 1,
-   "issues": []
+   "issues": [
+    "venue: Published in International Conference on Machine Learning, not Symposium on World Models and Planning"
+   ]
   },
   {
    "key": "d8873f040dee",
@@ -442,16 +451,19 @@
    "titleScore": 0.97,
    "issues": [
     "authors: First author is Sujatna, not Xu",
-    "year: Published 2024, cited as 2022"
+    "year: Published 2024, cited as 2022",
+    "venue: Published in Linguistic, English Education and Art (LEEA) Journal, not TACL"
    ]
   },
   {
    "key": "a54d5b9913a7",
    "gold": "HALLUCINATED",
    "type": "swapped_authors",
-   "status": "verified",
+   "status": "mismatch",
    "titleScore": 1,
-   "issues": []
+   "issues": [
+    "authors: Not an author of this paper: Rajeswaran, Srinivas"
+   ]
   },
   {
    "key": "b88ab190ab08",
@@ -473,8 +485,7 @@
    "titleScore": 0.778,
    "issues": [
     "title: Closest real title: \"Red-Teaming Large Language Models using Chain of Utterances for Safety-Alignment\"",
-    "authors: First author is Bhardwaj, not Wu",
-    "doi: DOI should be 10.48550/arxiv.2308.09662"
+    "authors: First author is Bhardwaj, not Wu"
    ]
   },
   {
@@ -499,9 +510,11 @@
    "key": "e517b044952e",
    "gold": "HALLUCINATED",
    "type": "arxiv_version_mismatch",
-   "status": "verified",
+   "status": "mismatch",
    "titleScore": 1,
-   "issues": []
+   "issues": [
+    "venue: Published in International Conference on Machine Learning, not AISTATS"
+   ]
   },
   {
    "key": "c83b8b376c7d",
@@ -511,7 +524,6 @@
    "titleScore": 1,
    "issues": [
     "year: Published 2026, cited as 2023",
-    "doi: DOI should be 10.48550/arxiv.2602.12180",
     "doi: The cited DOI 10.82004/0w6eyfenqw does not resolve"
    ]
   },
@@ -539,7 +551,8 @@
    "titleScore": 1,
    "issues": [
     "authors: First author is Jia, not Zhao",
-    "year: Published 2021, cited as 2023"
+    "year: Published 2021, cited as 2023",
+    "venue: Published in IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings, not AAAI"
    ]
   },
   {
@@ -559,7 +572,6 @@
    "status": "mismatch",
    "titleScore": 1,
    "issues": [
-    "doi: DOI should be 10.48550/arxiv.2602.12233",
     "doi: The cited DOI 10.99993/art/7992495 does not resolve"
    ]
   },
@@ -567,9 +579,11 @@
    "key": "d67418c187b2",
    "gold": "HALLUCINATED",
    "type": "swapped_authors",
-   "status": "verified",
+   "status": "mismatch",
    "titleScore": 1,
-   "issues": []
+   "issues": [
+    "authors: Not an author of this paper: Navarro"
+   ]
   },
   {
    "key": "d596f1662b68",
@@ -594,7 +608,8 @@
    "status": "mismatch",
    "titleScore": 1,
    "issues": [
-    "year: Published 2026, cited as 2022"
+    "year: Published 2026, cited as 2022",
+    "venue: Only found as a preprint, not as published in IJCAI"
    ]
   },
   {
@@ -604,7 +619,8 @@
    "status": "mismatch",
    "titleScore": 1,
    "issues": [
-    "year: Published 2023, cited as 2036"
+    "year: Published 2023, cited as 2036",
+    "year: Cited year 2036 is in the future"
    ]
   },
   {
@@ -641,6 +657,7 @@
    "status": "mismatch",
    "titleScore": 1,
    "issues": [
+    "authors: Author list is incomplete: the paper has 6 authors, 3 cited",
     "year: Published 2020, cited as 2022"
    ]
   },
@@ -648,9 +665,11 @@
    "key": "c69f9eeb7f62",
    "gold": "HALLUCINATED",
    "type": "partial_author_list",
-   "status": "verified",
+   "status": "mismatch",
    "titleScore": 1,
-   "issues": []
+   "issues": [
+    "authors: Author list is incomplete: the paper has 6 authors, 3 cited"
+   ]
   },
   {
    "key": "bf0819f21ced",
@@ -682,9 +701,11 @@
    "key": "fc0fa36c9c1c",
    "gold": "HALLUCINATED",
    "type": "partial_author_list",
-   "status": "verified",
+   "status": "mismatch",
    "titleScore": 1,
-   "issues": []
+   "issues": [
+    "authors: Author list is incomplete: the paper has 4 authors, 3 cited"
+   ]
   },
   {
    "key": "f29bbce11e77",
@@ -722,7 +743,8 @@
    "status": "mismatch",
    "titleScore": 1,
    "issues": [
-    "year: Published 2018, cited as 2023"
+    "year: Published 2018, cited as 2023",
+    "venue: Only found as a preprint, not as published in AISTATS"
    ]
   },
   {
@@ -768,9 +790,11 @@
    "key": "c9fa01b83b92",
    "gold": "HALLUCINATED",
    "type": "partial_author_list",
-   "status": "verified",
+   "status": "mismatch",
    "titleScore": 1,
-   "issues": []
+   "issues": [
+    "authors: Author list is incomplete: the paper has 2 authors, 1 cited"
+   ]
   },
   {
    "key": "c45916b1e13c",
@@ -805,9 +829,11 @@
    "key": "ba41340acea8",
    "gold": "HALLUCINATED",
    "type": "nonexistent_venue",
-   "status": "verified",
+   "status": "mismatch",
    "titleScore": 1,
-   "issues": []
+   "issues": [
+    "venue: Published in International Conference on Machine Learning, not International Conference on Multimodal Integration"
+   ]
   },
   {
    "key": "086cfbb9e23c",
@@ -816,7 +842,6 @@
    "status": "mismatch",
    "titleScore": 1,
    "issues": [
-    "doi: DOI should be 10.48550/arxiv.2602.12273",
     "doi: The cited DOI 10.77771/conf/5520200 does not resolve"
    ]
   },
@@ -827,7 +852,8 @@
    "status": "mismatch",
    "titleScore": 1,
    "issues": [
-    "authors: First author is Deng, not Kim"
+    "authors: First author is Deng, not Kim",
+    "venue: Published in Proceedings of the AAAI Conference on Artificial Intelligence, not CVPR"
    ]
   },
   {
@@ -864,9 +890,11 @@
    "key": "d168da0ecb71",
    "gold": "HALLUCINATED",
    "type": "wrong_venue",
-   "status": "verified",
+   "status": "mismatch",
    "titleScore": 1,
-   "issues": []
+   "issues": [
+    "venue: Published in International Conference on Learning Representations, not ACL"
+   ]
   },
   {
    "key": "b43bb5e01b3f",
@@ -883,7 +911,8 @@
    "status": "mismatch",
    "titleScore": 1,
    "issues": [
-    "year: Published 2020, cited as 2023"
+    "authors: Author list is incomplete: the paper has 6 authors, 5 cited",
+    "venue: Published in Journal of machine learning research, not NeurIPS"
    ]
   },
   {
@@ -922,6 +951,7 @@
     "authors: First author is Dipali Koshti, not Long",
     "year: Published 2025, cited as 2021",
     "doi: DOI should be 10.52783/jisem.v10i35s.5945",
+    "venue: Published in Journal of Information Systems Engineering and Management, not AAAI",
     "doi: The cited DOI belongs to a different work: \"Federated Learning for Healthcare Informatics\""
    ]
   },
@@ -959,7 +989,8 @@
    "titleScore": 1,
    "issues": [
     "authors: First author is Barclay, not Guo",
-    "year: Published 2026, cited as 2022"
+    "year: Published 2026, cited as 2022",
+    "venue: Published in International Conference on Agents and Artificial Intelligence, not ICLR"
    ]
   },
   {
@@ -969,7 +1000,8 @@
    "status": "mismatch",
    "titleScore": 1,
    "issues": [
-    "year: Published 1998, cited as 2022"
+    "year: Published 1998, cited as 2022",
+    "venue: Published in IEEE Transactions on Neural Networks, not MIT Press"
    ]
   },
   {
@@ -984,9 +1016,11 @@
    "key": "b53fff577a5c",
    "gold": "HALLUCINATED",
    "type": "preprint_as_published",
-   "status": "verified",
+   "status": "mismatch",
    "titleScore": 1,
-   "issues": []
+   "issues": [
+    "venue: Published in International Conference on Machine Learning, not KDD"
+   ]
   },
   {
    "key": "d0f32479ae84",
@@ -1016,9 +1050,11 @@
    "key": "bfe6ad82b933",
    "gold": "HALLUCINATED",
    "type": "partial_author_list",
-   "status": "verified",
+   "status": "mismatch",
    "titleScore": 1,
-   "issues": []
+   "issues": [
+    "authors: Author list is incomplete: the paper has 4 authors, 2 cited"
+   ]
   },
   {
    "key": "c903990decf9",
@@ -1037,7 +1073,8 @@
    "status": "mismatch",
    "titleScore": 1,
    "issues": [
-    "authors: First author is Liu, not Jin"
+    "authors: First author is Liu, not Jin",
+    "venue: Published in International Conference on Machine Learning, not AAAI"
    ]
   },
   {
@@ -1052,9 +1089,11 @@
    "key": "c1fd52b0fb44",
    "gold": "HALLUCINATED",
    "type": "arxiv_version_mismatch",
-   "status": "verified",
+   "status": "mismatch",
    "titleScore": 1,
-   "issues": []
+   "issues": [
+    "venue: Published in Advances in Neural Information Processing Systems 35, not ECCV"
+   ]
   },
   {
    "key": "79b66a9f7f38",
@@ -1078,17 +1117,21 @@
    "key": "d79ffd26f352",
    "gold": "HALLUCINATED",
    "type": "nonexistent_venue",
-   "status": "verified",
+   "status": "mismatch",
    "titleScore": 1,
-   "issues": []
+   "issues": [
+    "venue: Published in IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings, not Conference on Language Models and Understanding"
+   ]
   },
   {
    "key": "fcccf2bb3eb6",
    "gold": "HALLUCINATED",
    "type": "wrong_venue",
-   "status": "verified",
+   "status": "mismatch",
    "titleScore": 1,
-   "issues": []
+   "issues": [
+    "venue: Published in Advances in Neural Information Processing Systems 36, not UAI"
+   ]
   },
   {
    "key": "f9247e4251cf",
@@ -1097,8 +1140,7 @@
    "status": "mismatch",
    "titleScore": 1,
    "issues": [
-    "authors: First author is B., not Brown",
-    "year: Published 2020, cited as 2023"
+    "authors: First author is B., not Brown"
    ]
   },
   {
@@ -1113,9 +1155,11 @@
    "key": "09d390a6a348",
    "gold": "HALLUCINATED",
    "type": "wrong_venue",
-   "status": "verified",
+   "status": "mismatch",
    "titleScore": 1,
-   "issues": []
+   "issues": [
+    "venue: Only found as a preprint, not as published in ICLR"
+   ]
   },
   {
    "key": "ada7bb27c934",
@@ -1148,7 +1192,8 @@
    "status": "mismatch",
    "titleScore": 1,
    "issues": [
-    "year: Published 2022, cited as 2032"
+    "year: Published 2022, cited as 2032",
+    "year: Cited year 2032 is in the future"
    ]
   },
   {
@@ -1163,17 +1208,21 @@
    "key": "c3fa5c595da8",
    "gold": "HALLUCINATED",
    "type": "nonexistent_venue",
-   "status": "verified",
+   "status": "mismatch",
    "titleScore": 1,
-   "issues": []
+   "issues": [
+    "venue: Published in International Conference on Learning Representations, not Annual Workshop on AI Safety and Alignment"
+   ]
   },
   {
    "key": "c833255b6333",
    "gold": "HALLUCINATED",
    "type": "arxiv_version_mismatch",
-   "status": "verified",
+   "status": "mismatch",
    "titleScore": 1,
-   "issues": []
+   "issues": [
+    "venue: Published in IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings, not ICML"
+   ]
   },
   {
    "key": "f36bff1b0e11",
@@ -1243,7 +1292,7 @@
    "status": "mismatch",
    "titleScore": 1,
    "issues": [
-    "authors: Only 1 of 3 listed authors appear on the paper"
+    "authors: Not an author of this paper: Diallo, Horvat"
    ]
   },
   {
@@ -1274,9 +1323,11 @@
    "key": "883321e7088f",
    "gold": "HALLUCINATED",
    "type": "wrong_venue",
-   "status": "verified",
+   "status": "mismatch",
    "titleScore": 1,
-   "issues": []
+   "issues": [
+    "venue: Only found as a preprint, not as published in AAAI"
+   ]
   },
   {
    "key": "49ea31cdd8c6",
@@ -1285,7 +1336,7 @@
    "status": "mismatch",
    "titleScore": 1,
    "issues": [
-    "doi: DOI should be 10.18653/v1/2026.eacl-srw.59"
+    "venue: Published in Conference of the European Chapter of the Association for Computational Linguistics, not AAAI"
    ]
   },
   {
@@ -1304,7 +1355,7 @@
    "titleScore": 0.889,
    "issues": [
     "title: Closest real title: \"Private Model Compression via Knowledge Distillation\"",
-    "authors: Only 1 of 4 listed authors appear on the paper",
+    "authors: Not an author of this paper: Cheng, Hu, Huang",
     "year: Published 2019, cited as 2021",
     "doi: DOI should be 10.1609/aaai.v33i01.33011190"
    ]
@@ -1355,9 +1406,11 @@
    "key": "b72f15981b6f",
    "gold": "HALLUCINATED",
    "type": "preprint_as_published",
-   "status": "verified",
+   "status": "mismatch",
    "titleScore": 1,
-   "issues": []
+   "issues": [
+    "venue: Published in IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings, not WWW"
+   ]
   },
   {
    "key": "ac0393b63e90",
@@ -1366,16 +1419,19 @@
    "status": "mismatch",
    "titleScore": 1,
    "issues": [
-    "year: Published 2026, cited as 2021"
+    "year: Published 2026, cited as 2021",
+    "venue: Only found as a preprint, not as published in UAI"
    ]
   },
   {
    "key": "26d2ae9ea0e6",
    "gold": "HALLUCINATED",
    "type": "nonexistent_venue",
-   "status": "verified",
+   "status": "mismatch",
    "titleScore": 1,
-   "issues": []
+   "issues": [
+    "venue: Only found as a preprint, not as published in International Conference on Quantum Machine Learning"
+   ]
   },
   {
    "key": "c2618088742f",
@@ -1384,7 +1440,8 @@
    "status": "mismatch",
    "titleScore": 1,
    "issues": [
-    "authors: First author is Ding, not Wang"
+    "authors: First author is Ding, not Wang",
+    "venue: Published in IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings, not ICML"
    ]
   },
   {
@@ -1419,9 +1476,11 @@
    "key": "ec858b44aade",
    "gold": "HALLUCINATED",
    "type": "preprint_as_published",
-   "status": "verified",
+   "status": "mismatch",
    "titleScore": 1,
-   "issues": []
+   "issues": [
+    "venue: Published in International Conference on Learning Representations, not WWW"
+   ]
   },
   {
    "key": "b2e955860c08",
@@ -1430,24 +1489,29 @@
    "status": "mismatch",
    "titleScore": 1,
    "issues": [
-    "year: Published 2026, cited as 2035"
+    "year: Published 2026, cited as 2035",
+    "year: Cited year 2035 is in the future"
    ]
   },
   {
    "key": "cec254cc5b48",
    "gold": "HALLUCINATED",
    "type": "nonexistent_venue",
-   "status": "verified",
+   "status": "mismatch",
    "titleScore": 1,
-   "issues": []
+   "issues": [
+    "venue: Published in International Conference on Machine Learning, not International Journal of Representation Learning"
+   ]
   },
   {
    "key": "cfba16c154b0",
    "gold": "HALLUCINATED",
    "type": "preprint_as_published",
-   "status": "verified",
+   "status": "mismatch",
    "titleScore": 1,
-   "issues": []
+   "issues": [
+    "venue: Published in IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings, not UAI"
+   ]
   },
   {
    "key": "c0466e2609e4",
@@ -1457,7 +1521,7 @@
    "titleScore": 0.727,
    "issues": [
     "title: Closest real title: \"Contrastive Self-supervised Learning for Graph Classification\"",
-    "authors: Only 1 of 5 listed authors appear on the paper",
+    "authors: Not an author of this paper: Zhang, Liu, Bai, Qian",
     "year: Published 2021, cited as 2023",
     "doi: DOI should be 10.1609/aaai.v35i12.17293"
    ]
@@ -1466,9 +1530,11 @@
    "key": "f4fcd74f645f",
    "gold": "HALLUCINATED",
    "type": "preprint_as_published",
-   "status": "verified",
+   "status": "mismatch",
    "titleScore": 1,
-   "issues": []
+   "issues": [
+    "venue: Published in Advances in Neural Information Processing Systems 35, not ICLR"
+   ]
   },
   {
    "key": "eb130616b4f8",
@@ -1515,9 +1581,11 @@
    "key": "e1a8169dfd6c",
    "gold": "HALLUCINATED",
    "type": "nonexistent_venue",
-   "status": "verified",
+   "status": "mismatch",
    "titleScore": 1,
-   "issues": []
+   "issues": [
+    "venue: Published in Advances in Neural Information Processing Systems 36, not Workshop on Scientific Machine Learning"
+   ]
   },
   {
    "key": "e2dbb15a6e90",
@@ -1533,17 +1601,21 @@
    "key": "d1168c0972e3",
    "gold": "HALLUCINATED",
    "type": "preprint_as_published",
-   "status": "verified",
+   "status": "mismatch",
    "titleScore": 1,
-   "issues": []
+   "issues": [
+    "venue: Published in Advances in Neural Information Processing Systems 35, not ICLR"
+   ]
   },
   {
    "key": "b96d8749d7af",
    "gold": "HALLUCINATED",
    "type": "preprint_as_published",
-   "status": "verified",
+   "status": "mismatch",
    "titleScore": 1,
-   "issues": []
+   "issues": [
+    "venue: Published in Proceedings of the AAAI Conference on Artificial Intelligence, not UAI"
+   ]
   },
   {
    "key": "ed071a6dfa34",
@@ -1552,7 +1624,6 @@
    "status": "mismatch",
    "titleScore": 1,
    "issues": [
-    "doi: DOI should be 10.48550/arxiv.2110.09468",
     "doi: The cited DOI belongs to a different work: \"Robust Learning Meets Generative Models: Can Proxy Distributions Improve Adversarial Robustness?\""
    ]
   },
@@ -1563,7 +1634,8 @@
    "status": "mismatch",
    "titleScore": 1,
    "issues": [
-    "year: Published 2022, cited as 2035"
+    "year: Published 2022, cited as 2035",
+    "year: Cited year 2035 is in the future"
    ]
   },
   {
@@ -1580,9 +1652,11 @@
    "key": "e9315b833006",
    "gold": "HALLUCINATED",
    "type": "preprint_as_published",
-   "status": "verified",
+   "status": "mismatch",
    "titleScore": 1,
-   "issues": []
+   "issues": [
+    "venue: Published in International Conference on Learning Representations, not ECCV"
+   ]
   },
   {
    "key": "b81db378c3b2",
@@ -1591,7 +1665,8 @@
    "status": "mismatch",
    "titleScore": 1,
    "issues": [
-    "year: Published 2022, cited as 2036"
+    "year: Published 2022, cited as 2036",
+    "year: Cited year 2036 is in the future"
    ]
   },
   {
@@ -1601,7 +1676,8 @@
    "status": "mismatch",
    "titleScore": 1,
    "issues": [
-    "year: Published 2021, cited as 2034"
+    "year: Published 2021, cited as 2034",
+    "year: Cited year 2034 is in the future"
    ]
   },
   {
@@ -1611,7 +1687,8 @@
    "status": "mismatch",
    "titleScore": 1,
    "issues": [
-    "year: Published 2022, cited as 2035"
+    "year: Published 2022, cited as 2035",
+    "year: Cited year 2035 is in the future"
    ]
   },
   {
