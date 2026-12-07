@@ -1,6 +1,6 @@
 # RealCite — turn ghost citations into real ones
 
-**Live demo:** https://fmsongx2.github.io/realcite/ · **Evaluation:** [EVALUATION.md](EVALUATION.md) · Built for [AI OpenBuild 2026](https://ai-openbuild.devpost.com/)
+**Live demo:** https://fmsongx2.github.io/realcite/ · **Video (1:43):** https://youtu.be/w7yT1BkXhao · **Evaluation:** [EVALUATION.md](EVALUATION.md) · Built for [AI OpenBuild 2026](https://ai-openbuild.devpost.com/)
 
 Chatbots invent references, and even real references are often cited for claims the paper never makes. RealCite takes a paragraph and its reference list and answers three questions for every citation:
 
