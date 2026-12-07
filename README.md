@@ -38,15 +38,15 @@ flowchart LR
 
 ### Model choice
 
-The NLI model was chosen before building the UI by running three browser-ready models on the same 640 SciFact claim–abstract pairs (Node, same transformers.js runtime):
+The NLI model was chosen before building the UI by running three browser-ready models on the same 640 SciFact claim–abstract pairs (Node, same transformers.js runtime, best single abstract sentence, entailment threshold 0.7):
 
-| Model (int8 ONNX) | Download | "Supported" recall at the operating point | Notes |
-|---|---|---|---|
-| nli-deberta-v3-xsmall | 87 MB | 0.10 (whole abstract) / 0.36 (best sentence) | Calls 162 of 300 unrelated abstracts "contradiction" |
-| nli-deberta-v3-small | 142 MB | 0.13 / 0.38 | Same failure mode |
-| **DeBERTa-v3-base-mnli-fever-anli** | 244 MB | **0.43 at precision 0.88** | Trained on ANLI/FEVER, robust to long premises |
+| Model (int8 ONNX) | Download | Supporting abstracts found | Precision of "supported" | Unrelated (swapped) abstracts labelled "contradiction" |
+|---|---|---|---|---|
+| nli-deberta-v3-xsmall | 87 MB | 32% (44/138) | 88% | 46% (139/300) |
+| nli-deberta-v3-small | 142 MB | 36% (49/138) | 84% | 50% (151/300) |
+| **DeBERTa-v3-base-mnli-fever-anli** | 244 MB | **43% (59/138)** | **88%** | **16% (47/300)** |
 
-The final thresholds and the full confusion matrix from the app's own code are in [EVALUATION.md](EVALUATION.md).
+The base model trained on MNLI, FEVER and ANLI finds more support at the same precision and produces three times fewer spurious contradictions. The app then adds sentence-pair windows and an embedding relevance check; the final numbers from the app's own code are in [EVALUATION.md](EVALUATION.md) (86% precision, 50–59% recall, no swapped abstract accepted as support).
 
 ## How it compares
 
@@ -65,11 +65,15 @@ Tool capabilities are summarized from their documentation and from [Badalova & M
 
 ```bash
 npm install
-npm run dev          # app
-node eval/hallmark.ts eval/data/hallmark-test_public.jsonl test_public 10 200
-node eval/scifact.ts
-node eval/repair.ts 40
+npm run dev                    # the app
+npm run eval:hallmark-dev      # existence check, development sample (rules tuned here)
+npm run eval:hallmark-test-b   # existence check, unseen test sample B
+npm run eval:scifact           # support check, SciFact dev + held-out train claims
+npm run eval:repair            # repair step (uses ~10 OpenAlex credits per claim)
+npm run eval:report            # regenerate the tables in EVALUATION.md
 ```
+
+`eval/results/hallmark-test_public-v1.json` is the frozen run of the v1 rules on test sample A and is kept as recorded.
 
 Node 22.18+ runs the TypeScript evaluation scripts directly (type stripping).
 

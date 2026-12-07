@@ -1,12 +1,17 @@
 {
-  "name": "app",
+  "name": "realcite",
   "private": true,
-  "version": "0.0.0",
+  "version": "1.0.0",
   "type": "module",
   "scripts": {
     "dev": "vite",
     "build": "tsc && vite build",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "eval:hallmark-dev": "node eval/hallmark.ts eval/data/hallmark-dev_public.jsonl dev_public 8 60",
+    "eval:hallmark-test-b": "node eval/hallmark.ts eval/data/hallmark-test_public.jsonl test_public-unseen 10 99 eval/results/hallmark-test_public-v1.json",
+    "eval:scifact": "node eval/scifact.ts dev && node eval/scifact.ts train 300",
+    "eval:repair": "node eval/repair.ts 30",
+    "eval:report": "node eval/report.ts"
   },
   "devDependencies": {
     "@types/node": "^26.6.11",
@@ -15,5 +20,7 @@
   },
   "dependencies": {
     "@huggingface/transformers": "^4.3.2"
-  }
+  },
+  "description": "Find fabricated citations and replace them with real papers that support each sentence, in the browser.",
+  "license": "MIT"
 }

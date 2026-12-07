@@ -26,20 +26,21 @@ const docIds = [...corpus.keys()];
 // Gold: SUPPORT / CONTRADICT / NOINFO for cited abstracts, plus one randomly swapped abstract per claim (wrong paper).
 let seed = 7;
 const rand = () => ((seed = (seed * 1103515245 + 12345) % 2147483648) / 2147483648);
-const pairs: { claim: string; doc: number; gold: string }[] = [];
+const pairs: { claimId: number; claim: string; doc: number; gold: string }[] = [];
 for (const c of claims) {
-  for (const d of c.cited_doc_ids) pairs.push({ claim: c.claim, doc: d, gold: c.evidence?.[String(d)]?.[0].label ?? 'NOINFO' });
-  pairs.push({ claim: c.claim, doc: docIds[Math.floor(rand() * docIds.length)], gold: 'SWAPPED' });
+  for (const d of c.cited_doc_ids) pairs.push({ claimId: c.id, claim: c.claim, doc: d, gold: c.evidence?.[String(d)]?.[0].label ?? 'NOINFO' });
+  pairs.push({ claimId: c.id, claim: c.claim, doc: docIds[Math.floor(rand() * docIds.length)], gold: 'SWAPPED' });
 }
 
 const models = await loadModels({ device: 'cpu' });
 const t0 = Date.now();
-const rows: { claim: string; doc: number; gold: string; pred: SupportStatus; score: number; relevance: number; evidence?: string }[] = [];
+// Rows keep SciFact ids and labels only, so the results file does not redistribute SciFact text.
+const rows: { claimId: number; doc: number; gold: string; pred: SupportStatus; score: number; relevance: number }[] = [];
 for (const p of pairs) {
   const d = corpus.get(p.doc)!;
   const work: Work = { source: 'openalex', title: d.title, authors: [], url: '', abstract: d.abstract.join(' ') };
   const r = await checkSupport(models, p.claim, work);
-  rows.push({ ...p, pred: r.status, score: Number(r.score.toFixed(3)), relevance: Number(r.relevance.toFixed(3)), evidence: r.evidence });
+  rows.push({ claimId: p.claimId, doc: p.doc, gold: p.gold, pred: r.status, score: Number(r.score.toFixed(3)), relevance: Number(r.relevance.toFixed(3)) });
   if (rows.length % 100 === 0) console.error(`${rows.length}/${pairs.length}`);
 }
 const ms = Date.now() - t0;

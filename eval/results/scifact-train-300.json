@@ -1,0 +1,5102 @@
+{
+ "summary": {
+  "pairs": 633,
+  "confusion": {
+   "NOINFO": {
+    "off_topic": 14,
+    "not_addressed": 99,
+    "supported": 6,
+    "contradicted": 24
+   },
+   "SWAPPED": {
+    "off_topic": 288,
+    "not_addressed": 12
+   },
+   "CONTRADICT": {
+    "not_addressed": 11,
+    "contradicted": 50,
+    "supported": 4,
+    "off_topic": 2
+   },
+   "SUPPORT": {
+    "not_addressed": 38,
+    "supported": 62,
+    "contradicted": 23
+   }
+  },
+  "supportedPrecision": 0.8611111111111112,
+  "supportedRecall": 0.5040650406504065,
+  "wrongPaperFlagRate": 1,
+  "swappedOffTopicRate": 0.96,
+  "trueSupportFlaggedOffTopic": 0,
+  "contradictedPrecision": 0.5154639175257731,
+  "contradictedRecall": 0.746268656716418,
+  "msPerPair": 500
+ },
+ "rows": [
+  {
+   "claimId": 0,
+   "doc": 31715818,
+   "gold": "NOINFO",
+   "pred": "off_topic",
+   "score": 0.721,
+   "relevance": 0.279
+  },
+  {
+   "claimId": 0,
+   "doc": 20738970,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.991,
+   "relevance": 0.009
+  },
+  {
+   "claimId": 2,
+   "doc": 13734012,
+   "gold": "CONTRADICT",
+   "pred": "not_addressed",
+   "score": 0.978,
+   "relevance": 0.364
+  },
+  {
+   "claimId": 2,
+   "doc": 8712839,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.933,
+   "relevance": 0.067
+  },
+  {
+   "claimId": 4,
+   "doc": 22942787,
+   "gold": "NOINFO",
+   "pred": "not_addressed",
+   "score": 0.037,
+   "relevance": 0.388
+  },
+  {
+   "claimId": 4,
+   "doc": 18126445,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.899,
+   "relevance": 0.101
+  },
+  {
+   "claimId": 6,
+   "doc": 2613775,
+   "gold": "NOINFO",
+   "pred": "not_addressed",
+   "score": 0.593,
+   "relevance": 0.574
+  },
+  {
+   "claimId": 6,
+   "doc": 86160128,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.983,
+   "relevance": 0.017
+  },
+  {
+   "claimId": 9,
+   "doc": 44265107,
+   "gold": "SUPPORT",
+   "pred": "not_addressed",
+   "score": 0.356,
+   "relevance": 0.77
+  },
+  {
+   "claimId": 9,
+   "doc": 23665162,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.897,
+   "relevance": 0.103
+  },
+  {
+   "claimId": 10,
+   "doc": 32587939,
+   "gold": "NOINFO",
+   "pred": "not_addressed",
+   "score": 0.256,
+   "relevance": 0.374
+  },
+  {
+   "claimId": 10,
+   "doc": 17539488,
+   "gold": "SWAPPED",
+   "pred": "not_addressed",
+   "score": 0.931,
+   "relevance": 0.373
+  },
+  {
+   "claimId": 11,
+   "doc": 32587939,
+   "gold": "NOINFO",
+   "pred": "not_addressed",
+   "score": 0.637,
+   "relevance": 0.383
+  },
+  {
+   "claimId": 11,
+   "doc": 36480032,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.729,
+   "relevance": 0.271
+  },
+  {
+   "claimId": 12,
+   "doc": 33409100,
+   "gold": "SUPPORT",
+   "pred": "not_addressed",
+   "score": 0.546,
+   "relevance": 0.672
+  },
+  {
+   "claimId": 12,
+   "doc": 40608679,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.892,
+   "relevance": 0.108
+  },
+  {
+   "claimId": 14,
+   "doc": 641786,
+   "gold": "NOINFO",
+   "pred": "off_topic",
+   "score": 0.822,
+   "relevance": 0.178
+  },
+  {
+   "claimId": 14,
+   "doc": 2062382,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.889,
+   "relevance": 0.111
+  },
+  {
+   "claimId": 15,
+   "doc": 22080671,
+   "gold": "NOINFO",
+   "pred": "off_topic",
+   "score": 0.786,
+   "relevance": 0.214
+  },
+  {
+   "claimId": 15,
+   "doc": 154763124,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 1.049,
+   "relevance": -0.049
+  },
+  {
+   "claimId": 17,
+   "doc": 1606628,
+   "gold": "NOINFO",
+   "pred": "not_addressed",
+   "score": 0.977,
+   "relevance": 0.41
+  },
+  {
+   "claimId": 17,
+   "doc": 5855168,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.932,
+   "relevance": 0.068
+  },
+  {
+   "claimId": 18,
+   "doc": 22942787,
+   "gold": "NOINFO",
+   "pred": "not_addressed",
+   "score": 0.932,
+   "relevance": 0.401
+  },
+  {
+   "claimId": 18,
+   "doc": 5321708,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.835,
+   "relevance": 0.165
+  },
+  {
+   "claimId": 19,
+   "doc": 3202143,
+   "gold": "NOINFO",
+   "pred": "not_addressed",
+   "score": 0.951,
+   "relevance": 0.508
+  },
+  {
+   "claimId": 19,
+   "doc": 120385993,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.937,
+   "relevance": 0.063
+  },
+  {
+   "claimId": 20,
+   "doc": 3202143,
+   "gold": "NOINFO",
+   "pred": "not_addressed",
+   "score": 0.936,
+   "relevance": 0.513
+  },
+  {
+   "claimId": 20,
+   "doc": 1686881,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.969,
+   "relevance": 0.031
+  },
+  {
+   "claimId": 21,
+   "doc": 41493639,
+   "gold": "NOINFO",
+   "pred": "not_addressed",
+   "score": 0.96,
+   "relevance": 0.665
+  },
+  {
+   "claimId": 21,
+   "doc": 11951999,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.955,
+   "relevance": 0.045
+  },
+  {
+   "claimId": 22,
+   "doc": 6490571,
+   "gold": "SUPPORT",
+   "pred": "not_addressed",
+   "score": 0.741,
+   "relevance": 0.616
+  },
+  {
+   "claimId": 22,
+   "doc": 849771,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.83,
+   "relevance": 0.17
+  },
+  {
+   "claimId": 24,
+   "doc": 3471191,
+   "gold": "NOINFO",
+   "pred": "not_addressed",
+   "score": 0.116,
+   "relevance": 0.567
+  },
+  {
+   "claimId": 24,
+   "doc": 2028532,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.846,
+   "relevance": 0.154
+  },
+  {
+   "claimId": 25,
+   "doc": 2613775,
+   "gold": "NOINFO",
+   "pred": "supported",
+   "score": 0.986,
+   "relevance": 0.585
+  },
+  {
+   "claimId": 25,
+   "doc": 23727313,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.921,
+   "relevance": 0.079
+  },
+  {
+   "claimId": 26,
+   "doc": 32390525,
+   "gold": "NOINFO",
+   "pred": "not_addressed",
+   "score": 0.957,
+   "relevance": 0.423
+  },
+  {
+   "claimId": 26,
+   "doc": 41294031,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.707,
+   "relevance": 0.293
+  },
+  {
+   "claimId": 27,
+   "doc": 32390525,
+   "gold": "NOINFO",
+   "pred": "not_addressed",
+   "score": 0.962,
+   "relevance": 0.406
+  },
+  {
+   "claimId": 27,
+   "doc": 30844602,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.925,
+   "relevance": 0.075
+  },
+  {
+   "claimId": 28,
+   "doc": 12670680,
+   "gold": "CONTRADICT",
+   "pred": "contradicted",
+   "score": 0.984,
+   "relevance": 0.514
+  },
+  {
+   "claimId": 28,
+   "doc": 25969485,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.873,
+   "relevance": 0.127
+  },
+  {
+   "claimId": 30,
+   "doc": 24341590,
+   "gold": "SUPPORT",
+   "pred": "supported",
+   "score": 0.992,
+   "relevance": 0.693
+  },
+  {
+   "claimId": 30,
+   "doc": 1818578,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.95,
+   "relevance": 0.05
+  },
+  {
+   "claimId": 32,
+   "doc": 12428497,
+   "gold": "CONTRADICT",
+   "pred": "contradicted",
+   "score": 0.99,
+   "relevance": 0.559
+  },
+  {
+   "claimId": 32,
+   "doc": 21547032,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 1.017,
+   "relevance": -0.017
+  },
+  {
+   "claimId": 34,
+   "doc": 11705328,
+   "gold": "SUPPORT",
+   "pred": "supported",
+   "score": 0.751,
+   "relevance": 0.712
+  },
+  {
+   "claimId": 34,
+   "doc": 15960670,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.788,
+   "relevance": 0.212
+  },
+  {
+   "claimId": 35,
+   "doc": 5152028,
+   "gold": "NOINFO",
+   "pred": "contradicted",
+   "score": 0.981,
+   "relevance": 0.566
+  },
+  {
+   "claimId": 35,
+   "doc": 11705328,
+   "gold": "NOINFO",
+   "pred": "contradicted",
+   "score": 0.992,
+   "relevance": 0.637
+  },
+  {
+   "claimId": 35,
+   "doc": 5650232,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 1.006,
+   "relevance": -0.006
+  },
+  {
+   "claimId": 37,
+   "doc": 5152028,
+   "gold": "NOINFO",
+   "pred": "contradicted",
+   "score": 0.957,
+   "relevance": 0.537
+  },
+  {
+   "claimId": 37,
+   "doc": 11705328,
+   "gold": "NOINFO",
+   "pred": "contradicted",
+   "score": 0.989,
+   "relevance": 0.602
+  },
+  {
+   "claimId": 37,
+   "doc": 38533515,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.812,
+   "relevance": 0.188
+  },
+  {
+   "claimId": 39,
+   "doc": 13497630,
+   "gold": "SUPPORT",
+   "pred": "supported",
+   "score": 0.995,
+   "relevance": 0.581
+  },
+  {
+   "claimId": 39,
+   "doc": 1946610,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.82,
+   "relevance": 0.18
+  },
+  {
+   "claimId": 40,
+   "doc": 13497630,
+   "gold": "CONTRADICT",
+   "pred": "contradicted",
+   "score": 0.998,
+   "relevance": 0.582
+  },
+  {
+   "claimId": 40,
+   "doc": 30208015,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.96,
+   "relevance": 0.04
+  },
+  {
+   "claimId": 41,
+   "doc": 18174210,
+   "gold": "SUPPORT",
+   "pred": "contradicted",
+   "score": 0.997,
+   "relevance": 0.577
+  },
+  {
+   "claimId": 41,
+   "doc": 4336849,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.804,
+   "relevance": 0.196
+  },
+  {
+   "claimId": 43,
+   "doc": 7224723,
+   "gold": "NOINFO",
+   "pred": "supported",
+   "score": 0.718,
+   "relevance": 0.768
+  },
+  {
+   "claimId": 43,
+   "doc": 752423,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.955,
+   "relevance": 0.045
+  },
+  {
+   "claimId": 44,
+   "doc": 56893404,
+   "gold": "SUPPORT",
+   "pred": "not_addressed",
+   "score": 0.959,
+   "relevance": 0.634
+  },
+  {
+   "claimId": 44,
+   "doc": 25175223,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.847,
+   "relevance": 0.153
+  },
+  {
+   "claimId": 45,
+   "doc": 56893404,
+   "gold": "NOINFO",
+   "pred": "not_addressed",
+   "score": 0.946,
+   "relevance": 0.606
+  },
+  {
+   "claimId": 45,
+   "doc": 25897733,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.765,
+   "relevance": 0.235
+  },
+  {
+   "claimId": 46,
+   "doc": 380526,
+   "gold": "SUPPORT",
+   "pred": "supported",
+   "score": 0.991,
+   "relevance": 0.749
+  },
+  {
+   "claimId": 46,
+   "doc": 35962023,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.858,
+   "relevance": 0.142
+  },
+  {
+   "claimId": 47,
+   "doc": 3512154,
+   "gold": "NOINFO",
+   "pred": "contradicted",
+   "score": 0.937,
+   "relevance": 0.639
+  },
+  {
+   "claimId": 47,
+   "doc": 26996935,
+   "gold": "SUPPORT",
+   "pred": "not_addressed",
+   "score": 0.532,
+   "relevance": 0.792
+  },
+  {
+   "claimId": 47,
+   "doc": 31616203,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.988,
+   "relevance": 0.012
+  },
+  {
+   "claimId": 52,
+   "doc": 45638119,
+   "gold": "SUPPORT",
+   "pred": "supported",
+   "score": 0.987,
+   "relevance": 0.731
+  },
+  {
+   "claimId": 52,
+   "doc": 33397197,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.82,
+   "relevance": 0.18
+  },
+  {
+   "claimId": 55,
+   "doc": 49556906,
+   "gold": "SUPPORT",
+   "pred": "not_addressed",
+   "score": 0.628,
+   "relevance": 0.704
+  },
+  {
+   "claimId": 55,
+   "doc": 25994317,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.749,
+   "relevance": 0.251
+  },
+  {
+   "claimId": 58,
+   "doc": 4709641,
+   "gold": "CONTRADICT",
+   "pred": "contradicted",
+   "score": 0.999,
+   "relevance": 0.752
+  },
+  {
+   "claimId": 58,
+   "doc": 1032372,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.939,
+   "relevance": 0.061
+  },
+  {
+   "claimId": 60,
+   "doc": 13899137,
+   "gold": "CONTRADICT",
+   "pred": "contradicted",
+   "score": 0.999,
+   "relevance": 0.448
+  },
+  {
+   "claimId": 60,
+   "doc": 13901073,
+   "gold": "NOINFO",
+   "pred": "contradicted",
+   "score": 0.998,
+   "relevance": 0.447
+  },
+  {
+   "claimId": 60,
+   "doc": 10209731,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.89,
+   "relevance": 0.11
+  },
+  {
+   "claimId": 61,
+   "doc": 13899137,
+   "gold": "SUPPORT",
+   "pred": "supported",
+   "score": 0.987,
+   "relevance": 0.57
+  },
+  {
+   "claimId": 61,
+   "doc": 13901073,
+   "gold": "NOINFO",
+   "pred": "not_addressed",
+   "score": 0.418,
+   "relevance": 0.475
+  },
+  {
+   "claimId": 61,
+   "doc": 4378885,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.997,
+   "relevance": 0.003
+  },
+  {
+   "claimId": 62,
+   "doc": 32587939,
+   "gold": "NOINFO",
+   "pred": "not_addressed",
+   "score": 0.518,
+   "relevance": 0.391
+  },
+  {
+   "claimId": 62,
+   "doc": 23195302,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.759,
+   "relevance": 0.241
+  },
+  {
+   "claimId": 63,
+   "doc": 40349336,
+   "gold": "NOINFO",
+   "pred": "not_addressed",
+   "score": 0.925,
+   "relevance": 0.346
+  },
+  {
+   "claimId": 63,
+   "doc": 11933721,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.928,
+   "relevance": 0.072
+  },
+  {
+   "claimId": 64,
+   "doc": 40349336,
+   "gold": "NOINFO",
+   "pred": "not_addressed",
+   "score": 0.001,
+   "relevance": 0.318
+  },
+  {
+   "claimId": 64,
+   "doc": 8712839,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.775,
+   "relevance": 0.225
+  },
+  {
+   "claimId": 66,
+   "doc": 14806256,
+   "gold": "NOINFO",
+   "pred": "not_addressed",
+   "score": 0.528,
+   "relevance": 0.337
+  },
+  {
+   "claimId": 66,
+   "doc": 29107210,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.925,
+   "relevance": 0.075
+  },
+  {
+   "claimId": 67,
+   "doc": 21295300,
+   "gold": "SUPPORT",
+   "pred": "supported",
+   "score": 0.996,
+   "relevance": 0.797
+  },
+  {
+   "claimId": 67,
+   "doc": 9272598,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.779,
+   "relevance": 0.221
+  },
+  {
+   "claimId": 68,
+   "doc": 21295300,
+   "gold": "SUPPORT",
+   "pred": "not_addressed",
+   "score": 0.121,
+   "relevance": 0.719
+  },
+  {
+   "claimId": 68,
+   "doc": 36889513,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.847,
+   "relevance": 0.153
+  },
+  {
+   "claimId": 69,
+   "doc": 5956380,
+   "gold": "CONTRADICT",
+   "pred": "contradicted",
+   "score": 0.938,
+   "relevance": 0.553
+  },
+  {
+   "claimId": 69,
+   "doc": 4414547,
+   "gold": "CONTRADICT",
+   "pred": "contradicted",
+   "score": 0.926,
+   "relevance": 0.48
+  },
+  {
+   "claimId": 69,
+   "doc": 18956141,
+   "gold": "SWAPPED",
+   "pred": "not_addressed",
+   "score": 0.794,
+   "relevance": 0.309
+  },
+  {
+   "claimId": 71,
+   "doc": 1127562,
+   "gold": "SUPPORT",
+   "pred": "contradicted",
+   "score": 0.993,
+   "relevance": 0.783
+  },
+  {
+   "claimId": 71,
+   "doc": 5551138,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.907,
+   "relevance": 0.093
+  },
+  {
+   "claimId": 73,
+   "doc": 6076903,
+   "gold": "NOINFO",
+   "pred": "contradicted",
+   "score": 0.973,
+   "relevance": 0.424
+  },
+  {
+   "claimId": 73,
+   "doc": 14500725,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 1.003,
+   "relevance": -0.003
+  },
+  {
+   "claimId": 74,
+   "doc": 4387784,
+   "gold": "NOINFO",
+   "pred": "not_addressed",
+   "score": 0.137,
+   "relevance": 0.451
+  },
+  {
+   "claimId": 74,
+   "doc": 19824183,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 1.048,
+   "relevance": -0.048
+  },
+  {
+   "claimId": 76,
+   "doc": 5531479,
+   "gold": "SUPPORT",
+   "pred": "contradicted",
+   "score": 0.942,
+   "relevance": 0.738
+  },
+  {
+   "claimId": 76,
+   "doc": 13162391,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 1.054,
+   "relevance": -0.054
+  },
+  {
+   "claimId": 77,
+   "doc": 5531479,
+   "gold": "CONTRADICT",
+   "pred": "contradicted",
+   "score": 0.998,
+   "relevance": 0.728
+  },
+  {
+   "claimId": 77,
+   "doc": 8692744,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.815,
+   "relevance": 0.185
+  },
+  {
+   "claimId": 78,
+   "doc": 5099266,
+   "gold": "SUPPORT",
+   "pred": "contradicted",
+   "score": 0.99,
+   "relevance": 0.725
+  },
+  {
+   "claimId": 78,
+   "doc": 33835579,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.822,
+   "relevance": 0.178
+  },
+  {
+   "claimId": 79,
+   "doc": 5099266,
+   "gold": "SUPPORT",
+   "pred": "contradicted",
+   "score": 0.978,
+   "relevance": 0.464
+  },
+  {
+   "claimId": 79,
+   "doc": 20931483,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 1.01,
+   "relevance": -0.01
+  },
+  {
+   "claimId": 80,
+   "doc": 4920376,
+   "gold": "NOINFO",
+   "pred": "not_addressed",
+   "score": 0.185,
+   "relevance": 0.324
+  },
+  {
+   "claimId": 80,
+   "doc": 10699587,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.887,
+   "relevance": 0.113
+  },
+  {
+   "claimId": 81,
+   "doc": 1797622,
+   "gold": "NOINFO",
+   "pred": "not_addressed",
+   "score": 0.908,
+   "relevance": 0.428
+  },
+  {
+   "claimId": 81,
+   "doc": 25191216,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.801,
+   "relevance": 0.199
+  },
+  {
+   "claimId": 82,
+   "doc": 3619372,
+   "gold": "NOINFO",
+   "pred": "not_addressed",
+   "score": 0.885,
+   "relevance": 0.7
+  },
+  {
+   "claimId": 82,
+   "doc": 20368353,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.703,
+   "relevance": 0.297
+  },
+  {
+   "claimId": 85,
+   "doc": 7521113,
+   "gold": "SUPPORT",
+   "pred": "contradicted",
+   "score": 0.965,
+   "relevance": 0.554
+  },
+  {
+   "claimId": 85,
+   "doc": 22406695,
+   "gold": "SUPPORT",
+   "pred": "not_addressed",
+   "score": 0.4,
+   "relevance": 0.615
+  },
+  {
+   "claimId": 85,
+   "doc": 12631697,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.982,
+   "relevance": 0.018
+  },
+  {
+   "claimId": 86,
+   "doc": 7521113,
+   "gold": "SUPPORT",
+   "pred": "contradicted",
+   "score": 0.965,
+   "relevance": 0.554
+  },
+  {
+   "claimId": 86,
+   "doc": 22406695,
+   "gold": "SUPPORT",
+   "pred": "not_addressed",
+   "score": 0.4,
+   "relevance": 0.615
+  },
+  {
+   "claimId": 86,
+   "doc": 19804204,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 1.005,
+   "relevance": -0.005
+  },
+  {
+   "claimId": 88,
+   "doc": 7521113,
+   "gold": "SUPPORT",
+   "pred": "supported",
+   "score": 0.995,
+   "relevance": 0.52
+  },
+  {
+   "claimId": 88,
+   "doc": 22406695,
+   "gold": "NOINFO",
+   "pred": "not_addressed",
+   "score": 0.654,
+   "relevance": 0.58
+  },
+  {
+   "claimId": 88,
+   "doc": 6690087,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.846,
+   "relevance": 0.154
+  },
+  {
+   "claimId": 89,
+   "doc": 7521113,
+   "gold": "NOINFO",
+   "pred": "contradicted",
+   "score": 0.99,
+   "relevance": 0.57
+  },
+  {
+   "claimId": 89,
+   "doc": 22406695,
+   "gold": "NOINFO",
+   "pred": "contradicted",
+   "score": 0.915,
+   "relevance": 0.613
+  },
+  {
+   "claimId": 89,
+   "doc": 2436602,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.837,
+   "relevance": 0.163
+  },
+  {
+   "claimId": 90,
+   "doc": 22406695,
+   "gold": "NOINFO",
+   "pred": "contradicted",
+   "score": 0.915,
+   "relevance": 0.613
+  },
+  {
+   "claimId": 90,
+   "doc": 20524091,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.837,
+   "relevance": 0.163
+  },
+  {
+   "claimId": 91,
+   "doc": 1084345,
+   "gold": "NOINFO",
+   "pred": "not_addressed",
+   "score": 0.829,
+   "relevance": 0.342
+  },
+  {
+   "claimId": 91,
+   "doc": 17368516,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.976,
+   "relevance": 0.024
+  },
+  {
+   "claimId": 92,
+   "doc": 1084345,
+   "gold": "NOINFO",
+   "pred": "not_addressed",
+   "score": 0.965,
+   "relevance": 0.33
+  },
+  {
+   "claimId": 92,
+   "doc": 14308244,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.996,
+   "relevance": 0.004
+  },
+  {
+   "claimId": 93,
+   "doc": 2692522,
+   "gold": "SUPPORT",
+   "pred": "supported",
+   "score": 0.958,
+   "relevance": 0.552
+  },
+  {
+   "claimId": 93,
+   "doc": 8593263,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.972,
+   "relevance": 0.028
+  },
+  {
+   "claimId": 95,
+   "doc": 1215116,
+   "gold": "NOINFO",
+   "pred": "not_addressed",
+   "score": 0.966,
+   "relevance": 0.371
+  },
+  {
+   "claimId": 95,
+   "doc": 14191255,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 1.007,
+   "relevance": -0.007
+  },
+  {
+   "claimId": 96,
+   "doc": 14500725,
+   "gold": "NOINFO",
+   "pred": "not_addressed",
+   "score": 0.522,
+   "relevance": 0.513
+  },
+  {
+   "claimId": 96,
+   "doc": 2225918,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.974,
+   "relevance": 0.026
+  },
+  {
+   "claimId": 98,
+   "doc": 6540064,
+   "gold": "CONTRADICT",
+   "pred": "contradicted",
+   "score": 0.985,
+   "relevance": 0.481
+  },
+  {
+   "claimId": 98,
+   "doc": 27580223,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.88,
+   "relevance": 0.12
+  },
+  {
+   "claimId": 104,
+   "doc": 40164383,
+   "gold": "CONTRADICT",
+   "pred": "not_addressed",
+   "score": 0.911,
+   "relevance": 0.523
+  },
+  {
+   "claimId": 104,
+   "doc": 5586392,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.942,
+   "relevance": 0.058
+  },
+  {
+   "claimId": 105,
+   "doc": 36606083,
+   "gold": "CONTRADICT",
+   "pred": "not_addressed",
+   "score": 0.89,
+   "relevance": 0.417
+  },
+  {
+   "claimId": 105,
+   "doc": 3524352,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.962,
+   "relevance": 0.038
+  },
+  {
+   "claimId": 106,
+   "doc": 25515907,
+   "gold": "CONTRADICT",
+   "pred": "supported",
+   "score": 0.83,
+   "relevance": 0.72
+  },
+  {
+   "claimId": 106,
+   "doc": 5151024,
+   "gold": "CONTRADICT",
+   "pred": "contradicted",
+   "score": 0.996,
+   "relevance": 0.652
+  },
+  {
+   "claimId": 106,
+   "doc": 34498325,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 1.122,
+   "relevance": -0.122
+  },
+  {
+   "claimId": 108,
+   "doc": 6191684,
+   "gold": "SUPPORT",
+   "pred": "not_addressed",
+   "score": 0.813,
+   "relevance": 0.601
+  },
+  {
+   "claimId": 108,
+   "doc": 22995579,
+   "gold": "SUPPORT",
+   "pred": "supported",
+   "score": 0.999,
+   "relevance": 0.86
+  },
+  {
+   "claimId": 108,
+   "doc": 23865182,
+   "gold": "SUPPORT",
+   "pred": "not_addressed",
+   "score": 0.884,
+   "relevance": 0.72
+  },
+  {
+   "claimId": 108,
+   "doc": 21050357,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.973,
+   "relevance": 0.027
+  },
+  {
+   "claimId": 109,
+   "doc": 4319174,
+   "gold": "SUPPORT",
+   "pred": "supported",
+   "score": 0.876,
+   "relevance": 0.646
+  },
+  {
+   "claimId": 109,
+   "doc": 21502234,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.954,
+   "relevance": 0.046
+  },
+  {
+   "claimId": 111,
+   "doc": 13513790,
+   "gold": "SUPPORT",
+   "pred": "supported",
+   "score": 0.905,
+   "relevance": 0.73
+  },
+  {
+   "claimId": 111,
+   "doc": 42080024,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.793,
+   "relevance": 0.207
+  },
+  {
+   "claimId": 112,
+   "doc": 6157837,
+   "gold": "CONTRADICT",
+   "pred": "contradicted",
+   "score": 0.99,
+   "relevance": 0.717
+  },
+  {
+   "claimId": 112,
+   "doc": 7034001,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.742,
+   "relevance": 0.258
+  },
+  {
+   "claimId": 114,
+   "doc": 33872649,
+   "gold": "SUPPORT",
+   "pred": "not_addressed",
+   "score": 0.992,
+   "relevance": 0.625
+  },
+  {
+   "claimId": 114,
+   "doc": 15360986,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.99,
+   "relevance": 0.01
+  },
+  {
+   "claimId": 116,
+   "doc": 33872649,
+   "gold": "SUPPORT",
+   "pred": "not_addressed",
+   "score": 0.262,
+   "relevance": 0.662
+  },
+  {
+   "claimId": 116,
+   "doc": 12364109,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 1.041,
+   "relevance": -0.041
+  },
+  {
+   "claimId": 119,
+   "doc": 14606752,
+   "gold": "CONTRADICT",
+   "pred": "contradicted",
+   "score": 0.999,
+   "relevance": 0.581
+  },
+  {
+   "claimId": 119,
+   "doc": 22057077,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.732,
+   "relevance": 0.268
+  },
+  {
+   "claimId": 120,
+   "doc": 14606752,
+   "gold": "SUPPORT",
+   "pred": "supported",
+   "score": 0.987,
+   "relevance": 0.588
+  },
+  {
+   "claimId": 120,
+   "doc": 23959496,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 1.004,
+   "relevance": -0.004
+  },
+  {
+   "claimId": 121,
+   "doc": 31460499,
+   "gold": "SUPPORT",
+   "pred": "not_addressed",
+   "score": 0.417,
+   "relevance": 0.413
+  },
+  {
+   "claimId": 121,
+   "doc": 6493422,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.824,
+   "relevance": 0.176
+  },
+  {
+   "claimId": 122,
+   "doc": 31460499,
+   "gold": "CONTRADICT",
+   "pred": "not_addressed",
+   "score": 0.885,
+   "relevance": 0.398
+  },
+  {
+   "claimId": 122,
+   "doc": 5271210,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 1.072,
+   "relevance": -0.072
+  },
+  {
+   "claimId": 123,
+   "doc": 4883040,
+   "gold": "CONTRADICT",
+   "pred": "contradicted",
+   "score": 0.999,
+   "relevance": 0.78
+  },
+  {
+   "claimId": 123,
+   "doc": 21498497,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.732,
+   "relevance": 0.268
+  },
+  {
+   "claimId": 126,
+   "doc": 24512064,
+   "gold": "NOINFO",
+   "pred": "not_addressed",
+   "score": 0.114,
+   "relevance": 0.602
+  },
+  {
+   "claimId": 126,
+   "doc": 5836,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.876,
+   "relevance": 0.124
+  },
+  {
+   "claimId": 134,
+   "doc": 4695046,
+   "gold": "NOINFO",
+   "pred": "not_addressed",
+   "score": 0.48,
+   "relevance": 0.402
+  },
+  {
+   "claimId": 134,
+   "doc": 8227227,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 1.058,
+   "relevance": -0.058
+  },
+  {
+   "claimId": 138,
+   "doc": 26016929,
+   "gold": "CONTRADICT",
+   "pred": "contradicted",
+   "score": 0.994,
+   "relevance": 0.789
+  },
+  {
+   "claimId": 138,
+   "doc": 27995781,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.833,
+   "relevance": 0.167
+  },
+  {
+   "claimId": 139,
+   "doc": 22080671,
+   "gold": "NOINFO",
+   "pred": "off_topic",
+   "score": 0.805,
+   "relevance": 0.195
+  },
+  {
+   "claimId": 139,
+   "doc": 27260630,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.833,
+   "relevance": 0.167
+  },
+  {
+   "claimId": 144,
+   "doc": 10582939,
+   "gold": "SUPPORT",
+   "pred": "supported",
+   "score": 0.936,
+   "relevance": 0.672
+  },
+  {
+   "claimId": 144,
+   "doc": 13768432,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.981,
+   "relevance": 0.019
+  },
+  {
+   "claimId": 149,
+   "doc": 6227220,
+   "gold": "CONTRADICT",
+   "pred": "contradicted",
+   "score": 0.997,
+   "relevance": 0.638
+  },
+  {
+   "claimId": 149,
+   "doc": 11335781,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.773,
+   "relevance": 0.227
+  },
+  {
+   "claimId": 152,
+   "doc": 15488881,
+   "gold": "SUPPORT",
+   "pred": "contradicted",
+   "score": 0.992,
+   "relevance": 0.715
+  },
+  {
+   "claimId": 152,
+   "doc": 16562534,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.778,
+   "relevance": 0.222
+  },
+  {
+   "claimId": 153,
+   "doc": 4702639,
+   "gold": "NOINFO",
+   "pred": "contradicted",
+   "score": 0.928,
+   "relevance": 0.542
+  },
+  {
+   "claimId": 153,
+   "doc": 7224632,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.979,
+   "relevance": 0.021
+  },
+  {
+   "claimId": 154,
+   "doc": 4702639,
+   "gold": "NOINFO",
+   "pred": "contradicted",
+   "score": 0.988,
+   "relevance": 0.54
+  },
+  {
+   "claimId": 154,
+   "doc": 8524891,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.889,
+   "relevance": 0.111
+  },
+  {
+   "claimId": 155,
+   "doc": 37549932,
+   "gold": "SUPPORT",
+   "pred": "not_addressed",
+   "score": 0.151,
+   "relevance": 0.685
+  },
+  {
+   "claimId": 155,
+   "doc": 34016944,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.795,
+   "relevance": 0.205
+  },
+  {
+   "claimId": 156,
+   "doc": 37549932,
+   "gold": "CONTRADICT",
+   "pred": "contradicted",
+   "score": 0.998,
+   "relevance": 0.687
+  },
+  {
+   "claimId": 156,
+   "doc": 8210189,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.82,
+   "relevance": 0.18
+  },
+  {
+   "claimId": 157,
+   "doc": 13439128,
+   "gold": "SUPPORT",
+   "pred": "supported",
+   "score": 0.906,
+   "relevance": 0.619
+  },
+  {
+   "claimId": 157,
+   "doc": 20649327,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.784,
+   "relevance": 0.216
+  },
+  {
+   "claimId": 159,
+   "doc": 9394119,
+   "gold": "SUPPORT",
+   "pred": "supported",
+   "score": 0.946,
+   "relevance": 0.81
+  },
+  {
+   "claimId": 159,
+   "doc": 1686881,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 1.034,
+   "relevance": -0.034
+  },
+  {
+   "claimId": 160,
+   "doc": 52874170,
+   "gold": "SUPPORT",
+   "pred": "supported",
+   "score": 0.772,
+   "relevance": 0.58
+  },
+  {
+   "claimId": 160,
+   "doc": 36991551,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.989,
+   "relevance": 0.011
+  },
+  {
+   "claimId": 161,
+   "doc": 6903077,
+   "gold": "NOINFO",
+   "pred": "not_addressed",
+   "score": 0.731,
+   "relevance": 0.47
+  },
+  {
+   "claimId": 161,
+   "doc": 24237492,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.993,
+   "relevance": 0.007
+  },
+  {
+   "claimId": 164,
+   "doc": 5824985,
+   "gold": "SUPPORT",
+   "pred": "contradicted",
+   "score": 0.997,
+   "relevance": 0.552
+  },
+  {
+   "claimId": 164,
+   "doc": 14103509,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.98,
+   "relevance": 0.02
+  },
+  {
+   "claimId": 165,
+   "doc": 5824985,
+   "gold": "SUPPORT",
+   "pred": "contradicted",
+   "score": 0.995,
+   "relevance": 0.548
+  },
+  {
+   "claimId": 165,
+   "doc": 4653837,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.9,
+   "relevance": 0.1
+  },
+  {
+   "claimId": 166,
+   "doc": 18872233,
+   "gold": "CONTRADICT",
+   "pred": "contradicted",
+   "score": 0.98,
+   "relevance": 0.77
+  },
+  {
+   "claimId": 166,
+   "doc": 32587939,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.923,
+   "relevance": 0.077
+  },
+  {
+   "claimId": 167,
+   "doc": 18872233,
+   "gold": "SUPPORT",
+   "pred": "contradicted",
+   "score": 0.982,
+   "relevance": 0.768
+  },
+  {
+   "claimId": 167,
+   "doc": 8411251,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 1.073,
+   "relevance": -0.073
+  },
+  {
+   "claimId": 168,
+   "doc": 5824985,
+   "gold": "CONTRADICT",
+   "pred": "not_addressed",
+   "score": 0.533,
+   "relevance": 0.543
+  },
+  {
+   "claimId": 168,
+   "doc": 6207111,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.761,
+   "relevance": 0.239
+  },
+  {
+   "claimId": 169,
+   "doc": 5824985,
+   "gold": "CONTRADICT",
+   "pred": "not_addressed",
+   "score": 0.148,
+   "relevance": 0.556
+  },
+  {
+   "claimId": 169,
+   "doc": 14315749,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.863,
+   "relevance": 0.137
+  },
+  {
+   "claimId": 172,
+   "doc": 12670680,
+   "gold": "SUPPORT",
+   "pred": "supported",
+   "score": 0.971,
+   "relevance": 0.742
+  },
+  {
+   "claimId": 172,
+   "doc": 27822315,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.839,
+   "relevance": 0.161
+  },
+  {
+   "claimId": 173,
+   "doc": 8126244,
+   "gold": "NOINFO",
+   "pred": "off_topic",
+   "score": 0.867,
+   "relevance": 0.133
+  },
+  {
+   "claimId": 173,
+   "doc": 11238784,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.888,
+   "relevance": 0.112
+  },
+  {
+   "claimId": 174,
+   "doc": 1710116,
+   "gold": "NOINFO",
+   "pred": "not_addressed",
+   "score": 0.333,
+   "relevance": 0.519
+  },
+  {
+   "claimId": 174,
+   "doc": 33370,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.966,
+   "relevance": 0.034
+  },
+  {
+   "claimId": 175,
+   "doc": 1710116,
+   "gold": "NOINFO",
+   "pred": "not_addressed",
+   "score": 0.645,
+   "relevance": 0.529
+  },
+  {
+   "claimId": 175,
+   "doc": 13380011,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 1.02,
+   "relevance": -0.02
+  },
+  {
+   "claimId": 176,
+   "doc": 32587939,
+   "gold": "NOINFO",
+   "pred": "not_addressed",
+   "score": 0.289,
+   "relevance": 0.388
+  },
+  {
+   "claimId": 176,
+   "doc": 3105781,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.805,
+   "relevance": 0.195
+  },
+  {
+   "claimId": 177,
+   "doc": 9669099,
+   "gold": "SUPPORT",
+   "pred": "supported",
+   "score": 0.893,
+   "relevance": 0.848
+  },
+  {
+   "claimId": 177,
+   "doc": 95764370,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 1.034,
+   "relevance": -0.034
+  },
+  {
+   "claimId": 178,
+   "doc": 16322674,
+   "gold": "CONTRADICT",
+   "pred": "contradicted",
+   "score": 0.997,
+   "relevance": 0.624
+  },
+  {
+   "claimId": 178,
+   "doc": 27123743,
+   "gold": "CONTRADICT",
+   "pred": "contradicted",
+   "score": 0.997,
+   "relevance": 0.736
+  },
+  {
+   "claimId": 178,
+   "doc": 23557241,
+   "gold": "CONTRADICT",
+   "pred": "contradicted",
+   "score": 0.981,
+   "relevance": 0.6
+  },
+  {
+   "claimId": 178,
+   "doc": 17450673,
+   "gold": "CONTRADICT",
+   "pred": "contradicted",
+   "score": 0.981,
+   "relevance": 0.678
+  },
+  {
+   "claimId": 178,
+   "doc": 8006440,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.871,
+   "relevance": 0.129
+  },
+  {
+   "claimId": 181,
+   "doc": 16966326,
+   "gold": "SUPPORT",
+   "pred": "supported",
+   "score": 0.91,
+   "relevance": 0.578
+  },
+  {
+   "claimId": 181,
+   "doc": 19922508,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.711,
+   "relevance": 0.289
+  },
+  {
+   "claimId": 182,
+   "doc": 11369420,
+   "gold": "NOINFO",
+   "pred": "not_addressed",
+   "score": 0.811,
+   "relevance": 0.384
+  },
+  {
+   "claimId": 182,
+   "doc": 20608982,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.795,
+   "relevance": 0.205
+  },
+  {
+   "claimId": 184,
+   "doc": 12827098,
+   "gold": "SUPPORT",
+   "pred": "contradicted",
+   "score": 0.999,
+   "relevance": 0.55
+  },
+  {
+   "claimId": 184,
+   "doc": 39174007,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.942,
+   "relevance": 0.058
+  },
+  {
+   "claimId": 186,
+   "doc": 16855829,
+   "gold": "NOINFO",
+   "pred": "not_addressed",
+   "score": 0.991,
+   "relevance": 0.492
+  },
+  {
+   "claimId": 186,
+   "doc": 25353658,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 1.079,
+   "relevance": -0.079
+  },
+  {
+   "claimId": 187,
+   "doc": 16855829,
+   "gold": "NOINFO",
+   "pred": "not_addressed",
+   "score": 0.961,
+   "relevance": 0.505
+  },
+  {
+   "claimId": 187,
+   "doc": 55128127,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.942,
+   "relevance": 0.058
+  },
+  {
+   "claimId": 189,
+   "doc": 4421578,
+   "gold": "SUPPORT",
+   "pred": "contradicted",
+   "score": 0.983,
+   "relevance": 0.655
+  },
+  {
+   "claimId": 189,
+   "doc": 7299977,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.826,
+   "relevance": 0.174
+  },
+  {
+   "claimId": 196,
+   "doc": 19313533,
+   "gold": "SUPPORT",
+   "pred": "not_addressed",
+   "score": 0.375,
+   "relevance": 0.538
+  },
+  {
+   "claimId": 196,
+   "doc": 6372244,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.936,
+   "relevance": 0.064
+  },
+  {
+   "claimId": 197,
+   "doc": 2177022,
+   "gold": "SUPPORT",
+   "pred": "not_addressed",
+   "score": 0.008,
+   "relevance": 0.381
+  },
+  {
+   "claimId": 197,
+   "doc": 15948830,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 1.001,
+   "relevance": -0.001
+  },
+  {
+   "claimId": 199,
+   "doc": 2177022,
+   "gold": "NOINFO",
+   "pred": "off_topic",
+   "score": 0.831,
+   "relevance": 0.169
+  },
+  {
+   "claimId": 199,
+   "doc": 12409683,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.962,
+   "relevance": 0.038
+  },
+  {
+   "claimId": 200,
+   "doc": 18231807,
+   "gold": "SUPPORT",
+   "pred": "contradicted",
+   "score": 0.919,
+   "relevance": 0.553
+  },
+  {
+   "claimId": 200,
+   "doc": 28724565,
+   "gold": "SWAPPED",
+   "pred": "not_addressed",
+   "score": 0.487,
+   "relevance": 0.303
+  },
+  {
+   "claimId": 201,
+   "doc": 2462673,
+   "gold": "SUPPORT",
+   "pred": "supported",
+   "score": 0.986,
+   "relevance": 0.667
+  },
+  {
+   "claimId": 201,
+   "doc": 16461149,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.954,
+   "relevance": 0.046
+  },
+  {
+   "claimId": 203,
+   "doc": 9558539,
+   "gold": "CONTRADICT",
+   "pred": "contradicted",
+   "score": 0.999,
+   "relevance": 0.671
+  },
+  {
+   "claimId": 203,
+   "doc": 43483151,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.955,
+   "relevance": 0.045
+  },
+  {
+   "claimId": 204,
+   "doc": 7898952,
+   "gold": "NOINFO",
+   "pred": "not_addressed",
+   "score": 0.831,
+   "relevance": 0.505
+  },
+  {
+   "claimId": 204,
+   "doc": 28149602,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.784,
+   "relevance": 0.216
+  },
+  {
+   "claimId": 205,
+   "doc": 7898952,
+   "gold": "NOINFO",
+   "pred": "not_addressed",
+   "score": 0.968,
+   "relevance": 0.475
+  },
+  {
+   "claimId": 205,
+   "doc": 470625,
+   "gold": "NOINFO",
+   "pred": "not_addressed",
+   "score": 0.953,
+   "relevance": 0.5
+  },
+  {
+   "claimId": 205,
+   "doc": 16319097,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.791,
+   "relevance": 0.209
+  },
+  {
+   "claimId": 209,
+   "doc": 32587939,
+   "gold": "NOINFO",
+   "pred": "not_addressed",
+   "score": 0.155,
+   "relevance": 0.354
+  },
+  {
+   "claimId": 209,
+   "doc": 40590358,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.972,
+   "relevance": 0.028
+  },
+  {
+   "claimId": 210,
+   "doc": 13794374,
+   "gold": "SUPPORT",
+   "pred": "supported",
+   "score": 0.984,
+   "relevance": 0.527
+  },
+  {
+   "claimId": 210,
+   "doc": 12197393,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.813,
+   "relevance": 0.187
+  },
+  {
+   "claimId": 211,
+   "doc": 13794374,
+   "gold": "NOINFO",
+   "pred": "off_topic",
+   "score": 0.723,
+   "relevance": 0.277
+  },
+  {
+   "claimId": 211,
+   "doc": 20288322,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.889,
+   "relevance": 0.111
+  },
+  {
+   "claimId": 214,
+   "doc": 13625993,
+   "gold": "NOINFO",
+   "pred": "not_addressed",
+   "score": 0.978,
+   "relevance": 0.434
+  },
+  {
+   "claimId": 214,
+   "doc": 38131471,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.915,
+   "relevance": 0.085
+  },
+  {
+   "claimId": 220,
+   "doc": 19205437,
+   "gold": "SUPPORT",
+   "pred": "supported",
+   "score": 0.978,
+   "relevance": 0.694
+  },
+  {
+   "claimId": 220,
+   "doc": 14530534,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.809,
+   "relevance": 0.191
+  },
+  {
+   "claimId": 221,
+   "doc": 19205437,
+   "gold": "CONTRADICT",
+   "pred": "contradicted",
+   "score": 0.995,
+   "relevance": 0.629
+  },
+  {
+   "claimId": 221,
+   "doc": 10165258,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.833,
+   "relevance": 0.167
+  },
+  {
+   "claimId": 222,
+   "doc": 19205437,
+   "gold": "SUPPORT",
+   "pred": "supported",
+   "score": 0.987,
+   "relevance": 0.611
+  },
+  {
+   "claimId": 222,
+   "doc": 26025820,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.784,
+   "relevance": 0.216
+  },
+  {
+   "claimId": 223,
+   "doc": 2014909,
+   "gold": "SUPPORT",
+   "pred": "not_addressed",
+   "score": 0.536,
+   "relevance": 0.588
+  },
+  {
+   "claimId": 223,
+   "doc": 39164524,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.785,
+   "relevance": 0.215
+  },
+  {
+   "claimId": 224,
+   "doc": 6944800,
+   "gold": "NOINFO",
+   "pred": "not_addressed",
+   "score": 0.611,
+   "relevance": 0.512
+  },
+  {
+   "claimId": 224,
+   "doc": 36855703,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.878,
+   "relevance": 0.122
+  },
+  {
+   "claimId": 225,
+   "doc": 6944800,
+   "gold": "NOINFO",
+   "pred": "contradicted",
+   "score": 0.984,
+   "relevance": 0.461
+  },
+  {
+   "claimId": 225,
+   "doc": 4857085,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.961,
+   "relevance": 0.039
+  },
+  {
+   "claimId": 226,
+   "doc": 6944800,
+   "gold": "NOINFO",
+   "pred": "not_addressed",
+   "score": 0.932,
+   "relevance": 0.486
+  },
+  {
+   "claimId": 226,
+   "doc": 6948886,
+   "gold": "SWAPPED",
+   "pred": "not_addressed",
+   "score": 0.897,
+   "relevance": 0.362
+  },
+  {
+   "claimId": 227,
+   "doc": 26973393,
+   "gold": "SUPPORT",
+   "pred": "supported",
+   "score": 0.995,
+   "relevance": 0.644
+  },
+  {
+   "claimId": 227,
+   "doc": 10300000,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 1.016,
+   "relevance": -0.016
+  },
+  {
+   "claimId": 228,
+   "doc": 4928057,
+   "gold": "SUPPORT",
+   "pred": "supported",
+   "score": 0.993,
+   "relevance": 0.668
+  },
+  {
+   "claimId": 228,
+   "doc": 1389264,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.895,
+   "relevance": 0.105
+  },
+  {
+   "claimId": 229,
+   "doc": 56893404,
+   "gold": "NOINFO",
+   "pred": "not_addressed",
+   "score": 0.754,
+   "relevance": 0.623
+  },
+  {
+   "claimId": 229,
+   "doc": 3912660,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.863,
+   "relevance": 0.137
+  },
+  {
+   "claimId": 235,
+   "doc": 4388470,
+   "gold": "SUPPORT",
+   "pred": "not_addressed",
+   "score": 0.578,
+   "relevance": 0.587
+  },
+  {
+   "claimId": 235,
+   "doc": 23284774,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 1.047,
+   "relevance": -0.047
+  },
+  {
+   "claimId": 241,
+   "doc": 2212067,
+   "gold": "SUPPORT",
+   "pred": "supported",
+   "score": 0.99,
+   "relevance": 0.567
+  },
+  {
+   "claimId": 241,
+   "doc": 10608822,
+   "gold": "NOINFO",
+   "pred": "not_addressed",
+   "score": 0.612,
+   "relevance": 0.488
+  },
+  {
+   "claimId": 241,
+   "doc": 31439189,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.806,
+   "relevance": 0.194
+  },
+  {
+   "claimId": 242,
+   "doc": 2212067,
+   "gold": "CONTRADICT",
+   "pred": "contradicted",
+   "score": 0.999,
+   "relevance": 0.556
+  },
+  {
+   "claimId": 242,
+   "doc": 10608822,
+   "gold": "NOINFO",
+   "pred": "contradicted",
+   "score": 0.996,
+   "relevance": 0.485
+  },
+  {
+   "claimId": 242,
+   "doc": 6588614,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.943,
+   "relevance": 0.057
+  },
+  {
+   "claimId": 243,
+   "doc": 8148122,
+   "gold": "SUPPORT",
+   "pred": "supported",
+   "score": 0.911,
+   "relevance": 0.729
+  },
+  {
+   "claimId": 243,
+   "doc": 18639989,
+   "gold": "SWAPPED",
+   "pred": "not_addressed",
+   "score": 0.301,
+   "relevance": 0.361
+  },
+  {
+   "claimId": 244,
+   "doc": 21498497,
+   "gold": "NOINFO",
+   "pred": "supported",
+   "score": 0.902,
+   "relevance": 0.686
+  },
+  {
+   "claimId": 244,
+   "doc": 8305686,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.705,
+   "relevance": 0.295
+  },
+  {
+   "claimId": 245,
+   "doc": 8447873,
+   "gold": "NOINFO",
+   "pred": "not_addressed",
+   "score": 0.098,
+   "relevance": 0.375
+  },
+  {
+   "claimId": 245,
+   "doc": 3430789,
+   "gold": "CONTRADICT",
+   "pred": "contradicted",
+   "score": 0.997,
+   "relevance": 0.66
+  },
+  {
+   "claimId": 245,
+   "doc": 5085118,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 1.077,
+   "relevance": -0.077
+  },
+  {
+   "claimId": 246,
+   "doc": 8447873,
+   "gold": "NOINFO",
+   "pred": "not_addressed",
+   "score": 0.818,
+   "relevance": 0.303
+  },
+  {
+   "claimId": 246,
+   "doc": 3430789,
+   "gold": "SUPPORT",
+   "pred": "contradicted",
+   "score": 0.985,
+   "relevance": 0.533
+  },
+  {
+   "claimId": 246,
+   "doc": 20942644,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.904,
+   "relevance": 0.096
+  },
+  {
+   "claimId": 247,
+   "doc": 13578199,
+   "gold": "NOINFO",
+   "pred": "not_addressed",
+   "score": 0.893,
+   "relevance": 0.587
+  },
+  {
+   "claimId": 247,
+   "doc": 22509015,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.939,
+   "relevance": 0.061
+  },
+  {
+   "claimId": 250,
+   "doc": 1568684,
+   "gold": "CONTRADICT",
+   "pred": "contradicted",
+   "score": 0.997,
+   "relevance": 0.617
+  },
+  {
+   "claimId": 250,
+   "doc": 40754510,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.915,
+   "relevance": 0.085
+  },
+  {
+   "claimId": 251,
+   "doc": 1568684,
+   "gold": "SUPPORT",
+   "pred": "supported",
+   "score": 0.89,
+   "relevance": 0.624
+  },
+  {
+   "claimId": 251,
+   "doc": 40323148,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.942,
+   "relevance": 0.058
+  },
+  {
+   "claimId": 253,
+   "doc": 37424881,
+   "gold": "NOINFO",
+   "pred": "not_addressed",
+   "score": 0.981,
+   "relevance": 0.594
+  },
+  {
+   "claimId": 253,
+   "doc": 6944800,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.894,
+   "relevance": 0.106
+  },
+  {
+   "claimId": 254,
+   "doc": 37424881,
+   "gold": "NOINFO",
+   "pred": "not_addressed",
+   "score": 0.991,
+   "relevance": 0.575
+  },
+  {
+   "claimId": 254,
+   "doc": 23985464,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.909,
+   "relevance": 0.091
+  },
+  {
+   "claimId": 255,
+   "doc": 5850219,
+   "gold": "NOINFO",
+   "pred": "not_addressed",
+   "score": 0.672,
+   "relevance": 0.59
+  },
+  {
+   "claimId": 255,
+   "doc": 3475317,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.863,
+   "relevance": 0.137
+  },
+  {
+   "claimId": 256,
+   "doc": 5850219,
+   "gold": "SUPPORT",
+   "pred": "not_addressed",
+   "score": 0.978,
+   "relevance": 0.631
+  },
+  {
+   "claimId": 256,
+   "doc": 32263707,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.974,
+   "relevance": 0.026
+  },
+  {
+   "claimId": 258,
+   "doc": 22080671,
+   "gold": "SUPPORT",
+   "pred": "not_addressed",
+   "score": 0.911,
+   "relevance": 0.52
+  },
+  {
+   "claimId": 258,
+   "doc": 10012166,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.811,
+   "relevance": 0.189
+  },
+  {
+   "claimId": 259,
+   "doc": 8883846,
+   "gold": "NOINFO",
+   "pred": "not_addressed",
+   "score": 0.911,
+   "relevance": 0.389
+  },
+  {
+   "claimId": 259,
+   "doc": 9226649,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.915,
+   "relevance": 0.085
+  },
+  {
+   "claimId": 262,
+   "doc": 14610165,
+   "gold": "NOINFO",
+   "pred": "not_addressed",
+   "score": 0.362,
+   "relevance": 0.431
+  },
+  {
+   "claimId": 262,
+   "doc": 24443043,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.976,
+   "relevance": 0.024
+  },
+  {
+   "claimId": 263,
+   "doc": 11328820,
+   "gold": "CONTRADICT",
+   "pred": "supported",
+   "score": 0.97,
+   "relevance": 0.532
+  },
+  {
+   "claimId": 263,
+   "doc": 30041340,
+   "gold": "CONTRADICT",
+   "pred": "not_addressed",
+   "score": 0.418,
+   "relevance": 0.578
+  },
+  {
+   "claimId": 263,
+   "doc": 14853989,
+   "gold": "NOINFO",
+   "pred": "not_addressed",
+   "score": 0.69,
+   "relevance": 0.527
+  },
+  {
+   "claimId": 263,
+   "doc": 3173489,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.808,
+   "relevance": 0.192
+  },
+  {
+   "claimId": 264,
+   "doc": 11328820,
+   "gold": "SUPPORT",
+   "pred": "supported",
+   "score": 0.9,
+   "relevance": 0.602
+  },
+  {
+   "claimId": 264,
+   "doc": 34074902,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 1.09,
+   "relevance": -0.09
+  },
+  {
+   "claimId": 265,
+   "doc": 2033917,
+   "gold": "SUPPORT",
+   "pred": "supported",
+   "score": 0.987,
+   "relevance": 0.788
+  },
+  {
+   "claimId": 265,
+   "doc": 10795063,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.845,
+   "relevance": 0.155
+  },
+  {
+   "claimId": 266,
+   "doc": 22405338,
+   "gold": "SUPPORT",
+   "pred": "supported",
+   "score": 0.942,
+   "relevance": 0.482
+  },
+  {
+   "claimId": 266,
+   "doc": 7948486,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.843,
+   "relevance": 0.157
+  },
+  {
+   "claimId": 267,
+   "doc": 5912283,
+   "gold": "CONTRADICT",
+   "pred": "contradicted",
+   "score": 0.999,
+   "relevance": 0.669
+  },
+  {
+   "claimId": 267,
+   "doc": 31554917,
+   "gold": "NOINFO",
+   "pred": "not_addressed",
+   "score": 0.831,
+   "relevance": 0.484
+  },
+  {
+   "claimId": 267,
+   "doc": 21363424,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.906,
+   "relevance": 0.094
+  },
+  {
+   "claimId": 272,
+   "doc": 11614737,
+   "gold": "SUPPORT",
+   "pred": "supported",
+   "score": 0.984,
+   "relevance": 0.717
+  },
+  {
+   "claimId": 272,
+   "doc": 14915566,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 1.031,
+   "relevance": -0.031
+  },
+  {
+   "claimId": 277,
+   "doc": 14376683,
+   "gold": "SUPPORT",
+   "pred": "not_addressed",
+   "score": 0.374,
+   "relevance": 0.687
+  },
+  {
+   "claimId": 277,
+   "doc": 18852643,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.997,
+   "relevance": 0.003
+  },
+  {
+   "claimId": 278,
+   "doc": 14376683,
+   "gold": "CONTRADICT",
+   "pred": "contradicted",
+   "score": 0.993,
+   "relevance": 0.699
+  },
+  {
+   "claimId": 278,
+   "doc": 42065070,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.779,
+   "relevance": 0.221
+  },
+  {
+   "claimId": 280,
+   "doc": 25001628,
+   "gold": "SUPPORT",
+   "pred": "not_addressed",
+   "score": 0.213,
+   "relevance": 0.672
+  },
+  {
+   "claimId": 280,
+   "doc": 14121786,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.905,
+   "relevance": 0.095
+  },
+  {
+   "claimId": 281,
+   "doc": 4632921,
+   "gold": "NOINFO",
+   "pred": "not_addressed",
+   "score": 0.44,
+   "relevance": 0.523
+  },
+  {
+   "claimId": 281,
+   "doc": 76776022,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.953,
+   "relevance": 0.047
+  },
+  {
+   "claimId": 283,
+   "doc": 1974176,
+   "gold": "CONTRADICT",
+   "pred": "contradicted",
+   "score": 0.999,
+   "relevance": 0.778
+  },
+  {
+   "claimId": 283,
+   "doc": 2061878,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.86,
+   "relevance": 0.14
+  },
+  {
+   "claimId": 285,
+   "doc": 5548081,
+   "gold": "NOINFO",
+   "pred": "not_addressed",
+   "score": 0.845,
+   "relevance": 0.35
+  },
+  {
+   "claimId": 285,
+   "doc": 20302714,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.998,
+   "relevance": 0.002
+  },
+  {
+   "claimId": 286,
+   "doc": 4709641,
+   "gold": "SUPPORT",
+   "pred": "contradicted",
+   "score": 0.963,
+   "relevance": 0.705
+  },
+  {
+   "claimId": 286,
+   "doc": 22874817,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.847,
+   "relevance": 0.153
+  },
+  {
+   "claimId": 287,
+   "doc": 4709641,
+   "gold": "CONTRADICT",
+   "pred": "contradicted",
+   "score": 0.999,
+   "relevance": 0.698
+  },
+  {
+   "claimId": 287,
+   "doc": 4429388,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.72,
+   "relevance": 0.28
+  },
+  {
+   "claimId": 290,
+   "doc": 15048300,
+   "gold": "CONTRADICT",
+   "pred": "contradicted",
+   "score": 0.999,
+   "relevance": 0.597
+  },
+  {
+   "claimId": 290,
+   "doc": 21232018,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 1.038,
+   "relevance": -0.038
+  },
+  {
+   "claimId": 292,
+   "doc": 15048300,
+   "gold": "SUPPORT",
+   "pred": "supported",
+   "score": 0.963,
+   "relevance": 0.465
+  },
+  {
+   "claimId": 292,
+   "doc": 27274441,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.981,
+   "relevance": 0.019
+  },
+  {
+   "claimId": 293,
+   "doc": 10874408,
+   "gold": "NOINFO",
+   "pred": "not_addressed",
+   "score": 0.862,
+   "relevance": 0.511
+  },
+  {
+   "claimId": 293,
+   "doc": 20326526,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 1.105,
+   "relevance": -0.105
+  },
+  {
+   "claimId": 296,
+   "doc": 4398832,
+   "gold": "SUPPORT",
+   "pred": "contradicted",
+   "score": 0.961,
+   "relevance": 0.606
+  },
+  {
+   "claimId": 296,
+   "doc": 1469751,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.82,
+   "relevance": 0.18
+  },
+  {
+   "claimId": 299,
+   "doc": 39381118,
+   "gold": "CONTRADICT",
+   "pred": "supported",
+   "score": 0.859,
+   "relevance": 0.697
+  },
+  {
+   "claimId": 299,
+   "doc": 38799797,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 1.093,
+   "relevance": -0.093
+  },
+  {
+   "claimId": 301,
+   "doc": 3553087,
+   "gold": "NOINFO",
+   "pred": "not_addressed",
+   "score": 0.893,
+   "relevance": 0.44
+  },
+  {
+   "claimId": 301,
+   "doc": 15058155,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.762,
+   "relevance": 0.238
+  },
+  {
+   "claimId": 304,
+   "doc": 14797520,
+   "gold": "NOINFO",
+   "pred": "contradicted",
+   "score": 0.99,
+   "relevance": 0.42
+  },
+  {
+   "claimId": 304,
+   "doc": 13780287,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.821,
+   "relevance": 0.179
+  },
+  {
+   "claimId": 305,
+   "doc": 14797520,
+   "gold": "SUPPORT",
+   "pred": "supported",
+   "score": 0.776,
+   "relevance": 0.529
+  },
+  {
+   "claimId": 305,
+   "doc": 32450297,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.903,
+   "relevance": 0.097
+  },
+  {
+   "claimId": 306,
+   "doc": 7821634,
+   "gold": "CONTRADICT",
+   "pred": "contradicted",
+   "score": 0.997,
+   "relevance": 0.522
+  },
+  {
+   "claimId": 306,
+   "doc": 26652147,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.952,
+   "relevance": 0.048
+  },
+  {
+   "claimId": 308,
+   "doc": 7821634,
+   "gold": "CONTRADICT",
+   "pred": "contradicted",
+   "score": 0.999,
+   "relevance": 0.578
+  },
+  {
+   "claimId": 308,
+   "doc": 4414481,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.797,
+   "relevance": 0.203
+  },
+  {
+   "claimId": 309,
+   "doc": 7821634,
+   "gold": "SUPPORT",
+   "pred": "supported",
+   "score": 0.995,
+   "relevance": 0.517
+  },
+  {
+   "claimId": 309,
+   "doc": 39264456,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.827,
+   "relevance": 0.173
+  },
+  {
+   "claimId": 310,
+   "doc": 6173523,
+   "gold": "NOINFO",
+   "pred": "off_topic",
+   "score": 0.706,
+   "relevance": 0.294
+  },
+  {
+   "claimId": 310,
+   "doc": 9669099,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.856,
+   "relevance": 0.144
+  },
+  {
+   "claimId": 313,
+   "doc": 6173523,
+   "gold": "NOINFO",
+   "pred": "off_topic",
+   "score": 0.7,
+   "relevance": 0.3
+  },
+  {
+   "claimId": 313,
+   "doc": 2727303,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.944,
+   "relevance": 0.056
+  },
+  {
+   "claimId": 315,
+   "doc": 3701541,
+   "gold": "NOINFO",
+   "pred": "off_topic",
+   "score": 0.714,
+   "relevance": 0.286
+  },
+  {
+   "claimId": 315,
+   "doc": 6148876,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.867,
+   "relevance": 0.133
+  },
+  {
+   "claimId": 316,
+   "doc": 712078,
+   "gold": "NOINFO",
+   "pred": "not_addressed",
+   "score": 0.771,
+   "relevance": 0.385
+  },
+  {
+   "claimId": 316,
+   "doc": 1831916,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.894,
+   "relevance": 0.106
+  },
+  {
+   "claimId": 317,
+   "doc": 4506414,
+   "gold": "CONTRADICT",
+   "pred": "contradicted",
+   "score": 0.978,
+   "relevance": 0.414
+  },
+  {
+   "claimId": 317,
+   "doc": 27078065,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.902,
+   "relevance": 0.098
+  },
+  {
+   "claimId": 323,
+   "doc": 2014909,
+   "gold": "NOINFO",
+   "pred": "off_topic",
+   "score": 0.704,
+   "relevance": 0.296
+  },
+  {
+   "claimId": 323,
+   "doc": 27243019,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.863,
+   "relevance": 0.137
+  },
+  {
+   "claimId": 325,
+   "doc": 40349336,
+   "gold": "NOINFO",
+   "pred": "not_addressed",
+   "score": 0.002,
+   "relevance": 0.357
+  },
+  {
+   "claimId": 325,
+   "doc": 19994006,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.881,
+   "relevance": 0.119
+  },
+  {
+   "claimId": 326,
+   "doc": 40349336,
+   "gold": "NOINFO",
+   "pred": "not_addressed",
+   "score": 0.88,
+   "relevance": 0.361
+  },
+  {
+   "claimId": 326,
+   "doc": 356218,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.798,
+   "relevance": 0.202
+  },
+  {
+   "claimId": 330,
+   "doc": 9505448,
+   "gold": "CONTRADICT",
+   "pred": "off_topic",
+   "score": 0.702,
+   "relevance": 0.298
+  },
+  {
+   "claimId": 330,
+   "doc": 12871281,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.922,
+   "relevance": 0.078
+  },
+  {
+   "claimId": 331,
+   "doc": 9505448,
+   "gold": "CONTRADICT",
+   "pred": "off_topic",
+   "score": 0.708,
+   "relevance": 0.292
+  },
+  {
+   "claimId": 331,
+   "doc": 31387717,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.894,
+   "relevance": 0.106
+  },
+  {
+   "claimId": 332,
+   "doc": 29023309,
+   "gold": "CONTRADICT",
+   "pred": "contradicted",
+   "score": 0.998,
+   "relevance": 0.824
+  },
+  {
+   "claimId": 332,
+   "doc": 13952658,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.753,
+   "relevance": 0.247
+  },
+  {
+   "claimId": 333,
+   "doc": 29023309,
+   "gold": "SUPPORT",
+   "pred": "supported",
+   "score": 0.995,
+   "relevance": 0.823
+  },
+  {
+   "claimId": 333,
+   "doc": 4939312,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 1.111,
+   "relevance": -0.111
+  },
+  {
+   "claimId": 334,
+   "doc": 25079962,
+   "gold": "SUPPORT",
+   "pred": "supported",
+   "score": 0.989,
+   "relevance": 0.591
+  },
+  {
+   "claimId": 334,
+   "doc": 6173523,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.989,
+   "relevance": 0.011
+  },
+  {
+   "claimId": 335,
+   "doc": 1780819,
+   "gold": "SUPPORT",
+   "pred": "supported",
+   "score": 0.943,
+   "relevance": 0.592
+  },
+  {
+   "claimId": 335,
+   "doc": 4422723,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.712,
+   "relevance": 0.288
+  },
+  {
+   "claimId": 336,
+   "doc": 2097256,
+   "gold": "NOINFO",
+   "pred": "not_addressed",
+   "score": 0.399,
+   "relevance": 0.452
+  },
+  {
+   "claimId": 336,
+   "doc": 20781656,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 1.095,
+   "relevance": -0.095
+  },
+  {
+   "claimId": 337,
+   "doc": 2097256,
+   "gold": "NOINFO",
+   "pred": "not_addressed",
+   "score": 0.339,
+   "relevance": 0.461
+  },
+  {
+   "claimId": 337,
+   "doc": 20179918,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 1.032,
+   "relevance": -0.032
+  },
+  {
+   "claimId": 339,
+   "doc": 23349986,
+   "gold": "SUPPORT",
+   "pred": "contradicted",
+   "score": 0.996,
+   "relevance": 0.611
+  },
+  {
+   "claimId": 339,
+   "doc": 9217800,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 1.047,
+   "relevance": -0.047
+  },
+  {
+   "claimId": 340,
+   "doc": 7098463,
+   "gold": "SUPPORT",
+   "pred": "supported",
+   "score": 0.841,
+   "relevance": 0.746
+  },
+  {
+   "claimId": 340,
+   "doc": 23148978,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.953,
+   "relevance": 0.047
+  },
+  {
+   "claimId": 341,
+   "doc": 7098463,
+   "gold": "CONTRADICT",
+   "pred": "contradicted",
+   "score": 0.947,
+   "relevance": 0.734
+  },
+  {
+   "claimId": 341,
+   "doc": 3610282,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.767,
+   "relevance": 0.233
+  },
+  {
+   "claimId": 342,
+   "doc": 7873737,
+   "gold": "NOINFO",
+   "pred": "contradicted",
+   "score": 0.992,
+   "relevance": 0.54
+  },
+  {
+   "claimId": 342,
+   "doc": 5884524,
+   "gold": "CONTRADICT",
+   "pred": "contradicted",
+   "score": 0.981,
+   "relevance": 0.642
+  },
+  {
+   "claimId": 342,
+   "doc": 35004872,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 1.028,
+   "relevance": -0.028
+  },
+  {
+   "claimId": 345,
+   "doc": 4394817,
+   "gold": "NOINFO",
+   "pred": "not_addressed",
+   "score": 0.376,
+   "relevance": 0.482
+  },
+  {
+   "claimId": 345,
+   "doc": 3127341,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.759,
+   "relevance": 0.241
+  },
+  {
+   "claimId": 346,
+   "doc": 11902109,
+   "gold": "CONTRADICT",
+   "pred": "not_addressed",
+   "score": 0.53,
+   "relevance": 0.518
+  },
+  {
+   "claimId": 346,
+   "doc": 94365950,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 1.021,
+   "relevance": -0.021
+  },
+  {
+   "claimId": 347,
+   "doc": 11902109,
+   "gold": "SUPPORT",
+   "pred": "not_addressed",
+   "score": 0.903,
+   "relevance": 0.501
+  },
+  {
+   "claimId": 347,
+   "doc": 4085204,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.743,
+   "relevance": 0.257
+  },
+  {
+   "claimId": 349,
+   "doc": 13497630,
+   "gold": "CONTRADICT",
+   "pred": "contradicted",
+   "score": 0.992,
+   "relevance": 0.607
+  },
+  {
+   "claimId": 349,
+   "doc": 7396492,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.971,
+   "relevance": 0.029
+  },
+  {
+   "claimId": 351,
+   "doc": 14658685,
+   "gold": "NOINFO",
+   "pred": "not_addressed",
+   "score": 0.338,
+   "relevance": 0.367
+  },
+  {
+   "claimId": 351,
+   "doc": 2522977,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 1.073,
+   "relevance": -0.073
+  },
+  {
+   "claimId": 352,
+   "doc": 14658685,
+   "gold": "NOINFO",
+   "pred": "off_topic",
+   "score": 0.817,
+   "relevance": 0.183
+  },
+  {
+   "claimId": 352,
+   "doc": 24335068,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.867,
+   "relevance": 0.133
+  },
+  {
+   "claimId": 355,
+   "doc": 12800122,
+   "gold": "SUPPORT",
+   "pred": "not_addressed",
+   "score": 0.353,
+   "relevance": 0.573
+  },
+  {
+   "claimId": 355,
+   "doc": 38380061,
+   "gold": "SUPPORT",
+   "pred": "supported",
+   "score": 0.917,
+   "relevance": 0.67
+  },
+  {
+   "claimId": 355,
+   "doc": 13878643,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.911,
+   "relevance": 0.089
+  },
+  {
+   "claimId": 356,
+   "doc": 6144337,
+   "gold": "SUPPORT",
+   "pred": "contradicted",
+   "score": 0.92,
+   "relevance": 0.531
+  },
+  {
+   "claimId": 356,
+   "doc": 23912923,
+   "gold": "SWAPPED",
+   "pred": "not_addressed",
+   "score": 0.138,
+   "relevance": 0.362
+  },
+  {
+   "claimId": 357,
+   "doc": 18111172,
+   "gold": "NOINFO",
+   "pred": "not_addressed",
+   "score": 0.904,
+   "relevance": 0.642
+  },
+  {
+   "claimId": 357,
+   "doc": 888896,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 1.015,
+   "relevance": -0.015
+  },
+  {
+   "claimId": 358,
+   "doc": 18111172,
+   "gold": "NOINFO",
+   "pred": "not_addressed",
+   "score": 0.928,
+   "relevance": 0.648
+  },
+  {
+   "claimId": 358,
+   "doc": 1744752,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.77,
+   "relevance": 0.23
+  },
+  {
+   "claimId": 361,
+   "doc": 38587347,
+   "gold": "NOINFO",
+   "pred": "not_addressed",
+   "score": 0.945,
+   "relevance": 0.647
+  },
+  {
+   "claimId": 361,
+   "doc": 7912,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.824,
+   "relevance": 0.176
+  },
+  {
+   "claimId": 363,
+   "doc": 5386514,
+   "gold": "NOINFO",
+   "pred": "contradicted",
+   "score": 0.92,
+   "relevance": 0.417
+  },
+  {
+   "claimId": 363,
+   "doc": 3514072,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.885,
+   "relevance": 0.115
+  },
+  {
+   "claimId": 364,
+   "doc": 1550937,
+   "gold": "NOINFO",
+   "pred": "not_addressed",
+   "score": 0.602,
+   "relevance": 0.356
+  },
+  {
+   "claimId": 364,
+   "doc": 15856466,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.849,
+   "relevance": 0.151
+  },
+  {
+   "claimId": 365,
+   "doc": 600437,
+   "gold": "NOINFO",
+   "pred": "not_addressed",
+   "score": 0.338,
+   "relevance": 0.637
+  },
+  {
+   "claimId": 365,
+   "doc": 1759213,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 1.047,
+   "relevance": -0.047
+  },
+  {
+   "claimId": 366,
+   "doc": 13956305,
+   "gold": "SUPPORT",
+   "pred": "not_addressed",
+   "score": 0.956,
+   "relevance": 0.774
+  },
+  {
+   "claimId": 366,
+   "doc": 85665741,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.814,
+   "relevance": 0.186
+  },
+  {
+   "claimId": 367,
+   "doc": 27099731,
+   "gold": "SUPPORT",
+   "pred": "supported",
+   "score": 0.967,
+   "relevance": 0.605
+  },
+  {
+   "claimId": 367,
+   "doc": 9283422,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.995,
+   "relevance": 0.005
+  },
+  {
+   "claimId": 368,
+   "doc": 27099731,
+   "gold": "CONTRADICT",
+   "pred": "contradicted",
+   "score": 0.998,
+   "relevance": 0.596
+  },
+  {
+   "claimId": 368,
+   "doc": 4391121,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.971,
+   "relevance": 0.029
+  },
+  {
+   "claimId": 369,
+   "doc": 6826100,
+   "gold": "SUPPORT",
+   "pred": "supported",
+   "score": 0.995,
+   "relevance": 0.738
+  },
+  {
+   "claimId": 369,
+   "doc": 5956016,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.849,
+   "relevance": 0.151
+  },
+  {
+   "claimId": 370,
+   "doc": 1550937,
+   "gold": "SUPPORT",
+   "pred": "supported",
+   "score": 0.949,
+   "relevance": 0.642
+  },
+  {
+   "claimId": 370,
+   "doc": 9638032,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.751,
+   "relevance": 0.249
+  },
+  {
+   "claimId": 371,
+   "doc": 1550937,
+   "gold": "SUPPORT",
+   "pred": "supported",
+   "score": 0.968,
+   "relevance": 0.691
+  },
+  {
+   "claimId": 371,
+   "doc": 14700857,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.978,
+   "relevance": 0.022
+  },
+  {
+   "claimId": 372,
+   "doc": 24922825,
+   "gold": "SUPPORT",
+   "pred": "not_addressed",
+   "score": 0.674,
+   "relevance": 0.705
+  },
+  {
+   "claimId": 372,
+   "doc": 16736872,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 1.013,
+   "relevance": -0.013
+  },
+  {
+   "claimId": 375,
+   "doc": 1522647,
+   "gold": "SUPPORT",
+   "pred": "supported",
+   "score": 0.966,
+   "relevance": 0.616
+  },
+  {
+   "claimId": 375,
+   "doc": 72180760,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.948,
+   "relevance": 0.052
+  },
+  {
+   "claimId": 376,
+   "doc": 22401061,
+   "gold": "NOINFO",
+   "pred": "not_addressed",
+   "score": 0.996,
+   "relevance": 0.727
+  },
+  {
+   "claimId": 376,
+   "doc": 24979644,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.868,
+   "relevance": 0.132
+  },
+  {
+   "claimId": 377,
+   "doc": 18810195,
+   "gold": "NOINFO",
+   "pred": "not_addressed",
+   "score": 0.419,
+   "relevance": 0.403
+  },
+  {
+   "claimId": 377,
+   "doc": 20738970,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.864,
+   "relevance": 0.136
+  },
+  {
+   "claimId": 378,
+   "doc": 45154987,
+   "gold": "SUPPORT",
+   "pred": "contradicted",
+   "score": 0.981,
+   "relevance": 0.492
+  },
+  {
+   "claimId": 378,
+   "doc": 10534299,
+   "gold": "SUPPORT",
+   "pred": "supported",
+   "score": 0.933,
+   "relevance": 0.394
+  },
+  {
+   "claimId": 378,
+   "doc": 11886686,
+   "gold": "SUPPORT",
+   "pred": "not_addressed",
+   "score": 0.359,
+   "relevance": 0.494
+  },
+  {
+   "claimId": 378,
+   "doc": 25007443,
+   "gold": "NOINFO",
+   "pred": "not_addressed",
+   "score": 0.776,
+   "relevance": 0.406
+  },
+  {
+   "claimId": 378,
+   "doc": 17150648,
+   "gold": "SUPPORT",
+   "pred": "contradicted",
+   "score": 0.969,
+   "relevance": 0.53
+  },
+  {
+   "claimId": 378,
+   "doc": 4416964,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 1.049,
+   "relevance": -0.049
+  },
+  {
+   "claimId": 379,
+   "doc": 19005293,
+   "gold": "CONTRADICT",
+   "pred": "contradicted",
+   "score": 0.998,
+   "relevance": 0.57
+  },
+  {
+   "claimId": 379,
+   "doc": 8219248,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.801,
+   "relevance": 0.199
+  },
+  {
+   "claimId": 381,
+   "doc": 18340282,
+   "gold": "SUPPORT",
+   "pred": "supported",
+   "score": 0.992,
+   "relevance": 0.579
+  },
+  {
+   "claimId": 381,
+   "doc": 29366489,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.728,
+   "relevance": 0.272
+  },
+  {
+   "claimId": 382,
+   "doc": 11659421,
+   "gold": "SUPPORT",
+   "pred": "not_addressed",
+   "score": 0.862,
+   "relevance": 0.398
+  },
+  {
+   "claimId": 382,
+   "doc": 26283293,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.827,
+   "relevance": 0.173
+  },
+  {
+   "claimId": 383,
+   "doc": 13770184,
+   "gold": "NOINFO",
+   "pred": "not_addressed",
+   "score": 0.969,
+   "relevance": 0.405
+  },
+  {
+   "claimId": 383,
+   "doc": 15997009,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.858,
+   "relevance": 0.142
+  },
+  {
+   "claimId": 389,
+   "doc": 1148122,
+   "gold": "NOINFO",
+   "pred": "not_addressed",
+   "score": 0.973,
+   "relevance": 0.572
+  },
+  {
+   "claimId": 389,
+   "doc": 2452989,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.83,
+   "relevance": 0.17
+  },
+  {
+   "claimId": 390,
+   "doc": 1148122,
+   "gold": "NOINFO",
+   "pred": "not_addressed",
+   "score": 0.963,
+   "relevance": 0.52
+  },
+  {
+   "claimId": 390,
+   "doc": 25513319,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.862,
+   "relevance": 0.138
+  },
+  {
+   "claimId": 391,
+   "doc": 1148122,
+   "gold": "NOINFO",
+   "pred": "not_addressed",
+   "score": 0.965,
+   "relevance": 0.548
+  },
+  {
+   "claimId": 391,
+   "doc": 26019505,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.875,
+   "relevance": 0.125
+  },
+  {
+   "claimId": 392,
+   "doc": 1148122,
+   "gold": "NOINFO",
+   "pred": "not_addressed",
+   "score": 0.7,
+   "relevance": 0.498
+  },
+  {
+   "claimId": 392,
+   "doc": 1695604,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.758,
+   "relevance": 0.242
+  },
+  {
+   "claimId": 393,
+   "doc": 1148122,
+   "gold": "NOINFO",
+   "pred": "not_addressed",
+   "score": 0.813,
+   "relevance": 0.534
+  },
+  {
+   "claimId": 393,
+   "doc": 3230557,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.85,
+   "relevance": 0.15
+  },
+  {
+   "claimId": 394,
+   "doc": 11360768,
+   "gold": "SUPPORT",
+   "pred": "not_addressed",
+   "score": 0.683,
+   "relevance": 0.52
+  },
+  {
+   "claimId": 394,
+   "doc": 9505448,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.923,
+   "relevance": 0.077
+  },
+  {
+   "claimId": 396,
+   "doc": 1456068,
+   "gold": "CONTRADICT",
+   "pred": "contradicted",
+   "score": 0.999,
+   "relevance": 0.664
+  },
+  {
+   "claimId": 396,
+   "doc": 6176498,
+   "gold": "SWAPPED",
+   "pred": "not_addressed",
+   "score": 0.092,
+   "relevance": 0.302
+  },
+  {
+   "claimId": 397,
+   "doc": 1456068,
+   "gold": "SUPPORT",
+   "pred": "supported",
+   "score": 0.911,
+   "relevance": 0.657
+  },
+  {
+   "claimId": 397,
+   "doc": 7451607,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 1.067,
+   "relevance": -0.067
+  },
+  {
+   "claimId": 398,
+   "doc": 8883846,
+   "gold": "NOINFO",
+   "pred": "not_addressed",
+   "score": 0.922,
+   "relevance": 0.375
+  },
+  {
+   "claimId": 398,
+   "doc": 22312627,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.842,
+   "relevance": 0.158
+  },
+  {
+   "claimId": 400,
+   "doc": 791050,
+   "gold": "CONTRADICT",
+   "pred": "contradicted",
+   "score": 0.999,
+   "relevance": 0.82
+  },
+  {
+   "claimId": 400,
+   "doc": 18909530,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 1.114,
+   "relevance": -0.114
+  },
+  {
+   "claimId": 401,
+   "doc": 5633876,
+   "gold": "NOINFO",
+   "pred": "not_addressed",
+   "score": 0.275,
+   "relevance": 0.347
+  },
+  {
+   "claimId": 401,
+   "doc": 35085326,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.888,
+   "relevance": 0.112
+  },
+  {
+   "claimId": 403,
+   "doc": 1921218,
+   "gold": "NOINFO",
+   "pred": "not_addressed",
+   "score": 0.903,
+   "relevance": 0.341
+  },
+  {
+   "claimId": 403,
+   "doc": 18062308,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.794,
+   "relevance": 0.206
+  },
+  {
+   "claimId": 404,
+   "doc": 1921218,
+   "gold": "NOINFO",
+   "pred": "not_addressed",
+   "score": 0.974,
+   "relevance": 0.334
+  },
+  {
+   "claimId": 404,
+   "doc": 35651106,
+   "gold": "SWAPPED",
+   "pred": "not_addressed",
+   "score": 0.993,
+   "relevance": 0.342
+  },
+  {
+   "claimId": 406,
+   "doc": 6796297,
+   "gold": "NOINFO",
+   "pred": "not_addressed",
+   "score": 0.437,
+   "relevance": 0.424
+  },
+  {
+   "claimId": 406,
+   "doc": 16495649,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 1.115,
+   "relevance": -0.115
+  },
+  {
+   "claimId": 407,
+   "doc": 9889151,
+   "gold": "NOINFO",
+   "pred": "not_addressed",
+   "score": 0.734,
+   "relevance": 0.507
+  },
+  {
+   "claimId": 407,
+   "doc": 3805841,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.755,
+   "relevance": 0.245
+  },
+  {
+   "claimId": 413,
+   "doc": 6309659,
+   "gold": "CONTRADICT",
+   "pred": "supported",
+   "score": 0.762,
+   "relevance": 0.552
+  },
+  {
+   "claimId": 413,
+   "doc": 22544171,
+   "gold": "SWAPPED",
+   "pred": "not_addressed",
+   "score": 0.903,
+   "relevance": 0.307
+  },
+  {
+   "claimId": 414,
+   "doc": 6309659,
+   "gold": "SUPPORT",
+   "pred": "not_addressed",
+   "score": 0.355,
+   "relevance": 0.506
+  },
+  {
+   "claimId": 414,
+   "doc": 16728949,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.808,
+   "relevance": 0.192
+  },
+  {
+   "claimId": 416,
+   "doc": 6309659,
+   "gold": "SUPPORT",
+   "pred": "not_addressed",
+   "score": 0.669,
+   "relevance": 0.456
+  },
+  {
+   "claimId": 416,
+   "doc": 17539488,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.904,
+   "relevance": 0.096
+  },
+  {
+   "claimId": 417,
+   "doc": 6309659,
+   "gold": "CONTRADICT",
+   "pred": "not_addressed",
+   "score": 0.13,
+   "relevance": 0.46
+  },
+  {
+   "claimId": 417,
+   "doc": 27866735,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.9,
+   "relevance": 0.1
+  },
+  {
+   "claimId": 418,
+   "doc": 16660256,
+   "gold": "NOINFO",
+   "pred": "not_addressed",
+   "score": 0.306,
+   "relevance": 0.395
+  },
+  {
+   "claimId": 418,
+   "doc": 85693958,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.879,
+   "relevance": 0.121
+  },
+  {
+   "claimId": 420,
+   "doc": 9315213,
+   "gold": "SUPPORT",
+   "pred": "supported",
+   "score": 0.984,
+   "relevance": 0.711
+  },
+  {
+   "claimId": 420,
+   "doc": 21590125,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.957,
+   "relevance": 0.043
+  },
+  {
+   "claimId": 422,
+   "doc": 11172205,
+   "gold": "NOINFO",
+   "pred": "not_addressed",
+   "score": 0.8,
+   "relevance": 0.327
+  },
+  {
+   "claimId": 422,
+   "doc": 24285403,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 1.054,
+   "relevance": -0.054
+  },
+  {
+   "claimId": 423,
+   "doc": 8595678,
+   "gold": "NOINFO",
+   "pred": "not_addressed",
+   "score": 0.893,
+   "relevance": 0.584
+  },
+  {
+   "claimId": 423,
+   "doc": 37336085,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.746,
+   "relevance": 0.254
+  },
+  {
+   "claimId": 425,
+   "doc": 33257464,
+   "gold": "NOINFO",
+   "pred": "supported",
+   "score": 0.837,
+   "relevance": 0.659
+  },
+  {
+   "claimId": 425,
+   "doc": 9748934,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.932,
+   "relevance": 0.068
+  },
+  {
+   "claimId": 426,
+   "doc": 16728949,
+   "gold": "SUPPORT",
+   "pred": "not_addressed",
+   "score": 0.497,
+   "relevance": 0.562
+  },
+  {
+   "claimId": 426,
+   "doc": 40754510,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.909,
+   "relevance": 0.091
+  },
+  {
+   "claimId": 428,
+   "doc": 16728949,
+   "gold": "SUPPORT",
+   "pred": "not_addressed",
+   "score": 0.896,
+   "relevance": 0.548
+  },
+  {
+   "claimId": 428,
+   "doc": 16086778,
+   "gold": "SWAPPED",
+   "pred": "not_addressed",
+   "score": 0.568,
+   "relevance": 0.396
+  },
+  {
+   "claimId": 429,
+   "doc": 36540079,
+   "gold": "NOINFO",
+   "pred": "not_addressed",
+   "score": 0.754,
+   "relevance": 0.566
+  },
+  {
+   "claimId": 429,
+   "doc": 37164306,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.904,
+   "relevance": 0.096
+  },
+  {
+   "claimId": 430,
+   "doc": 28937856,
+   "gold": "CONTRADICT",
+   "pred": "not_addressed",
+   "score": 0.911,
+   "relevance": 0.463
+  },
+  {
+   "claimId": 430,
+   "doc": 45651303,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.896,
+   "relevance": 0.104
+  },
+  {
+   "claimId": 432,
+   "doc": 8002887,
+   "gold": "SUPPORT",
+   "pred": "not_addressed",
+   "score": 0.122,
+   "relevance": 0.786
+  },
+  {
+   "claimId": 432,
+   "doc": 42373943,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 1.048,
+   "relevance": -0.048
+  },
+  {
+   "claimId": 434,
+   "doc": 9500590,
+   "gold": "NOINFO",
+   "pred": "not_addressed",
+   "score": 0.276,
+   "relevance": 0.558
+  },
+  {
+   "claimId": 434,
+   "doc": 36211049,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 1.134,
+   "relevance": -0.134
+  },
+  {
+   "claimId": 435,
+   "doc": 9500590,
+   "gold": "NOINFO",
+   "pred": "not_addressed",
+   "score": 0.745,
+   "relevance": 0.571
+  },
+  {
+   "claimId": 435,
+   "doc": 18379855,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.924,
+   "relevance": 0.076
+  },
+  {
+   "claimId": 441,
+   "doc": 2014909,
+   "gold": "SUPPORT",
+   "pred": "supported",
+   "score": 0.837,
+   "relevance": 0.514
+  },
+  {
+   "claimId": 441,
+   "doc": 1070920,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.896,
+   "relevance": 0.104
+  },
+  {
+   "claimId": 444,
+   "doc": 10165258,
+   "gold": "SUPPORT",
+   "pred": "supported",
+   "score": 0.889,
+   "relevance": 0.773
+  },
+  {
+   "claimId": 444,
+   "doc": 24770122,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 1.038,
+   "relevance": -0.038
+  },
+  {
+   "claimId": 445,
+   "doc": 10165258,
+   "gold": "SUPPORT",
+   "pred": "supported",
+   "score": 0.873,
+   "relevance": 0.758
+  },
+  {
+   "claimId": 445,
+   "doc": 2338488,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 1.02,
+   "relevance": -0.02
+  },
+  {
+   "claimId": 447,
+   "doc": 2052720,
+   "gold": "CONTRADICT",
+   "pred": "contradicted",
+   "score": 0.998,
+   "relevance": 0.794
+  },
+  {
+   "claimId": 447,
+   "doc": 21063817,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.874,
+   "relevance": 0.126
+  },
+  {
+   "claimId": 448,
+   "doc": 2052720,
+   "gold": "SUPPORT",
+   "pred": "supported",
+   "score": 0.95,
+   "relevance": 0.796
+  },
+  {
+   "claimId": 448,
+   "doc": 991139,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.875,
+   "relevance": 0.125
+  },
+  {
+   "claimId": 449,
+   "doc": 12209494,
+   "gold": "NOINFO",
+   "pred": "not_addressed",
+   "score": 0.985,
+   "relevance": 0.346
+  },
+  {
+   "claimId": 449,
+   "doc": 3430789,
+   "gold": "NOINFO",
+   "pred": "contradicted",
+   "score": 0.947,
+   "relevance": 0.47
+  },
+  {
+   "claimId": 449,
+   "doc": 45200347,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 1.064,
+   "relevance": -0.064
+  },
+  {
+   "claimId": 453,
+   "doc": 4200695,
+   "gold": "CONTRADICT",
+   "pred": "contradicted",
+   "score": 0.989,
+   "relevance": 0.626
+  },
+  {
+   "claimId": 453,
+   "doc": 343052,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.853,
+   "relevance": 0.147
+  },
+  {
+   "claimId": 454,
+   "doc": 4200695,
+   "gold": "CONTRADICT",
+   "pred": "contradicted",
+   "score": 0.986,
+   "relevance": 0.654
+  },
+  {
+   "claimId": 454,
+   "doc": 34445160,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.907,
+   "relevance": 0.093
+  },
+  {
+   "claimId": 455,
+   "doc": 12643937,
+   "gold": "SUPPORT",
+   "pred": "not_addressed",
+   "score": 0.508,
+   "relevance": 0.461
+  },
+  {
+   "claimId": 455,
+   "doc": 33934971,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.94,
+   "relevance": 0.06
+  },
+  {
+   "claimId": 456,
+   "doc": 30507607,
+   "gold": "NOINFO",
+   "pred": "not_addressed",
+   "score": 0.815,
+   "relevance": 0.415
+  },
+  {
+   "claimId": 456,
+   "doc": 1281769,
+   "gold": "SWAPPED",
+   "pred": "not_addressed",
+   "score": 0.966,
+   "relevance": 0.318
+  },
+  {
+   "claimId": 458,
+   "doc": 597790,
+   "gold": "SUPPORT",
+   "pred": "supported",
+   "score": 0.994,
+   "relevance": 0.706
+  },
+  {
+   "claimId": 458,
+   "doc": 13899137,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.943,
+   "relevance": 0.057
+  },
+  {
+   "claimId": 461,
+   "doc": 40096222,
+   "gold": "SUPPORT",
+   "pred": "supported",
+   "score": 0.974,
+   "relevance": 0.439
+  },
+  {
+   "claimId": 461,
+   "doc": 3001685,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.944,
+   "relevance": 0.056
+  },
+  {
+   "claimId": 463,
+   "doc": 19736671,
+   "gold": "SUPPORT",
+   "pred": "supported",
+   "score": 0.994,
+   "relevance": 0.55
+  },
+  {
+   "claimId": 463,
+   "doc": 16905344,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.84,
+   "relevance": 0.16
+  },
+  {
+   "claimId": 466,
+   "doc": 22544171,
+   "gold": "CONTRADICT",
+   "pred": "not_addressed",
+   "score": 0.123,
+   "relevance": 0.623
+  },
+  {
+   "claimId": 466,
+   "doc": 1449692,
+   "gold": "SWAPPED",
+   "pred": "not_addressed",
+   "score": 0.445,
+   "relevance": 0.384
+  },
+  {
+   "claimId": 469,
+   "doc": 1410197,
+   "gold": "SUPPORT",
+   "pred": "supported",
+   "score": 0.988,
+   "relevance": 0.568
+  },
+  {
+   "claimId": 469,
+   "doc": 10359591,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.965,
+   "relevance": 0.035
+  },
+  {
+   "claimId": 470,
+   "doc": 12685434,
+   "gold": "SUPPORT",
+   "pred": "supported",
+   "score": 0.992,
+   "relevance": 0.652
+  },
+  {
+   "claimId": 470,
+   "doc": 5885376,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.969,
+   "relevance": 0.031
+  },
+  {
+   "claimId": 472,
+   "doc": 7185591,
+   "gold": "NOINFO",
+   "pred": "contradicted",
+   "score": 0.991,
+   "relevance": 0.608
+  },
+  {
+   "claimId": 472,
+   "doc": 26330861,
+   "gold": "NOINFO",
+   "pred": "contradicted",
+   "score": 0.996,
+   "relevance": 0.602
+  },
+  {
+   "claimId": 472,
+   "doc": 4414481,
+   "gold": "NOINFO",
+   "pred": "not_addressed",
+   "score": 0.116,
+   "relevance": 0.613
+  },
+  {
+   "claimId": 472,
+   "doc": 13450938,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.771,
+   "relevance": 0.229
+  },
+  {
+   "claimId": 473,
+   "doc": 4373433,
+   "gold": "NOINFO",
+   "pred": "off_topic",
+   "score": 0.75,
+   "relevance": 0.25
+  },
+  {
+   "claimId": 473,
+   "doc": 28468276,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.772,
+   "relevance": 0.228
+  },
+  {
+   "claimId": 474,
+   "doc": 4373433,
+   "gold": "NOINFO",
+   "pred": "not_addressed",
+   "score": 0.896,
+   "relevance": 0.321
+  },
+  {
+   "claimId": 474,
+   "doc": 28138927,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.754,
+   "relevance": 0.246
+  },
+  {
+   "claimId": 479,
+   "doc": 6325527,
+   "gold": "CONTRADICT",
+   "pred": "contradicted",
+   "score": 0.984,
+   "relevance": 0.576
+  },
+  {
+   "claimId": 479,
+   "doc": 41337677,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.832,
+   "relevance": 0.168
+  },
+  {
+   "claimId": 480,
+   "doc": 6325527,
+   "gold": "SUPPORT",
+   "pred": "contradicted",
+   "score": 0.998,
+   "relevance": 0.562
+  },
+  {
+   "claimId": 480,
+   "doc": 11172205,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.827,
+   "relevance": 0.173
+  },
+  {
+   "claimId": 481,
+   "doc": 14706752,
+   "gold": "NOINFO",
+   "pred": "not_addressed",
+   "score": 0.737,
+   "relevance": 0.439
+  },
+  {
+   "claimId": 481,
+   "doc": 31933981,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.824,
+   "relevance": 0.176
+  },
+  {
+   "claimId": 482,
+   "doc": 10991183,
+   "gold": "SUPPORT",
+   "pred": "not_addressed",
+   "score": 0.769,
+   "relevance": 0.777
+  },
+  {
+   "claimId": 482,
+   "doc": 18111172,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.749,
+   "relevance": 0.251
+  },
+  {
+   "claimId": 483,
+   "doc": 22703082,
+   "gold": "SUPPORT",
+   "pred": "supported",
+   "score": 0.823,
+   "relevance": 0.725
+  },
+  {
+   "claimId": 483,
+   "doc": 16691520,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.808,
+   "relevance": 0.192
+  },
+  {
+   "claimId": 484,
+   "doc": 14637235,
+   "gold": "NOINFO",
+   "pred": "contradicted",
+   "score": 0.998,
+   "relevance": 0.537
+  },
+  {
+   "claimId": 484,
+   "doc": 3720107,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.777,
+   "relevance": 0.223
+  },
+  {
+   "claimId": 485,
+   "doc": 14637235,
+   "gold": "NOINFO",
+   "pred": "contradicted",
+   "score": 0.908,
+   "relevance": 0.629
+  },
+  {
+   "claimId": 485,
+   "doc": 19822046,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.702,
+   "relevance": 0.298
+  },
+  {
+   "claimId": 486,
+   "doc": 14637235,
+   "gold": "NOINFO",
+   "pred": "contradicted",
+   "score": 0.902,
+   "relevance": 0.543
+  },
+  {
+   "claimId": 486,
+   "doc": 17433284,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 1.038,
+   "relevance": -0.038
+  },
+  {
+   "claimId": 487,
+   "doc": 14637235,
+   "gold": "NOINFO",
+   "pred": "contradicted",
+   "score": 0.994,
+   "relevance": 0.628
+  },
+  {
+   "claimId": 487,
+   "doc": 2647374,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.9,
+   "relevance": 0.1
+  },
+  {
+   "claimId": 488,
+   "doc": 1780819,
+   "gold": "SUPPORT",
+   "pred": "supported",
+   "score": 0.969,
+   "relevance": 0.795
+  },
+  {
+   "claimId": 488,
+   "doc": 7734150,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.972,
+   "relevance": 0.028
+  },
+  {
+   "claimId": 489,
+   "doc": 6625693,
+   "gold": "NOINFO",
+   "pred": "not_addressed",
+   "score": 0.305,
+   "relevance": 0.438
+  },
+  {
+   "claimId": 489,
+   "doc": 301866,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.838,
+   "relevance": 0.162
+  },
+  {
+   "claimId": 490,
+   "doc": 56893404,
+   "gold": "NOINFO",
+   "pred": "supported",
+   "score": 0.956,
+   "relevance": 0.614
+  },
+  {
+   "claimId": 490,
+   "doc": 4465608,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.819,
+   "relevance": 0.181
+  },
+  {
+   "claimId": 492,
+   "doc": 19583924,
+   "gold": "NOINFO",
+   "pred": "not_addressed",
+   "score": 0.043,
+   "relevance": 0.322
+  },
+  {
+   "claimId": 492,
+   "doc": 9440748,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.974,
+   "relevance": 0.026
+  },
+  {
+   "claimId": 493,
+   "doc": 19583924,
+   "gold": "NOINFO",
+   "pred": "supported",
+   "score": 0.877,
+   "relevance": 0.339
+  },
+  {
+   "claimId": 493,
+   "doc": 8994465,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.817,
+   "relevance": 0.183
+  },
+  {
+   "claimId": 494,
+   "doc": 34873974,
+   "gold": "NOINFO",
+   "pred": "off_topic",
+   "score": 0.756,
+   "relevance": 0.244
+  },
+  {
+   "claimId": 494,
+   "doc": 17648235,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.95,
+   "relevance": 0.05
+  },
+  {
+   "claimId": 495,
+   "doc": 17077004,
+   "gold": "SUPPORT",
+   "pred": "supported",
+   "score": 0.712,
+   "relevance": 0.638
+  },
+  {
+   "claimId": 495,
+   "doc": 84244109,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.893,
+   "relevance": 0.107
+  },
+  {
+   "claimId": 498,
+   "doc": 17077004,
+   "gold": "CONTRADICT",
+   "pred": "contradicted",
+   "score": 0.998,
+   "relevance": 0.639
+  },
+  {
+   "claimId": 498,
+   "doc": 17626822,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.819,
+   "relevance": 0.181
+  },
+  {
+   "claimId": 499,
+   "doc": 26064662,
+   "gold": "CONTRADICT",
+   "pred": "contradicted",
+   "score": 0.999,
+   "relevance": 0.621
+  },
+  {
+   "claimId": 499,
+   "doc": 20101846,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.995,
+   "relevance": 0.005
+  },
+  {
+   "claimId": 500,
+   "doc": 17930286,
+   "gold": "CONTRADICT",
+   "pred": "contradicted",
+   "score": 0.985,
+   "relevance": 0.729
+  },
+  {
+   "claimId": 500,
+   "doc": 39984099,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.992,
+   "relevance": 0.008
+  },
+  {
+   "claimId": 504,
+   "doc": 10883736,
+   "gold": "CONTRADICT",
+   "pred": "contradicted",
+   "score": 0.998,
+   "relevance": 0.562
+  },
+  {
+   "claimId": 504,
+   "doc": 42035464,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.911,
+   "relevance": 0.089
+  },
+  {
+   "claimId": 505,
+   "doc": 22703082,
+   "gold": "SUPPORT",
+   "pred": "not_addressed",
+   "score": 0.709,
+   "relevance": 0.732
+  },
+  {
+   "claimId": 505,
+   "doc": 42095718,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 0.962,
+   "relevance": 0.038
+  },
+  {
+   "claimId": 506,
+   "doc": 7433668,
+   "gold": "SUPPORT",
+   "pred": "contradicted",
+   "score": 0.955,
+   "relevance": 0.493
+  },
+  {
+   "claimId": 506,
+   "doc": 19071857,
+   "gold": "SWAPPED",
+   "pred": "off_topic",
+   "score": 1.109,
+   "relevance": -0.109
+  }
+ ]
+}

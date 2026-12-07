@@ -15,6 +15,70 @@ Every number below comes from running the scripts in `eval/` with the same TypeS
 ## Results
 
 <!-- tables:start -->
+
+### Existence check on HALLMARK
+
+| Run | Rules | Entries | Detection (hallucinated flagged) | False positives (valid flagged) | Detection re-weighted to the test-split type mix |
+|---|---|---|---|---|---|
+| Development sample (rules tuned here) | final | 112 + 60 valid | 97.3% (109/112; 95% CI 92.4%–99.1%) | 0.0% (0/60; 95% CI 0.0%–6.0%) | 96.5% |
+| Test sample A, measured once and frozen | v1 | 140 + 200 valid | 95.0% (133/140; 95% CI 90.0%–97.6%) | 8.0% (16/200; 95% CI 5.0%–12.6%) | 94.7% |
+| Test sample B, unseen entries only | v2 (after the v1 failure analysis) | 140 + 99 valid | 94.3% (132/140; 95% CI 89.1%–97.1%) | 12.1% (12/99; 95% CI 7.1%–20.0%) | 93.4% |
+
+<p>Table 1. Stratified samples: up to 8 (development) or 10 (test) hallucinated entries per type, so raw detection over-represents rare types; the last column re-weights per-type detection by the type frequencies of the full test split.</p>
+
+| Hallucination type | Test A (v1) caught | Test B (v2) caught |
+|---|---|---|
+| arxiv_version_mismatch | 10/10 | 9/10 |
+| chimeric_title | 10/10 | 10/10 |
+| fabricated_doi | 10/10 | 10/10 |
+| future_date | 10/10 | 10/10 |
+| hybrid_fabrication | 10/10 | 10/10 |
+| merged_citation | 10/10 | 10/10 |
+| near_miss_title | 4/10 | 4/10 |
+| nonexistent_venue | 9/10 | 10/10 |
+| partial_author_list | 10/10 | 10/10 |
+| placeholder_authors | 10/10 | 10/10 |
+| plausible_fabrication | 10/10 | 10/10 |
+| preprint_as_published | 10/10 | 10/10 |
+| swapped_authors | 10/10 | 9/10 |
+| wrong_venue | 10/10 | 10/10 |
+
+<p>Table 2. Detection by hallucination type.</p>
+
+### Support check: SciFact dev (model and thresholds chosen here)
+
+| Gold \ RealCite | supported | off_topic | contradicted | not_addressed | total |
+|---|---|---|---|---|---|
+| SUPPORT | 82 | 0 | 21 | 35 | 138 |
+| CONTRADICT | 7 | 1 | 47 | 16 | 71 |
+| NOINFO | 6 | 18 | 21 | 86 | 131 |
+| SWAPPED | 0 | 276 | 1 | 23 | 300 |
+
+- "Supported" precision: 86.3% (82/95; 95% CI 78.0%–91.8%); recall: 59.4% (82/138; 95% CI 51.1%–67.3%)
+- Wrong paper (randomly swapped abstract) not accepted as support: 100.0% (300/300; 95% CI 98.7%–100.0%); flagged as off-topic: 92.0% (276/300; 95% CI 88.4%–94.6%)
+- "Contradicted" precision: 52.2% (47/90; 95% CI 42.0%–62.2%)
+- Node CPU time: 662 ms per claim–abstract pair
+
+### Support check: SciFact train, first 300 claims (held out)
+
+| Gold \ RealCite | supported | off_topic | contradicted | not_addressed | total |
+|---|---|---|---|---|---|
+| SUPPORT | 62 | 0 | 23 | 38 | 123 |
+| CONTRADICT | 4 | 2 | 50 | 11 | 67 |
+| NOINFO | 6 | 14 | 24 | 99 | 143 |
+| SWAPPED | 0 | 288 | 0 | 12 | 300 |
+
+- "Supported" precision: 86.1% (62/72; 95% CI 76.3%–92.3%); recall: 50.4% (62/123; 95% CI 41.7%–59.1%)
+- Wrong paper (randomly swapped abstract) not accepted as support: 100.0% (300/300; 95% CI 98.7%–100.0%); flagged as off-topic: 96.0% (288/300; 95% CI 93.1%–97.7%)
+- "Contradicted" precision: 51.5% (50/97; 95% CI 41.7%–61.2%)
+- Node CPU time: 500 ms per claim–abstract pair
+
+### Repair step
+
+- Claims whose citation is treated as fabricated: 30 SciFact dev claims that have a supporting abstract.
+- A verified replacement was found for 46.7% (14/30; 95% CI 30.2%–63.9%).
+- Manual review of the top suggestion (builder read each evidence sentence): 10 support, 1 partly, 3 do not, i.e. 71.4% (10/14; 95% CI 45.4%–88.3%) clearly supportive. Details: [eval/results/repair-review.md](eval/results/repair-review.md).
+
 <!-- tables:end -->
 
 ## Comparison with published baselines on the same benchmark
@@ -48,7 +112,7 @@ RealCite catches more than the DOI-only and bibtex-updater checkers at a similar
 ## Browser check
 
 - The example in `src/example.ts` was run live in a desktop browser (Orca/Chromium, WebAssembly). The verdicts matched the Node run in `src/example-report.json` sentence by sentence.
-- First run including the one-time download of about 270 MB of models: 184 s on the development machine while other evaluation jobs were using the CPU.
+- First run including the one-time download of about 270 MB of models: 184 s on a local build and 232 s on the deployed GitHub Pages site, both on the development machine while other evaluation jobs were using the CPU.
 - Accessibility: axe-core 4.10.2 reported no violations on the results page (`eval/results/axe.json`); all controls are reachable by keyboard with a visible focus ring; the layout has no horizontal scroll at 375 px.
 
 ## Limits of this evaluation
