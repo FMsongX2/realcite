@@ -161,5 +161,5 @@ The HALLMARK numbers did not move (Table 1, last row), because that benchmark us
 
 - HALLMARK is built from machine-learning papers. Student reference lists in other fields (medicine, social science, humanities, books) were not benchmarked.
 - The SciFact claims are short biomedical statements written to match one abstract; real student sentences are longer and vaguer.
-- The repair review was done by one person, the builder, on 14 suggestions.
+- The repair review was done by one person, the builder: 11 development and 15 held-out top suggestions (plus 14 from an earlier 0.7-threshold run).
 - Stratified samples give each hallucination type equal weight; Table 1 also shows detection re-weighted to the real type mix.
