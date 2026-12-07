@@ -1,9 +1,8 @@
 {
  "summary": {
   "claims": 30,
-  "withVerifiedReplacement": 14,
-  "rate": 0.4666666666666667,
-  "openalexRemaining": 690
+  "withVerifiedReplacement": 11,
+  "rate": 0.36666666666666664
  },
  "rows": [
   {
@@ -19,14 +18,7 @@
   {
    "claim": "ADAR1 binds to Dicer to cleave pre-miRNA.",
    "query": "adar1 binds dicer cleave pre mirna",
-   "verified": [
-    {
-     "title": "Antagonistic and stimulative roles of ADAR1 in RNA silencing",
-     "doi": "10.4161/rna.25947",
-     "score": 0.773,
-     "evidence": "ADAR1 in the Dicer complex promotes pre-miRNA cleavage by Dicer and facilitates loading of miRNA onto RNA-induced silencing complexes, giving rise to an unsuspected stimulative function of ADAR1 on miRNA processing and RNAi mechanisms. ADAR1 differentiates its functions in RNA editing and RNAi by formation of either ADAR1-ADAR1 homodimer or Dicer-ADAR1 heterodimer complexes."
-    }
-   ]
+   "verified": []
   },
   {
    "claim": "AIRE is expressed in some skin tumors.",
@@ -54,17 +46,6 @@
      "doi": "10.4149/neo_2014_045",
      "score": 0.969,
      "evidence": "Several studies have reported that ALDH1 expression is associated with poor prognosis in breast cancer. We aimed, therefore, to determine the prognostic value of ALDH1 expression and its association with several biomarkers in breast cancer tissue using immunohistochemistry."
-    },
-    {
-     "title": "Effect of ALDH1 on prognosis and chemoresistance by breast cancer subtype",
-     "score": 0.856,
-     "evidence": "cancers had significantly shorter disease-free survival (P \\ 0001) and overall survival (P = 0.044). ALDH1 expression significantly affected prognosis of luminal types, but not TNBC and HER2-enriched types."
-    },
-    {
-     "title": "Evaluation of ALDH1 expression in ipsilateral breast cancer recurrence",
-     "doi": "10.3892/ol.2016.5538",
-     "score": 0.787,
-     "evidence": "IBTRs that expressed ALDH1 and Ki-67 had a poorer prognosis and this expression pattern was significantly associated with DFS (P=0.0073). The percentages of ALDH1 positive expression in each tissue subtype were as follows: Luminal A, 20%; luminal B, 24%; human epidermal growth factor 2 (HER2), 35%; triple-negative, 21%."
     }
    ]
   },
@@ -100,18 +81,6 @@
      "doi": "10.1101/gad.1291305",
      "score": 0.94,
      "evidence": "The ATM (ataxia-telangiectasia mutated) and ATR (ataxia-telangiectasia and Rad3-related) kinases respond to DNA damage by phosphorylating cellular target proteins that activate DNA repair pathways and cell cycle checkpoints in order to maintain genomic integrity. Here we show that the oncogenic p53-induced serine/threonine phosphatase, PPM1D (or Wip1), dephosphorylates two ATM/ATR targets, Chk1 and p53."
-    },
-    {
-     "title": "Truncated PPM1D impairs stem cell response to genotoxic stress and promotes growth of APC-deficient tumors in the mouse colon",
-     "doi": "10.1038/s41419-019-2057-4",
-     "score": 0.891,
-     "evidence": "Next, we developed a mouse model by introducing a truncating mutation in the PPM1D locus and tested contribution of the oncogenic PPM1DT allele to colon tumorigenesis. We found that p53 pathway was suppressed in colon stem cells harboring PPM1DT resulting in proliferation advantage under genotoxic stress condition."
-    },
-    {
-     "title": "The role of PPM1D in cancer and advances in studies of its inhibitors",
-     "doi": "10.1016/j.biopha.2020.109956",
-     "score": 0.872,
-     "evidence": "Among them, the serine/threonine phosphatase PPM1D, also referred to as wild-type p53-induced phosphatase 1 (Wip1) or protein phosphatase 2C delta (PP2Cδ), is emerging as an important oncoprotein due to its negative regulation on a number of crucial cancer suppressor pathways. Initially identified as a p53-regulated gene, PPM1D has been afterwards found amplified and more recently mutated in many human cancers such as breast cancer."
     }
    ]
   },
@@ -177,14 +146,7 @@
   {
    "claim": "Antiretroviral therapy reduces rates of tuberculosis across a broad range of CD4 strata.",
    "query": "antiretroviral therapy reduces rates tuberculosis across broad range cd4 strata",
-   "verified": [
-    {
-     "title": "The effect of tuberculosis treatment at the time of combination antiretroviral therapy (cART) initiation on response to cART among HIV-infected individuals",
-     "doi": "10.17615/bsa7-ag52",
-     "score": 0.814,
-     "evidence": "Among 199 children initiating cART (median age 2.1 years), TB treatment was not associated with time to virologic suppression (adjusted hazard ratio [aHR] 1.36 [0.94-1.96]) or virologic rebound (23% vs. 24%, aHR 1.53 [0.71-3.30]). Those receiving TB treatment had lower median CD4 cell percentage (CD4%) until 12 months, but similar median increases in CD4% as children not receiving TB treatment over 24 months of follow-up."
-    }
-   ]
+   "verified": []
   },
   {
    "claim": "Articles published in open access format are more likely to be cited than traditional journals.",
@@ -201,12 +163,6 @@
      "doi": "10.1007/s11192-023-04894-0",
      "score": 0.911,
      "evidence": "Open access through disciplinary or institutional repositories showed a stronger effect than open access via publisher platforms. This study adds a new perspective to our understanding of how citations can be used to explore the effects of open access."
-    },
-    {
-     "title": "Altmetrics and Open Access",
-     "doi": "10.18452/20766",
-     "score": 0.883,
-     "evidence": "Furthermore, articles by publishers with higher percentages of open access content gained higher Altmetric Attention Scores than articles distributed by those with medium or low percentages. In a future study additional databases could be included as well as data from years to come."
     }
    ]
   },
@@ -230,12 +186,6 @@
      "doi": "10.1001/jama.2016.0783",
      "score": 0.969,
      "evidence": "CONCLUSIONS AND RELEVANCE: Screening can identify persons with impaired visual acuity, and effective treatments are available for common causes of impaired visual acuity, such as uncorrected refractive error, cataracts, and dry or wet AMD. However, direct evidence found no significant difference between vision screening in older adults in primary care settings vs no screening for improving visual acuity or other clinical outcomes."
-    },
-    {
-     "title": "Frailty and Visual Impairment in Elderly Individuals: Improving Outcomes and Modulating Cognitive Decline Through Collaborative Care Between Geriatricians and Ophthalmologists",
-     "doi": "10.3390/diseases12110273",
-     "score": 0.821,
-     "evidence": "Additionally, subjective cognitive decline (SCD) is common in older adults with vision loss and may precede clinical dementia. This sense of declining cognitive ability can worsen anxiety and depression, further contributing to frailty."
     }
    ]
   },
@@ -253,16 +203,6 @@
      "doi": "10.1073/pnas.0701498104",
      "score": 0.984,
      "evidence": "Phase-locking to stimulus periodicity, which likely underlies perception of pitch, was enhanced in musicians and strongly correlated with length of musical practice. In addition, viewing videos of speech (lip-reading) and music (instrument being played) enhanced temporal and frequency encoding in the auditory brainstem, particularly in musicians."
-    },
-    {
-     "title": "More than meets the eye : Processing of visual and auditory information in the sensory cortex",
-     "score": 0.892,
-     "evidence": "When we see a cup fall and break on the floor, the image of the cup breaking and the sound of breaking pottery is bound together into a single sensory experience. This integration happens automatically and seemingly without any effort on our part."
-    },
-    {
-     "title": "Synchronization with audio and visual stimuli: Exploring multisensory integration and the role of spatio-temporal information",
-     "score": 0.787,
-     "evidence": "The aim of this thesis was to establish the role of spatial and temporal information in the control of rhythmic actions. Study 1 revealed that the presence of spatial information significantly improved synchronization with a continuous visual stimulus."
     }
    ]
   },
@@ -373,12 +313,6 @@
      "doi": "10.1186/1479-5876-9-s2-p3",
      "score": 0.976,
      "evidence": "Transfer of wild-type CD4-positive T cells into CX3CR1-deficient mice restored the cardinal features of asthma, and CX3CR1-blocking reagents prevented airway inflammation in CX3CR1-deficient recipients injected with wild-type Th2 cells. We found that CX3CR1 signaling promoted Th2 survival in the inflamed lungs, and injection of B cell leukemia/lymphoma-2 protein (BCl-2)-transduced CX3CR1-deficient Th2 cells into CX3CR1-deficient mice restored asthma."
-    },
-    {
-     "title": "CX3CL1 (fractalkine) and its receptor CX3CR1 regulate atopic dermatitis by controlling effector T cell retention in inflamed skin",
-     "doi": "10.1084/jem.20121350",
-     "score": 0.834,
-     "evidence": "CX3CR1 deficiency affected neither antigen presentation nor T cell proliferation in vivo upon skin sensitization, but CX3CR1 expression by both Th2 and Th1 cells was required to induce AD. Surprisingly, unlike in allergic asthma, where CX3CL1 and CX3CR1 regulate the pathology by controlling effector CD4(+) T cell survival within inflamed tissues, adoptive transfer experiments established CX3CR1 as a key regulator of CD4(+) T cell retention in inflamed skin, indicating a new function for this chemokine receptor."
     }
    ]
   },
@@ -415,20 +349,7 @@
   {
    "claim": "Combining phosphatidylinositide 3-kinase and MEK 1/2 inhibitors is effective at treating KRAS mutant tumors.",
    "query": "combining phosphatidylinositide kinase mek inhibitors effective treating kras mutant tumors",
-   "verified": [
-    {
-     "title": "Combined inhibition of MEK and Aurora A kinase in KRAS/PIK3CA double-mutant colorectal cancer models",
-     "doi": "10.3389/fphar.2015.00120",
-     "score": 0.898,
-     "evidence": "Increased synergistic activity of the drug combination was identified in colorectal cancer cell lines with concomitant KRAS and PIK3CA mutations. Anti-proliferative effects were observed upon treatment of these double-mutant cell lines with the drug combination, and tumor growth inhibition was observed in double-mutant human tumor xenografts, though effects were variable within this subset."
-    },
-    {
-     "title": "Overcoming Adaptive Resistance to KRAS and MEK Inhibitors by Co-targeting mTORC1/2 Complexes in Pancreatic Cancer",
-     "doi": "10.1016/j.xcrm.2020.100131",
-     "score": 0.884,
-     "evidence": "Although inhibition of mTORC1/2 results in a compensatory increase in ERK phosphorylation, combinatorial treatment of PDAC cells with either KRAS (G12C) or MEK inhibitors, together with mTORC1/2 inhibitors, results in synergistic cytotoxicity and cell death reflected by inhibition of pERK and pRictor/pAKT and of downstream regulators of protein synthesis and cell survival."
-    }
-   ]
+   "verified": []
   },
   {
    "claim": "Commelina yellow mottle virus' (ComYMV) genome consists of 7489 baise pairs.",

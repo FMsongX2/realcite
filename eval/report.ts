@@ -17,7 +17,9 @@ function wilson(k: number, n: number): string {
 
 interface HRow { gold: string; type: string; status: string }
 function hallmark(file: string) {
-  const { rows } = R(file) as { rows: HRow[] };
+  const all = (R(file) as { rows: HRow[] }).rows;
+  // Unchecked lookups and crashes are excluded from both rates (see eval/hallmark.ts).
+  const rows = all.filter((r) => !['unchecked', 'error', 'parse_error'].includes(r.status));
   const pos = rows.filter((r) => r.gold === 'HALLUCINATED');
   const neg = rows.filter((r) => r.gold === 'VALID');
   const tp = pos.filter((r) => r.status !== 'verified').length;
@@ -42,19 +44,21 @@ function hallmark(file: string) {
     wsum += c;
     wdet += c * (byType[t].caught / byType[t].n);
   }
-  return { tp, fp, pos: pos.length, neg: neg.length, byType, weighted: wdet / wsum };
+  return { tp, fp, pos: pos.length, neg: neg.length, byType, weighted: wdet / wsum, notChecked: all.length - rows.length };
 }
 
 const lines: string[] = [];
 const dev = hallmark('hallmark-dev_public.json');
 const v1 = hallmark('hallmark-test_public-v1.json');
-const v2 = hallmark('hallmark-test_public-unseen.json');
+const v2 = hallmark('hallmark-test_public-unseen-v2.json');
 lines.push('### Existence check on HALLMARK\n');
 lines.push('| Run | Rules | Entries | Detection (hallucinated flagged) | False positives (valid flagged) | Detection re-weighted to the test-split type mix |');
 lines.push('|---|---|---|---|---|---|');
 lines.push(`| Development sample (rules tuned here) | final | ${dev.pos} + ${dev.neg} valid | ${wilson(dev.tp, dev.pos)} | ${wilson(dev.fp, dev.neg)} | ${pct(dev.weighted)} |`);
 lines.push(`| Test sample A, measured once and frozen | v1 | ${v1.pos} + ${v1.neg} valid | ${wilson(v1.tp, v1.pos)} | ${wilson(v1.fp, v1.neg)} | ${pct(v1.weighted)} |`);
 lines.push(`| Test sample B, unseen entries only | v2 (after the v1 failure analysis) | ${v2.pos} + ${v2.neg} valid | ${wilson(v2.tp, v2.pos)} | ${wilson(v2.fp, v2.neg)} | ${pct(v2.weighted)} |`);
+const v3 = hallmark('hallmark-test_public-B-v3.json');
+lines.push(`| Test sample B again (no longer unseen) | v3 (code-review robustness fixes) | ${v3.pos} + ${v3.neg} valid${v3.notChecked ? `, ${v3.notChecked} not checked` : ''} | ${wilson(v3.tp, v3.pos)} | ${wilson(v3.fp, v3.neg)} | ${pct(v3.weighted)} |`);
 lines.push('\n<p>Table 1. Stratified samples: up to 8 (development) or 10 (test) hallucinated entries per type, so raw detection over-represents rare types; the last column re-weights per-type detection by the type frequencies of the full test split.</p>\n');
 
 lines.push('| Hallucination type | Test A (v1) caught | Test B (v2) caught |');
@@ -87,6 +91,14 @@ for (const [name, file] of [
   lines.push(`- "Contradicted" precision: ${wilson(cm.CONTRADICT?.contradicted ?? 0, predicted('contradicted'))}`);
   lines.push(`- Node CPU time: ${summary.msPerPair} ms per claim–abstract pair\n`);
 }
+
+const pf = R('parse-formats.json') as { n: number; results: Record<string, { parsedEntries: number; titleCorrect: number; yearCorrect: number; firstAuthorCorrect: number }> };
+lines.push('### Parser on the formats students paste (offline)\n');
+lines.push(`${pf.n} real references (HALLMARK valid entries) rendered in each style and pasted as one list.\n`);
+lines.push('| Style | Entries found | Title recovered | Year correct | First author correct |');
+lines.push('|---|---|---|---|---|');
+for (const [style, r] of Object.entries(pf.results)) lines.push(`| ${style} | ${r.parsedEntries}/${pf.n} | ${pct(r.titleCorrect)} | ${pct(r.yearCorrect)} | ${pct(r.firstAuthorCorrect)} |`);
+lines.push('\n<p>Table 3. Parser field accuracy by citation style. Entries are paired with source records by title, so a single merged entry does not shift the rest.</p>\n');
 
 const rep = R('repair-scifact.json') as { summary: { claims: number; withVerifiedReplacement: number } };
 const review = fs.readFileSync(new URL('./results/repair-review.md', import.meta.url), 'utf8');

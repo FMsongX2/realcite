@@ -8,6 +8,7 @@ Every number below comes from running the scripts in `eval/` with the same TypeS
 |---|---|---|
 | Does RealCite catch fabricated or garbled references without flagging real ones? | [HALLMARK](https://github.com/rpatrik96/hallmark) v1.2 (MIT): labelled real and hallucinated BibTeX entries in 14 hallucination types | Rules were tuned only on a development sample (dev split). Test sample A (test split) was measured once with the frozen v1 rules. After analysing A's failures, v2 was measured on test sample B, made only of test entries A had not used. No rule was changed after seeing B. |
 | Does the citing sentence match what the cited abstract says? | [SciFact](https://github.com/allenai/scifact) claims with cited abstracts labelled SUPPORT / CONTRADICT / NOINFO, plus one randomly swapped abstract per claim (a wrong-paper citation) | Model and thresholds were chosen on the dev split; the first 300 train claims are a held-out check. SciFact is downloaded by the script and not redistributed. |
+| Does the parser read the formats students paste? | 200 real references (HALLMARK valid entries) rendered as APA, chatbot Markdown APA, MLA, IEEE and Vancouver | Offline, no lookups; unit tests in `test/parse.test.ts` cover the cases found in code review. |
 | When a citation is fabricated, can RealCite find a real paper that supports the sentence? | 30 SciFact dev claims that have a supporting abstract, treated as sentences whose citation is fabricated | Top suggestion for each was read by the builder against the claim. |
 
 <p>Table 0. Evaluation design</p>
@@ -23,6 +24,7 @@ Every number below comes from running the scripts in `eval/` with the same TypeS
 | Development sample (rules tuned here) | final | 112 + 60 valid | 97.3% (109/112; 95% CI 92.4%–99.1%) | 0.0% (0/60; 95% CI 0.0%–6.0%) | 96.5% |
 | Test sample A, measured once and frozen | v1 | 140 + 200 valid | 95.0% (133/140; 95% CI 90.0%–97.6%) | 8.0% (16/200; 95% CI 5.0%–12.6%) | 94.7% |
 | Test sample B, unseen entries only | v2 (after the v1 failure analysis) | 140 + 99 valid | 94.3% (132/140; 95% CI 89.1%–97.1%) | 12.1% (12/99; 95% CI 7.1%–20.0%) | 93.4% |
+| Test sample B again (no longer unseen) | v3 (code-review robustness fixes) | 140 + 98 valid, 1 not checked | 94.3% (132/140; 95% CI 89.1%–97.1%) | 12.2% (12/98; 95% CI 7.1%–20.2%) | 93.4% |
 
 <p>Table 1. Stratified samples: up to 8 (development) or 10 (test) hallucinated entries per type, so raw detection over-represents rare types; the last column re-weights per-type detection by the type frequencies of the full test split.</p>
 
@@ -73,11 +75,25 @@ Every number below comes from running the scripts in `eval/` with the same TypeS
 - "Contradicted" precision: 51.5% (50/97; 95% CI 41.7%–61.2%)
 - Node CPU time: 500 ms per claim–abstract pair
 
+### Parser on the formats students paste (offline)
+
+200 real references (HALLMARK valid entries) rendered in each style and pasted as one list.
+
+| Style | Entries found | Title recovered | Year correct | First author correct |
+|---|---|---|---|---|
+| APA | 199/200 | 99.5% | 99.5% | 99.5% |
+| APA (chatbot Markdown) | 200/200 | 100.0% | 100.0% | 99.5% |
+| MLA | 199/200 | 99.5% | 99.5% | 99.5% |
+| IEEE | 200/200 | 100.0% | 100.0% | 99.5% |
+| Vancouver | 200/200 | 98.5% | 98.5% | 97.0% |
+
+<p>Table 3. Parser field accuracy by citation style. Entries are paired with source records by title, so a single merged entry does not shift the rest.</p>
+
 ### Repair step
 
 - Claims whose citation is treated as fabricated: 30 SciFact dev claims that have a supporting abstract.
-- A verified replacement was found for 46.7% (14/30; 95% CI 30.2%–63.9%).
-- Manual review of the top suggestion (builder read each evidence sentence): 10 support, 1 partly, 3 do not, i.e. 71.4% (10/14; 95% CI 45.4%–88.3%) clearly supportive. Details: [eval/results/repair-review.md](eval/results/repair-review.md).
+- A verified replacement was found for 36.7% (11/30; 95% CI 21.9%–54.5%).
+- Manual review of the top suggestion (builder read each evidence sentence): 9 support, 1 partly, 1 do not, i.e. 81.8% (9/11; 95% CI 52.3%–94.9%) clearly supportive. Details: [eval/results/repair-review.md](eval/results/repair-review.md).
 
 <!-- tables:end -->
 
@@ -92,11 +108,22 @@ HALLMARK publishes results for other checkers on its full test split (825 entrie
 | LLM judge, GPT (`llm_openai_test_public`) | 84.8% | 47.8% | Paid API |
 | LLM agent with tools, Claude Sonnet 4.6 (`llm_agentic_btu_sonnet_4_6_test_public`) | 98.7% | 33.1% | Paid API |
 | Database cascade (`cascade_db_diagnosis_test_public`) | 98.9% | 3.3% | Local bibliographic databases |
-| **RealCite v2 (this repo, sample B)** | see Table 1 | see Table 1 | A web page |
+| **RealCite (this repo, sample B)** | 94.3% (93.4% re-weighted) | 12.1–12.2% | A web page |
 
-<p>Table 3. Published HALLMARK test-split baselines next to RealCite</p>
+<p>Table 4. Published HALLMARK test-split baselines next to RealCite</p>
 
-RealCite catches more than the DOI-only and bibtex-updater checkers at a similar false-positive rate, and flags far fewer real references than LLM judges. It is behind the database cascade, which uses local copies of bibliographic databases that a static web page cannot download.
+RealCite catches more hallucinated entries than the DOI-only and bibtex-updater checkers, but flags more real references than either: 8.0% on sample A and 12.1% on sample B (95% CI 7.1–20.0%) against 7.4% for bibtex-updater and 3.3% for the database cascade. It flags far fewer real references than the LLM judges (33–48%). It is behind the database cascade on both measures; that tool uses local copies of bibliographic databases that a static web page cannot download. Because RealCite was measured on stratified samples (10 hallucinated entries per type) and the baselines on the full split, Table 1 also gives detection re-weighted to the full split's type mix.
+
+## What changed after code review (v3)
+
+An independent code review reproduced inputs where real papers were wrongly flagged. All were fixed before submission, with unit tests (`npm test`):
+
+- Chatbot Markdown such as `*Nature Reviews Neuroscience*` glued the journal onto the title, so a real paper with a correct DOI was called fabricated. Markdown is now stripped and a DOI whose record title appears in the reference text is accepted.
+- Reference headings like `**References**`, `6. References` or none at all; lists with one entry per line, organisation authors, `van`/`de` names and `1)` markers; MLA and Vancouver author lists; arXiv ids and page ranges read as years; question marks inside titles; DOIs wrapped across lines; one-line BibTeX; `2019a/2019b`, `Smith (2019a, p. 4)`, `[2]–[5]` and MLA `(Name page)` citations.
+- A busy or failing service is now reported as "Could not check" instead of "not found" or "fabricated", and one failing reference no longer stops the run.
+- Sources that cannot be judged (books, missing abstracts) no longer count as "not backed".
+
+The HALLMARK numbers did not move (Table 1, last row), because that benchmark uses BibTeX input; Table 3 measures the free-text parser.
 
 ## Failure cases (real outputs)
 
@@ -105,14 +132,14 @@ RealCite catches more than the DOI-only and bibtex-updater checkers at a similar
 3. **An earlier version is the only one found.** "Improving Differentially Private SGD via Randomly Sparsified Gradients" (TMLR 2023) was flagged *"Published 2021, cited as 2023"*: the only indexed version RealCite found is dated 2021 and is not marked as a preprint, so the v2 rule that accepts a later journal year after a preprint did not apply.
 4. **Near-miss titles pass.** 6 of 10 "near_miss_title" fabrications (a word or two changed) were accepted as verified, because a 0.9 title similarity is needed to tolerate harmless wording differences.
 5. **A hypothesis read as a finding.** For "Articles published in open access format are more likely to be cited", the repair step proposed a paper whose evidence sentence was *"Our primary hypothesis is that OA articles will be cited at higher rates…"*. The NLI model treats a stated hypothesis as support.
-6. **Right topic, wrong intervention.** For "Combining PI3K and MEK 1/2 inhibitors is effective at treating KRAS mutant tumors", the suggestion was a MEK + Aurora A study at 0.90 entailment.
+6. **Right topic, wrong intervention.** For "Combining PI3K and MEK 1/2 inhibitors is effective at treating KRAS mutant tumors", the first version suggested a MEK + Aurora A study at 0.898 entailment. Likewise the built-in example's third suggestion (screen use and sleep duration, 0.727) did not back the sentence. The repair step now shows a paper as verified only at entailment ≥ 0.9 (the support check itself stays at 0.7). On the 30 repair claims this removed two wrong suggestions and one correct one (ADAR1 and Dicer, 0.773): verified replacements went from 14 to 11.
 7. **False contradiction.** For "All hematopoietic stem cells segregate their chromosomes randomly" (gold: supported), the abstract sentence *"…the 'immortal strand hypothesis' has not been tested…"* scored 0.997 contradiction. This is why "contradicted" is worded "seems to contradict" in the app.
 8. **Abstract coverage.** Many publishers do not share abstracts with OpenAlex. RealCite falls back to Europe PMC, Crossref and Semantic Scholar; outside the life sciences a citation can still end as "no abstract available".
 
 ## Browser check
 
 - The example in `src/example.ts` was run live in a desktop browser (Orca/Chromium, WebAssembly). The verdicts matched the Node run in `src/example-report.json` sentence by sentence.
-- First run including the one-time download of about 270 MB of models: 184 s on a local build and 232 s on the deployed GitHub Pages site, both on the development machine while other evaluation jobs were using the CPU.
+- First run including the one-time download of about 270 MB of models: 184 s on a local build and 232 s on the deployed GitHub Pages site, both on the development machine while other evaluation jobs were using the CPU. A second run with the models cached took 120 s for the 5-sentence example (inference is single-threaded WebAssembly; GitHub Pages does not send the headers that multi-threading needs, and a service-worker workaround stalled model loading in our test, so it was not shipped).
 - Accessibility: axe-core 4.10.2 reported no violations on the results page (`eval/results/axe.json`); all controls are reachable by keyboard with a visible focus ring; the layout has no horizontal scroll at 375 px.
 
 ## Limits of this evaluation

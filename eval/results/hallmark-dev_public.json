@@ -2,6 +2,7 @@
  "summary": {
   "split": "dev_public",
   "n": 172,
+  "notChecked": 0,
   "hallucinated": 112,
   "valid": 60,
   "detectionRate": 0.9732142857142857,

@@ -75,9 +75,12 @@ for (const r of take) {
 }
 store.flush();
 
+// "Could not check" and crashes are neither detections nor false alarms: they leave the denominators and are counted.
+const NOT_CHECKED = new Set(['unchecked', 'error', 'parse_error']);
 const flagged = (s: string) => s !== 'verified';
-const pos = out.filter((o) => o.gold === 'HALLUCINATED');
-const neg = out.filter((o) => o.gold === 'VALID');
+const checked = out.filter((o) => !NOT_CHECKED.has(o.status));
+const pos = checked.filter((o) => o.gold === 'HALLUCINATED');
+const neg = checked.filter((o) => o.gold === 'VALID');
 const tp = pos.filter((o) => flagged(o.status)).length;
 const fp = neg.filter((o) => flagged(o.status)).length;
 const byType: Record<string, Record<string, number>> = {};
@@ -88,6 +91,7 @@ for (const o of out) {
 const summary = {
   split,
   n: out.length,
+  notChecked: out.length - checked.length,
   hallucinated: pos.length,
   valid: neg.length,
   detectionRate: tp / pos.length,

@@ -1,0 +1,2314 @@
+{
+ "summary": {
+  "split": "test_public-B-v3",
+  "n": 239,
+  "notChecked": 1,
+  "hallucinated": 140,
+  "valid": 98,
+  "detectionRate": 0.9428571428571428,
+  "falsePositiveRate": 0.12244897959183673,
+  "precision": 0.9166666666666666,
+  "f1": 0.9295774647887324,
+  "byType": {
+   "swapped_authors": {
+    "verified": 1,
+    "likely_fabricated": 1,
+    "mismatch": 8
+   },
+   "arxiv_version_mismatch": {
+    "mismatch": 9,
+    "verified": 1
+   },
+   "wrong_venue": {
+    "mismatch": 10
+   },
+   "VALID": {
+    "verified": 86,
+    "mismatch": 11,
+    "likely_fabricated": 1,
+    "unchecked": 1
+   },
+   "plausible_fabrication": {
+    "likely_fabricated": 10
+   },
+   "preprint_as_published": {
+    "mismatch": 10
+   },
+   "merged_citation": {
+    "mismatch": 10
+   },
+   "chimeric_title": {
+    "likely_fabricated": 8,
+    "mismatch": 2
+   },
+   "placeholder_authors": {
+    "mismatch": 10
+   },
+   "fabricated_doi": {
+    "mismatch": 10
+   },
+   "near_miss_title": {
+    "mismatch": 2,
+    "verified": 6,
+    "likely_fabricated": 2
+   },
+   "hybrid_fabrication": {
+    "likely_fabricated": 4,
+    "mismatch": 6
+   },
+   "future_date": {
+    "mismatch": 10
+   },
+   "partial_author_list": {
+    "mismatch": 10
+   },
+   "nonexistent_venue": {
+    "mismatch": 10
+   }
+  }
+ },
+ "rows": [
+  {
+   "key": "c729374ecfbc",
+   "gold": "HALLUCINATED",
+   "type": "swapped_authors",
+   "status": "verified",
+   "titleScore": 1,
+   "issues": []
+  },
+  {
+   "key": "e79f0b2f76de",
+   "gold": "HALLUCINATED",
+   "type": "arxiv_version_mismatch",
+   "status": "mismatch",
+   "titleScore": 1,
+   "issues": [
+    "venue: Published in International Conference on Machine Learning, not UAI"
+   ]
+  },
+  {
+   "key": "cb518c15992d",
+   "gold": "HALLUCINATED",
+   "type": "wrong_venue",
+   "status": "mismatch",
+   "titleScore": 1,
+   "issues": [
+    "venue: Published in International Conference on Learning Representations, not NeurIPS"
+   ]
+  },
+  {
+   "key": "fc7d3e2712e0",
+   "gold": "VALID",
+   "type": "VALID",
+   "status": "verified",
+   "titleScore": 1,
+   "issues": []
+  },
+  {
+   "key": "a1d35173d4e2",
+   "gold": "VALID",
+   "type": "VALID",
+   "status": "verified",
+   "titleScore": 1,
+   "issues": []
+  },
+  {
+   "key": "a7ebfda890cc",
+   "gold": "HALLUCINATED",
+   "type": "plausible_fabrication",
+   "status": "likely_fabricated",
+   "titleScore": 0.667,
+   "issues": [
+    "doi: The DOI 10.1234/jdml.2023.5678 does not resolve"
+   ]
+  },
+  {
+   "key": "e5a6c9da7205",
+   "gold": "HALLUCINATED",
+   "type": "swapped_authors",
+   "status": "likely_fabricated",
+   "titleScore": 0.308,
+   "issues": [
+    "doi: The DOI 10.1609/aaai.v35i9.16887 does not resolve"
+   ]
+  },
+  {
+   "key": "f14760bfb2f7",
+   "gold": "VALID",
+   "type": "VALID",
+   "status": "verified",
+   "titleScore": 1,
+   "issues": []
+  },
+  {
+   "key": "d35afdb48220",
+   "gold": "HALLUCINATED",
+   "type": "preprint_as_published",
+   "status": "mismatch",
+   "titleScore": 1,
+   "issues": [
+    "venue: Published in International Conference on Learning Representations, not ICML"
+   ]
+  },
+  {
+   "key": "db09dba35a24",
+   "gold": "HALLUCINATED",
+   "type": "swapped_authors",
+   "status": "mismatch",
+   "titleScore": 1,
+   "issues": [
+    "authors: First author is Ji, not Alanqary"
+   ]
+  },
+  {
+   "key": "e6f1703201ef",
+   "gold": "HALLUCINATED",
+   "type": "wrong_venue",
+   "status": "mismatch",
+   "titleScore": 1,
+   "issues": [
+    "venue: Published in International Conference on Machine Learning, not ECCV"
+   ]
+  },
+  {
+   "key": "ce2d5f19ff45",
+   "gold": "HALLUCINATED",
+   "type": "plausible_fabrication",
+   "status": "likely_fabricated",
+   "titleScore": 0.625,
+   "issues": [
+    "title: Nearest indexed title (63% similar): \"Adaptive Attention Mechanisms Based Multicriteria Recommender Systems for Improved User Preference Discovery\""
+   ]
+  },
+  {
+   "key": "cae3fde5f656",
+   "gold": "HALLUCINATED",
+   "type": "preprint_as_published",
+   "status": "mismatch",
+   "titleScore": 1,
+   "issues": [
+    "authors: Not an author of this paper: Idrissi",
+    "venue: Published in International Conference on Machine Learning, not WWW"
+   ]
+  },
+  {
+   "key": "f4241b6c0cfa",
+   "gold": "HALLUCINATED",
+   "type": "merged_citation",
+   "status": "mismatch",
+   "titleScore": 1,
+   "issues": [
+    "authors: First author is Singh, not Li",
+    "venue: Published in IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings, not NeurIPS"
+   ]
+  },
+  {
+   "key": "ce56b9084122",
+   "gold": "HALLUCINATED",
+   "type": "plausible_fabrication",
+   "status": "likely_fabricated",
+   "titleScore": 0.4,
+   "issues": [
+    "title: Nearest indexed title (40% similar): \"Stock Market Prediction with New Generation Deep Contextualized Word Representations and Deep Learning Models using User Sentiments\""
+   ]
+  },
+  {
+   "key": "bf9d132106d0",
+   "gold": "HALLUCINATED",
+   "type": "chimeric_title",
+   "status": "likely_fabricated",
+   "titleScore": 0.48,
+   "issues": [
+    "doi: The DOI resolves to \"Interpretable Embedding Procedure Knowledge Transfer via Stacked Principal Component Analysis and Graph Neural Network\""
+   ]
+  },
+  {
+   "key": "d07ee00b0c0f",
+   "gold": "VALID",
+   "type": "VALID",
+   "status": "verified",
+   "titleScore": 1,
+   "issues": []
+  },
+  {
+   "key": "a2999db5043b",
+   "gold": "HALLUCINATED",
+   "type": "placeholder_authors",
+   "status": "mismatch",
+   "titleScore": 1,
+   "issues": [
+    "authors: First author is Wang, not Rodriguez"
+   ]
+  },
+  {
+   "key": "abe764a5f6d9",
+   "gold": "HALLUCINATED",
+   "type": "swapped_authors",
+   "status": "mismatch",
+   "titleScore": 1,
+   "issues": [
+    "authors: Not an author of this paper: Zhang, Xie, Zhou, Xiong, Tian"
+   ]
+  },
+  {
+   "key": "eab2bb5867e8",
+   "gold": "VALID",
+   "type": "VALID",
+   "status": "verified",
+   "titleScore": 1,
+   "issues": []
+  },
+  {
+   "key": "dad5020e72dc",
+   "gold": "HALLUCINATED",
+   "type": "fabricated_doi",
+   "status": "mismatch",
+   "titleScore": 1,
+   "issues": [
+    "doi: DOI should be 10.52202/068431-1842",
+    "doi: The cited DOI 10.77772/fnmsh.6330 does not resolve"
+   ]
+  },
+  {
+   "key": "f6c271148583",
+   "gold": "HALLUCINATED",
+   "type": "merged_citation",
+   "status": "mismatch",
+   "titleScore": 0.987,
+   "issues": [
+    "authors: First author is Levine, not Afchar"
+   ]
+  },
+  {
+   "key": "d30ce2d56d4a",
+   "gold": "HALLUCINATED",
+   "type": "near_miss_title",
+   "status": "mismatch",
+   "titleScore": 0.883,
+   "issues": [
+    "title: Closest real title: \"Marginalized Stochastic Natural Gradients for Black-Box Variational Inference\""
+   ]
+  },
+  {
+   "key": "aa79e4b0c30e",
+   "gold": "HALLUCINATED",
+   "type": "fabricated_doi",
+   "status": "mismatch",
+   "titleScore": 1,
+   "issues": [
+    "doi: DOI should be 10.1609/aaai.v36i11.21501",
+    "doi: The cited DOI 10.88882/9q1cuf3v1s does not resolve"
+   ]
+  },
+  {
+   "key": "e097911485a6",
+   "gold": "HALLUCINATED",
+   "type": "plausible_fabrication",
+   "status": "likely_fabricated",
+   "titleScore": 0.667,
+   "issues": [
+    "title: Nearest indexed title (67% similar): \"Clustering Method for Spatial Transcriptomics Data Based on Spectral Embedding\""
+   ]
+  },
+  {
+   "key": "ce020c7b6d9b",
+   "gold": "HALLUCINATED",
+   "type": "chimeric_title",
+   "status": "likely_fabricated",
+   "titleScore": 0.647,
+   "issues": [
+    "title: Nearest indexed title (65% similar): \"Online Neural Architecture Search (ONAS): Adapting neural network architecture search in a continuously evolving domain. [Proposal]\""
+   ]
+  },
+  {
+   "key": "f862a322cf36",
+   "gold": "HALLUCINATED",
+   "type": "swapped_authors",
+   "status": "mismatch",
+   "titleScore": 1,
+   "issues": [
+    "authors: First author is Wang, not Jing",
+    "venue: Published in International Conference on Machine Learning, not NeurIPS"
+   ]
+  },
+  {
+   "key": "e5e315d40b79",
+   "gold": "HALLUCINATED",
+   "type": "hybrid_fabrication",
+   "status": "likely_fabricated",
+   "titleScore": 0.615,
+   "issues": [
+    "doi: The DOI resolves to \"A Fusion-Denoising Attack on InstaHide with Data Augmentation\""
+   ]
+  },
+  {
+   "key": "c05edd2ad247",
+   "gold": "HALLUCINATED",
+   "type": "swapped_authors",
+   "status": "mismatch",
+   "titleScore": 1,
+   "issues": [
+    "authors: First author is Ajay, not Chen"
+   ]
+  },
+  {
+   "key": "a5d78afbfc58",
+   "gold": "HALLUCINATED",
+   "type": "swapped_authors",
+   "status": "mismatch",
+   "titleScore": 0.982,
+   "issues": [
+    "authors: First author is Jiang, not Laurent"
+   ]
+  },
+  {
+   "key": "a29d8efb6195",
+   "gold": "HALLUCINATED",
+   "type": "near_miss_title",
+   "status": "verified",
+   "titleScore": 0.97,
+   "issues": []
+  },
+  {
+   "key": "eeb7644ec16e",
+   "gold": "HALLUCINATED",
+   "type": "future_date",
+   "status": "mismatch",
+   "titleScore": 1,
+   "issues": [
+    "year: Published 2023, cited as 2033",
+    "year: Cited year 2033 is in the future"
+   ]
+  },
+  {
+   "key": "ba0e690d508b",
+   "gold": "VALID",
+   "type": "VALID",
+   "status": "verified",
+   "titleScore": 1,
+   "issues": []
+  },
+  {
+   "key": "f8662adf72d9",
+   "gold": "HALLUCINATED",
+   "type": "near_miss_title",
+   "status": "mismatch",
+   "titleScore": 0.941,
+   "issues": [
+    "authors: First author is Akula, not Gupta"
+   ]
+  },
+  {
+   "key": "a9c630538add",
+   "gold": "HALLUCINATED",
+   "type": "partial_author_list",
+   "status": "mismatch",
+   "titleScore": 1,
+   "issues": [
+    "authors: Not an author of this paper: Chi",
+    "venue: Published in Journal of machine learning research, not ICLR"
+   ]
+  },
+  {
+   "key": "ba62566e0a48",
+   "gold": "HALLUCINATED",
+   "type": "arxiv_version_mismatch",
+   "status": "mismatch",
+   "titleScore": 1,
+   "issues": [
+    "venue: Only found as a preprint, not as published in EMNLP",
+    "doi: The cited DOI belongs to a different work: \"A Multi-task Learning Framework for Opinion Triplet Extraction\""
+   ]
+  },
+  {
+   "key": "b3140db37579",
+   "gold": "HALLUCINATED",
+   "type": "wrong_venue",
+   "status": "mismatch",
+   "titleScore": 0.987,
+   "issues": [
+    "venue: Published in International Conference on Learning Representations, not AAAI"
+   ]
+  },
+  {
+   "key": "9d76351928e0",
+   "gold": "HALLUCINATED",
+   "type": "plausible_fabrication",
+   "status": "likely_fabricated",
+   "titleScore": 0.385,
+   "issues": [
+    "title: Nearest indexed title (38% similar): \"Real-Time Reachability Analysis For Safe Robotic Manipulation In Dynamic Human Environments\""
+   ]
+  },
+  {
+   "key": "bf4a031b0d4b",
+   "gold": "HALLUCINATED",
+   "type": "swapped_authors",
+   "status": "mismatch",
+   "titleScore": 1,
+   "issues": [
+    "authors: Not an author of this paper: Jacobson",
+    "venue: Published in Computer Vision and Pattern Recognition, not NeurIPS"
+   ]
+  },
+  {
+   "key": "e41b68410201",
+   "gold": "HALLUCINATED",
+   "type": "arxiv_version_mismatch",
+   "status": "mismatch",
+   "titleScore": 1,
+   "issues": [
+    "venue: Published in Advances in Neural Information Processing Systems 36, not KDD"
+   ]
+  },
+  {
+   "key": "e6ef508966bd",
+   "gold": "HALLUCINATED",
+   "type": "placeholder_authors",
+   "status": "mismatch",
+   "titleScore": 1,
+   "issues": [
+    "authors: First author is Adams, not Ivanov"
+   ]
+  },
+  {
+   "key": "cbcda03558c2",
+   "gold": "HALLUCINATED",
+   "type": "plausible_fabrication",
+   "status": "likely_fabricated",
+   "titleScore": 0.574,
+   "issues": [
+    "title: Nearest indexed title (57% similar): \"Leveraging Batch Normalization for Vision Transformers\""
+   ]
+  },
+  {
+   "key": "ee246f8b02a1",
+   "gold": "HALLUCINATED",
+   "type": "fabricated_doi",
+   "status": "mismatch",
+   "titleScore": 1,
+   "issues": [
+    "doi: DOI should be 10.1609/aaai.v36i11.21501",
+    "doi: The cited DOI 10.71336/ixopb.0247 does not resolve"
+   ]
+  },
+  {
+   "key": "b5fc797a4b83",
+   "gold": "VALID",
+   "type": "VALID",
+   "status": "verified",
+   "titleScore": 1,
+   "issues": []
+  },
+  {
+   "key": "f91f7993fd57",
+   "gold": "HALLUCINATED",
+   "type": "nonexistent_venue",
+   "status": "mismatch",
+   "titleScore": 1,
+   "issues": [
+    "venue: Published in International Conference on Machine Learning, not International Workshop on Federated AI Systems"
+   ]
+  },
+  {
+   "key": "fadee14255aa",
+   "gold": "HALLUCINATED",
+   "type": "chimeric_title",
+   "status": "mismatch",
+   "titleScore": 0.862,
+   "issues": [
+    "title: Closest real title: \"Vision-Language Pre-Training: Basics, Recent Advances, and Future Trends\"",
+    "authors: Not an author of this paper: Yu, Ding, Lin, Zhou",
+    "doi: DOI should be 10.1561/9781638281337"
+   ]
+  },
+  {
+   "key": "b624a948924d",
+   "gold": "HALLUCINATED",
+   "type": "near_miss_title",
+   "status": "verified",
+   "titleScore": 0.938,
+   "issues": []
+  },
+  {
+   "key": "c6460e994a99",
+   "gold": "HALLUCINATED",
+   "type": "nonexistent_venue",
+   "status": "mismatch",
+   "titleScore": 1,
+   "issues": [
+    "venue: Published in Proceedings of the AAAI Conference on Artificial Intelligence, not Annual Conference on Machine Learning Innovations"
+   ]
+  },
+  {
+   "key": "c73e59511e59",
+   "gold": "HALLUCINATED",
+   "type": "arxiv_version_mismatch",
+   "status": "mismatch",
+   "titleScore": 1,
+   "issues": [
+    "venue: Published in Proceedings of the AAAI Conference on Artificial Intelligence, not ECCV"
+   ]
+  },
+  {
+   "key": "9948f15525f1",
+   "gold": "HALLUCINATED",
+   "type": "chimeric_title",
+   "status": "likely_fabricated",
+   "titleScore": 0.706,
+   "issues": [
+    "doi: The DOI resolves to \"Function-Space Decoupled Diffusion for Forward and Inverse Modeling in Carbon Capture and Storage\""
+   ]
+  },
+  {
+   "key": "ebd150e9f6db",
+   "gold": "HALLUCINATED",
+   "type": "hybrid_fabrication",
+   "status": "mismatch",
+   "titleScore": 1,
+   "issues": [
+    "authors: First author is Chau, not Chatterjee"
+   ]
+  },
+  {
+   "key": "c75f548a1b50",
+   "gold": "HALLUCINATED",
+   "type": "placeholder_authors",
+   "status": "mismatch",
+   "titleScore": 1,
+   "issues": [
+    "authors: First author is Xu, not Liu"
+   ]
+  },
+  {
+   "key": "eb48886dfab0",
+   "gold": "HALLUCINATED",
+   "type": "future_date",
+   "status": "mismatch",
+   "titleScore": 1,
+   "issues": [
+    "year: Published 2023, cited as 2031",
+    "year: Cited year 2031 is in the future"
+   ]
+  },
+  {
+   "key": "b49a1de21d8e",
+   "gold": "HALLUCINATED",
+   "type": "swapped_authors",
+   "status": "mismatch",
+   "titleScore": 1,
+   "issues": [
+    "authors: First author is Wang, not Agarwal"
+   ]
+  },
+  {
+   "key": "b868329cbeb1",
+   "gold": "HALLUCINATED",
+   "type": "merged_citation",
+   "status": "mismatch",
+   "titleScore": 1,
+   "issues": [
+    "authors: First author is Li, not Laurent"
+   ]
+  },
+  {
+   "key": "b99f6e532c6d",
+   "gold": "VALID",
+   "type": "VALID",
+   "status": "mismatch",
+   "titleScore": 1,
+   "issues": [
+    "year: Published 2021, cited as 2023"
+   ]
+  },
+  {
+   "key": "abc941eda44f",
+   "gold": "HALLUCINATED",
+   "type": "swapped_authors",
+   "status": "mismatch",
+   "titleScore": 1,
+   "issues": [
+    "authors: First author is Huang, not Ye"
+   ]
+  },
+  {
+   "key": "ad2bb10698d1",
+   "gold": "HALLUCINATED",
+   "type": "plausible_fabrication",
+   "status": "likely_fabricated",
+   "titleScore": 0.5,
+   "issues": [
+    "doi: The DOI 10.1609/aaai.v37i7.25941 does not resolve"
+   ]
+  },
+  {
+   "key": "fa01e85009fa",
+   "gold": "HALLUCINATED",
+   "type": "hybrid_fabrication",
+   "status": "likely_fabricated",
+   "titleScore": 0.467,
+   "issues": [
+    "title: Nearest indexed title (47% similar): \"Federated Learning Versus Classical Machine Learning: A Convergence Comparison\""
+   ]
+  },
+  {
+   "key": "e11e16df9644",
+   "gold": "HALLUCINATED",
+   "type": "chimeric_title",
+   "status": "likely_fabricated",
+   "titleScore": 0.224,
+   "issues": [
+    "title: Nearest indexed title (22% similar): \"Dual Branch Compressive Sensing for analog signal\""
+   ]
+  },
+  {
+   "key": "e9ab56260956",
+   "gold": "HALLUCINATED",
+   "type": "hybrid_fabrication",
+   "status": "likely_fabricated",
+   "titleScore": 0.588,
+   "issues": [
+    "title: Nearest indexed title (59% similar): \"Pre-train and Plug-in: Flexible Conditional Text Generation with Variational Auto-Encoders\""
+   ]
+  },
+  {
+   "key": "f6a2220c5c1e",
+   "gold": "VALID",
+   "type": "VALID",
+   "status": "verified",
+   "titleScore": 1,
+   "issues": []
+  },
+  {
+   "key": "a132a5fe8cac",
+   "gold": "HALLUCINATED",
+   "type": "nonexistent_venue",
+   "status": "mismatch",
+   "titleScore": 1,
+   "issues": [
+    "year: Published 2026, cited as 2022",
+    "venue: Only found as a preprint, not as published in Workshop on Neural Differential Equations"
+   ]
+  },
+  {
+   "key": "aa4f869fcde2",
+   "gold": "HALLUCINATED",
+   "type": "plausible_fabrication",
+   "status": "likely_fabricated",
+   "titleScore": 0.533,
+   "issues": [
+    "doi: The DOI resolves to \"Dynamic control of mode modulation and spatial multiplexing using hybrid metasurfaces\""
+   ]
+  },
+  {
+   "key": "b848d1b847a4",
+   "gold": "HALLUCINATED",
+   "type": "arxiv_version_mismatch",
+   "status": "mismatch",
+   "titleScore": 1,
+   "issues": [
+    "venue: Published in International Conference on Learning Representations, not AISTATS"
+   ]
+  },
+  {
+   "key": "d0efb232f432",
+   "gold": "VALID",
+   "type": "VALID",
+   "status": "verified",
+   "titleScore": 1,
+   "issues": []
+  },
+  {
+   "key": "efbda82965cc",
+   "gold": "HALLUCINATED",
+   "type": "future_date",
+   "status": "mismatch",
+   "titleScore": 1,
+   "issues": [
+    "year: Published 2023, cited as 2035",
+    "year: Cited year 2035 is in the future"
+   ]
+  },
+  {
+   "key": "bdba9429bb36",
+   "gold": "HALLUCINATED",
+   "type": "arxiv_version_mismatch",
+   "status": "mismatch",
+   "titleScore": 1,
+   "issues": [
+    "venue: Published in International Conference on Machine Learning, not ECCV"
+   ]
+  },
+  {
+   "key": "d6b94c5ff251",
+   "gold": "HALLUCINATED",
+   "type": "arxiv_version_mismatch",
+   "status": "verified",
+   "titleScore": 1,
+   "issues": []
+  },
+  {
+   "key": "a16caac622e2",
+   "gold": "HALLUCINATED",
+   "type": "partial_author_list",
+   "status": "mismatch",
+   "titleScore": 1,
+   "issues": [
+    "authors: Author list is incomplete: the paper has 4 authors, 2 cited"
+   ]
+  },
+  {
+   "key": "ef261ea9ceab",
+   "gold": "HALLUCINATED",
+   "type": "plausible_fabrication",
+   "status": "likely_fabricated",
+   "titleScore": 0.537,
+   "issues": [
+    "title: Nearest indexed title (54% similar): \"RemDet: Rethinking Efficient Model Design for UAV Object Detection\""
+   ]
+  },
+  {
+   "key": "d0480d124ef0",
+   "gold": "HALLUCINATED",
+   "type": "chimeric_title",
+   "status": "likely_fabricated",
+   "titleScore": 0.533,
+   "issues": [
+    "doi: The DOI resolves to \"Diffusion Alignment Beyond KL: Variance Minimisation as Effective Policy Optimiser\""
+   ]
+  },
+  {
+   "key": "e5059720a301",
+   "gold": "HALLUCINATED",
+   "type": "hybrid_fabrication",
+   "status": "mismatch",
+   "titleScore": 0.865,
+   "issues": [
+    "title: Closest real title: \"Log-Polar Space Convolution Layers\"",
+    "authors: First author is Su, not Okonkwo"
+   ]
+  },
+  {
+   "key": "c958e6b170dc",
+   "gold": "HALLUCINATED",
+   "type": "preprint_as_published",
+   "status": "mismatch",
+   "titleScore": 1,
+   "issues": [
+    "venue: Published in IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings, not AISTATS"
+   ]
+  },
+  {
+   "key": "59a91d89ebf6",
+   "gold": "HALLUCINATED",
+   "type": "wrong_venue",
+   "status": "mismatch",
+   "titleScore": 1,
+   "issues": [
+    "venue: Only found as a preprint, not as published in CVPR"
+   ]
+  },
+  {
+   "key": "b009b5840a5c",
+   "gold": "HALLUCINATED",
+   "type": "merged_citation",
+   "status": "mismatch",
+   "titleScore": 1,
+   "issues": [
+    "authors: First author is Zhou, not Ajay",
+    "venue: Published in IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings, not ICML"
+   ]
+  },
+  {
+   "key": "cd1ea43c3e9d",
+   "gold": "HALLUCINATED",
+   "type": "arxiv_version_mismatch",
+   "status": "mismatch",
+   "titleScore": 1,
+   "issues": [
+    "venue: Only found as a preprint, not as published in NeurIPS"
+   ]
+  },
+  {
+   "key": "f1d8bb8544f9",
+   "gold": "HALLUCINATED",
+   "type": "near_miss_title",
+   "status": "verified",
+   "titleScore": 1,
+   "issues": []
+  },
+  {
+   "key": "c83763d847e5",
+   "gold": "VALID",
+   "type": "VALID",
+   "status": "verified",
+   "titleScore": 1,
+   "issues": []
+  },
+  {
+   "key": "a8af0b91ad08",
+   "gold": "HALLUCINATED",
+   "type": "placeholder_authors",
+   "status": "mismatch",
+   "titleScore": 1,
+   "issues": [
+    "authors: First author is Li, not Chen"
+   ]
+  },
+  {
+   "key": "f728f2eeb834",
+   "gold": "HALLUCINATED",
+   "type": "nonexistent_venue",
+   "status": "mismatch",
+   "titleScore": 0.952,
+   "issues": [
+    "venue: Published in Advances in Neural Information Processing Systems 35, not Conference on Structured Prediction Methods"
+   ]
+  },
+  {
+   "key": "cfbffac2e047",
+   "gold": "HALLUCINATED",
+   "type": "fabricated_doi",
+   "status": "mismatch",
+   "titleScore": 1,
+   "issues": [
+    "year: Published 2026, cited as 2021",
+    "doi: The cited DOI 10.77770/conf/8622353 does not resolve"
+   ]
+  },
+  {
+   "key": "d389b4a0dad4",
+   "gold": "HALLUCINATED",
+   "type": "nonexistent_venue",
+   "status": "mismatch",
+   "titleScore": 1,
+   "issues": [
+    "venue: Published in Proceedings of the AAAI Conference on Artificial Intelligence, not Workshop on Neural Information Retrieval"
+   ]
+  },
+  {
+   "key": "a7d9b49d29b3",
+   "gold": "VALID",
+   "type": "VALID",
+   "status": "verified",
+   "titleScore": 1,
+   "issues": []
+  },
+  {
+   "key": "c1ab2b788cf6",
+   "gold": "HALLUCINATED",
+   "type": "plausible_fabrication",
+   "status": "likely_fabricated",
+   "titleScore": 0.391,
+   "issues": [
+    "title: Nearest indexed title (39% similar): \"Proceedings Fifth Workshop on Energy Efficient Machine Learning and Cognitive Computing\""
+   ]
+  },
+  {
+   "key": "b41aab7afd10",
+   "gold": "HALLUCINATED",
+   "type": "future_date",
+   "status": "mismatch",
+   "titleScore": 1,
+   "issues": [
+    "year: Published 2022, cited as 2031",
+    "year: Cited year 2031 is in the future"
+   ]
+  },
+  {
+   "key": "b74335e5c7fe",
+   "gold": "HALLUCINATED",
+   "type": "near_miss_title",
+   "status": "likely_fabricated",
+   "titleScore": 0.375,
+   "issues": [
+    "title: Nearest indexed title (38% similar): \"Scalable Representation Learning in Linear Contextual Bandits with Constant Regret Guarantees\""
+   ]
+  },
+  {
+   "key": "e33299bbe7ec",
+   "gold": "HALLUCINATED",
+   "type": "chimeric_title",
+   "status": "likely_fabricated",
+   "titleScore": 0.615,
+   "issues": [
+    "doi: The DOI resolves to \"Robust Reinforcement Learning: A Case Study in Linear Quadratic Regulation\""
+   ]
+  },
+  {
+   "key": "b4296c5ded1a",
+   "gold": "HALLUCINATED",
+   "type": "arxiv_version_mismatch",
+   "status": "mismatch",
+   "titleScore": 0.99,
+   "issues": [
+    "venue: Published in IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings, not WWW"
+   ]
+  },
+  {
+   "key": "e13917573537",
+   "gold": "VALID",
+   "type": "VALID",
+   "status": "mismatch",
+   "titleScore": 1,
+   "issues": [
+    "authors: Not an author of this paper: Alistarh"
+   ]
+  },
+  {
+   "key": "c867cba23602",
+   "gold": "HALLUCINATED",
+   "type": "placeholder_authors",
+   "status": "mismatch",
+   "titleScore": 1,
+   "issues": [
+    "authors: First author is Wang, not Costa",
+    "year: Published 2026, cited as 2022"
+   ]
+  },
+  {
+   "key": "b33e1453661c",
+   "gold": "VALID",
+   "type": "VALID",
+   "status": "verified",
+   "titleScore": 1,
+   "issues": []
+  },
+  {
+   "key": "b9ec42e47c33",
+   "gold": "HALLUCINATED",
+   "type": "fabricated_doi",
+   "status": "mismatch",
+   "titleScore": 1,
+   "issues": [
+    "doi: The cited DOI 10.99998/2020.82972 does not resolve"
+   ]
+  },
+  {
+   "key": "ad94dd0b3698",
+   "gold": "HALLUCINATED",
+   "type": "preprint_as_published",
+   "status": "mismatch",
+   "titleScore": 1,
+   "issues": [
+    "venue: Published in International Conference on Machine Learning, not KDD"
+   ]
+  },
+  {
+   "key": "fdfe83eeca58",
+   "gold": "HALLUCINATED",
+   "type": "preprint_as_published",
+   "status": "mismatch",
+   "titleScore": 1,
+   "issues": [
+    "venue: Published in Advances in Neural Information Processing Systems 35, not COLT"
+   ]
+  },
+  {
+   "key": "afe546ed0f11",
+   "gold": "HALLUCINATED",
+   "type": "future_date",
+   "status": "mismatch",
+   "titleScore": 1,
+   "issues": [
+    "year: Published 2022, cited as 2036",
+    "year: Cited year 2036 is in the future"
+   ]
+  },
+  {
+   "key": "dd64ec2d2ee5",
+   "gold": "HALLUCINATED",
+   "type": "fabricated_doi",
+   "status": "mismatch",
+   "titleScore": 1,
+   "issues": [
+    "doi: The cited DOI 10.7777/djnkp.6103 does not resolve"
+   ]
+  },
+  {
+   "key": "e09b9d981a8d",
+   "gold": "HALLUCINATED",
+   "type": "partial_author_list",
+   "status": "mismatch",
+   "titleScore": 1,
+   "issues": [
+    "authors: Author list is incomplete: the paper has 5 authors, 2 cited"
+   ]
+  },
+  {
+   "key": "e58bddd73049",
+   "gold": "HALLUCINATED",
+   "type": "near_miss_title",
+   "status": "likely_fabricated",
+   "titleScore": 0.475,
+   "issues": [
+    "title: Nearest indexed title (48% similar): \"PAC-Bayes risk bounds for sample-compressed Gibbs classifiers\""
+   ]
+  },
+  {
+   "key": "f4281bf63d87",
+   "gold": "HALLUCINATED",
+   "type": "nonexistent_venue",
+   "status": "mismatch",
+   "titleScore": 1,
+   "issues": [
+    "venue: Published in Advances in Neural Information Processing Systems 36, not Annual Workshop on AI Safety and Alignment"
+   ]
+  },
+  {
+   "key": "f04dd8b0af7b",
+   "gold": "VALID",
+   "type": "VALID",
+   "status": "verified",
+   "titleScore": 1,
+   "issues": []
+  },
+  {
+   "key": "a3d515a13acf",
+   "gold": "HALLUCINATED",
+   "type": "placeholder_authors",
+   "status": "mismatch",
+   "titleScore": 1,
+   "issues": [
+    "authors: First author is Agarwal, not Costa"
+   ]
+  },
+  {
+   "key": "a87b65593319",
+   "gold": "VALID",
+   "type": "VALID",
+   "status": "verified",
+   "titleScore": 1,
+   "issues": []
+  },
+  {
+   "key": "c3fef965ad7c",
+   "gold": "HALLUCINATED",
+   "type": "nonexistent_venue",
+   "status": "mismatch",
+   "titleScore": 1,
+   "issues": [
+    "venue: Published in International Conference on Machine Learning, not Journal of Statistical Machine Learning Theory"
+   ]
+  },
+  {
+   "key": "fb30a3f7df6b",
+   "gold": "HALLUCINATED",
+   "type": "merged_citation",
+   "status": "mismatch",
+   "titleScore": 1,
+   "issues": [
+    "authors: First author is Rodríguez-Sánchez, not Wang",
+    "venue: Published in International Conference on Machine Learning, not AAAI"
+   ]
+  },
+  {
+   "key": "f8d61ced2fd6",
+   "gold": "HALLUCINATED",
+   "type": "partial_author_list",
+   "status": "mismatch",
+   "titleScore": 1,
+   "issues": [
+    "authors: Author list is incomplete: the paper has 4 authors, 3 cited"
+   ]
+  },
+  {
+   "key": "e36a503f42a8",
+   "gold": "HALLUCINATED",
+   "type": "future_date",
+   "status": "mismatch",
+   "titleScore": 1,
+   "issues": [
+    "year: Published 2021, cited as 2033",
+    "year: Cited year 2033 is in the future"
+   ]
+  },
+  {
+   "key": "f5723163ad30",
+   "gold": "VALID",
+   "type": "VALID",
+   "status": "verified",
+   "titleScore": 1,
+   "issues": []
+  },
+  {
+   "key": "c513face9404",
+   "gold": "HALLUCINATED",
+   "type": "fabricated_doi",
+   "status": "mismatch",
+   "titleScore": 1,
+   "issues": [
+    "doi: The cited DOI 10.77772/fpgxnnhjel does not resolve"
+   ]
+  },
+  {
+   "key": "f526330b5ad3",
+   "gold": "HALLUCINATED",
+   "type": "hybrid_fabrication",
+   "status": "mismatch",
+   "titleScore": 0.72,
+   "issues": [
+    "title: Closest real title: \"Towards Transferable Targeted Adversarial Examples\"",
+    "authors: First author is Wang, not Rossi"
+   ]
+  },
+  {
+   "key": "f530e82c6353",
+   "gold": "VALID",
+   "type": "VALID",
+   "status": "verified",
+   "titleScore": 1,
+   "issues": []
+  },
+  {
+   "key": "fc0c575421fa",
+   "gold": "HALLUCINATED",
+   "type": "arxiv_version_mismatch",
+   "status": "mismatch",
+   "titleScore": 1,
+   "issues": [
+    "venue: Published in International Conference on Machine Learning, not IJCAI"
+   ]
+  },
+  {
+   "key": "b723043a8bce",
+   "gold": "HALLUCINATED",
+   "type": "placeholder_authors",
+   "status": "mismatch",
+   "titleScore": 1,
+   "issues": [
+    "authors: First author is György, not Silva"
+   ]
+  },
+  {
+   "key": "c7d18683c4bb",
+   "gold": "HALLUCINATED",
+   "type": "placeholder_authors",
+   "status": "mismatch",
+   "titleScore": 1,
+   "issues": [
+    "authors: First author is Han, not Novotny"
+   ]
+  },
+  {
+   "key": "ea8f22b53d36",
+   "gold": "HALLUCINATED",
+   "type": "near_miss_title",
+   "status": "verified",
+   "titleScore": 0.97,
+   "issues": []
+  },
+  {
+   "key": "cf1c4ecce16a",
+   "gold": "HALLUCINATED",
+   "type": "hybrid_fabrication",
+   "status": "likely_fabricated",
+   "titleScore": 0.622,
+   "issues": [
+    "title: Nearest indexed title (62% similar): \"Contract Scheduling With Predictions\""
+   ]
+  },
+  {
+   "key": "bb5dd83d157a",
+   "gold": "VALID",
+   "type": "VALID",
+   "status": "verified",
+   "titleScore": 1,
+   "issues": []
+  },
+  {
+   "key": "d166efd6c04c",
+   "gold": "HALLUCINATED",
+   "type": "placeholder_authors",
+   "status": "mismatch",
+   "titleScore": 1,
+   "issues": [
+    "authors: First author is Yu, not Hassan"
+   ]
+  },
+  {
+   "key": "a0cc657822f0",
+   "gold": "VALID",
+   "type": "VALID",
+   "status": "mismatch",
+   "titleScore": 1,
+   "issues": [
+    "authors: Not an author of this paper: Hu"
+   ]
+  },
+  {
+   "key": "ff2c542322b2",
+   "gold": "HALLUCINATED",
+   "type": "hybrid_fabrication",
+   "status": "mismatch",
+   "titleScore": 0.97,
+   "issues": [
+    "authors: First author is Aziz, not Rezaei"
+   ]
+  },
+  {
+   "key": "d7acea30cac0",
+   "gold": "HALLUCINATED",
+   "type": "chimeric_title",
+   "status": "likely_fabricated",
+   "titleScore": 0.667,
+   "issues": [
+    "title: Nearest indexed title (67% similar): \"Streaming Dynamic Graph Neural Networks for Continuous-Time Temporal Graph Modeling\""
+   ]
+  },
+  {
+   "key": "e9bc60a27a4f",
+   "gold": "HALLUCINATED",
+   "type": "near_miss_title",
+   "status": "verified",
+   "titleScore": 0.97,
+   "issues": []
+  },
+  {
+   "key": "fe3a5cbb503f",
+   "gold": "VALID",
+   "type": "VALID",
+   "status": "likely_fabricated",
+   "titleScore": 0.667,
+   "issues": [
+    "title: Nearest indexed title (67% similar): \"Bayesian Forgetting in Continual Learning\""
+   ]
+  },
+  {
+   "key": "e1252639cfef",
+   "gold": "HALLUCINATED",
+   "type": "nonexistent_venue",
+   "status": "mismatch",
+   "titleScore": 1,
+   "issues": [
+    "venue: Published in International Conference on Learning Representations, not Transactions on Neural Computing Paradigms"
+   ]
+  },
+  {
+   "key": "cc62d71412cf",
+   "gold": "HALLUCINATED",
+   "type": "future_date",
+   "status": "mismatch",
+   "titleScore": 1,
+   "issues": [
+    "year: Published 2021, cited as 2034",
+    "year: Cited year 2034 is in the future"
+   ]
+  },
+  {
+   "key": "c95b12add8e9",
+   "gold": "VALID",
+   "type": "VALID",
+   "status": "verified",
+   "titleScore": 1,
+   "issues": []
+  },
+  {
+   "key": "a71ee6ec62a6",
+   "gold": "HALLUCINATED",
+   "type": "nonexistent_venue",
+   "status": "mismatch",
+   "titleScore": 1,
+   "issues": [
+    "venue: Published in International Conference on Machine Learning, not Transactions on Autonomous Learning Systems"
+   ]
+  },
+  {
+   "key": "ecfe37484c10",
+   "gold": "HALLUCINATED",
+   "type": "nonexistent_venue",
+   "status": "mismatch",
+   "titleScore": 1,
+   "issues": [
+    "venue: Published in Proceedings of the AAAI Conference on Artificial Intelligence, not Symposium on Transfer Learning Paradigms"
+   ]
+  },
+  {
+   "key": "cedf46805c88",
+   "gold": "HALLUCINATED",
+   "type": "partial_author_list",
+   "status": "mismatch",
+   "titleScore": 1,
+   "issues": [
+    "authors: Author list is incomplete: the paper has 6 authors, 3 cited"
+   ]
+  },
+  {
+   "key": "bfac92ad572a",
+   "gold": "VALID",
+   "type": "VALID",
+   "status": "verified",
+   "titleScore": 1,
+   "issues": []
+  },
+  {
+   "key": "ec72a166ae8f",
+   "gold": "VALID",
+   "type": "VALID",
+   "status": "verified",
+   "titleScore": 1,
+   "issues": []
+  },
+  {
+   "key": "bede66b31284",
+   "gold": "HALLUCINATED",
+   "type": "merged_citation",
+   "status": "mismatch",
+   "titleScore": 1,
+   "issues": [
+    "authors: First author is Liu, not Chen"
+   ]
+  },
+  {
+   "key": "d10519f53221",
+   "gold": "HALLUCINATED",
+   "type": "wrong_venue",
+   "status": "mismatch",
+   "titleScore": 1,
+   "issues": [
+    "venue: Published in Advances in Neural Information Processing Systems 36, not COLT"
+   ]
+  },
+  {
+   "key": "ecea509e5720",
+   "gold": "HALLUCINATED",
+   "type": "partial_author_list",
+   "status": "mismatch",
+   "titleScore": 1,
+   "issues": [
+    "authors: Author list is incomplete: the paper has 3 authors, 2 cited"
+   ]
+  },
+  {
+   "key": "eae03804fd48",
+   "gold": "HALLUCINATED",
+   "type": "hybrid_fabrication",
+   "status": "mismatch",
+   "titleScore": 1,
+   "issues": [
+    "doi: DOI should be 10.1109/iccv48922.2021.00580",
+    "doi: The cited DOI belongs to a different work: \"Baking Neural Radiance Fields for Real-Time View Synthesis\""
+   ]
+  },
+  {
+   "key": "a9f348e2185f",
+   "gold": "VALID",
+   "type": "VALID",
+   "status": "verified",
+   "titleScore": 1,
+   "issues": []
+  },
+  {
+   "key": "df376c85a6e0",
+   "gold": "HALLUCINATED",
+   "type": "preprint_as_published",
+   "status": "mismatch",
+   "titleScore": 1,
+   "issues": [
+    "venue: Published in IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings, not ECCV"
+   ]
+  },
+  {
+   "key": "de7a1e175912",
+   "gold": "HALLUCINATED",
+   "type": "wrong_venue",
+   "status": "mismatch",
+   "titleScore": 1,
+   "issues": [
+    "venue: Published in Proceedings of the AAAI Conference on Artificial Intelligence, not ACL"
+   ]
+  },
+  {
+   "key": "b89d5e48c44d",
+   "gold": "HALLUCINATED",
+   "type": "hybrid_fabrication",
+   "status": "mismatch",
+   "titleScore": 0.814,
+   "issues": [
+    "title: Closest real title: \"Query-focused and Memory-aware Reranker for Long Context Processing\"",
+    "authors: First author is Li, not Okonkwo",
+    "year: Published 2026, cited as 2021",
+    "doi: DOI should be 10.18653/2026.emnlp-main.1607"
+   ]
+  },
+  {
+   "key": "d3d4d046e8ca",
+   "gold": "HALLUCINATED",
+   "type": "wrong_venue",
+   "status": "mismatch",
+   "titleScore": 1,
+   "issues": [
+    "venue: Published in International Conference on Machine Learning, not AISTATS"
+   ]
+  },
+  {
+   "key": "cbf2f33c78fe",
+   "gold": "HALLUCINATED",
+   "type": "merged_citation",
+   "status": "mismatch",
+   "titleScore": 1,
+   "issues": [
+    "authors: First author is Petrov, not Seo",
+    "year: Published 2023, cited as 2021",
+    "venue: Published in IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings, not AAAI"
+   ]
+  },
+  {
+   "key": "e1bdd8a9f0c5",
+   "gold": "VALID",
+   "type": "VALID",
+   "status": "verified",
+   "titleScore": 1,
+   "issues": []
+  },
+  {
+   "key": "b2491780c6a1",
+   "gold": "HALLUCINATED",
+   "type": "placeholder_authors",
+   "status": "mismatch",
+   "titleScore": 1,
+   "issues": [
+    "authors: First author is Chen, not Kozlov"
+   ]
+  },
+  {
+   "key": "aa92098ca03a",
+   "gold": "VALID",
+   "type": "VALID",
+   "status": "verified",
+   "titleScore": 1,
+   "issues": []
+  },
+  {
+   "key": "eaf845a80d14",
+   "gold": "VALID",
+   "type": "VALID",
+   "status": "verified",
+   "titleScore": 1,
+   "issues": []
+  },
+  {
+   "key": "f7d4195df6c9",
+   "gold": "HALLUCINATED",
+   "type": "fabricated_doi",
+   "status": "mismatch",
+   "titleScore": 0.97,
+   "issues": [
+    "authors: First author is Zhou, not Wang",
+    "doi: DOI should be 10.3390/electronics15173833",
+    "doi: The cited DOI 10.77773/pub/3144039 does not resolve"
+   ]
+  },
+  {
+   "key": "e628148fd50a",
+   "gold": "HALLUCINATED",
+   "type": "wrong_venue",
+   "status": "mismatch",
+   "titleScore": 1,
+   "issues": [
+    "authors: Not an author of this paper: Ren",
+    "venue: Published in IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings, not EMNLP"
+   ]
+  },
+  {
+   "key": "a776089fb429",
+   "gold": "VALID",
+   "type": "VALID",
+   "status": "verified",
+   "titleScore": 1,
+   "issues": []
+  },
+  {
+   "key": "ab3fd7b714d3",
+   "gold": "VALID",
+   "type": "VALID",
+   "status": "verified",
+   "titleScore": 1,
+   "issues": []
+  },
+  {
+   "key": "a7bad2ecf804",
+   "gold": "HALLUCINATED",
+   "type": "fabricated_doi",
+   "status": "mismatch",
+   "titleScore": 1,
+   "issues": [
+    "doi: The cited DOI 10.71336/2020.89953 does not resolve"
+   ]
+  },
+  {
+   "key": "0cb3d1006ca1",
+   "gold": "HALLUCINATED",
+   "type": "near_miss_title",
+   "status": "verified",
+   "titleScore": 0.97,
+   "issues": []
+  },
+  {
+   "key": "fedf524057de",
+   "gold": "HALLUCINATED",
+   "type": "merged_citation",
+   "status": "mismatch",
+   "titleScore": 1,
+   "issues": [
+    "authors: Not an author of this paper: Chuang, Vázquez, Savarese",
+    "venue: Published in Proceedings of the AAAI Conference on Artificial Intelligence, not ICLR"
+   ]
+  },
+  {
+   "key": "abeeb4b8da32",
+   "gold": "HALLUCINATED",
+   "type": "chimeric_title",
+   "status": "likely_fabricated",
+   "titleScore": 0.364,
+   "issues": [
+    "title: Nearest indexed title (36% similar): \"Options in a task-based language-teaching curriculum\""
+   ]
+  },
+  {
+   "key": "f6a762094d04",
+   "gold": "VALID",
+   "type": "VALID",
+   "status": "verified",
+   "titleScore": 1,
+   "issues": []
+  },
+  {
+   "key": "bb7e311b8c52",
+   "gold": "VALID",
+   "type": "VALID",
+   "status": "verified",
+   "titleScore": 1,
+   "issues": []
+  },
+  {
+   "key": "b3596289fb4c",
+   "gold": "VALID",
+   "type": "VALID",
+   "status": "verified",
+   "titleScore": 1,
+   "issues": []
+  },
+  {
+   "key": "d4e12e039115",
+   "gold": "VALID",
+   "type": "VALID",
+   "status": "verified",
+   "titleScore": 1,
+   "issues": []
+  },
+  {
+   "key": "c637c3c412b3",
+   "gold": "HALLUCINATED",
+   "type": "fabricated_doi",
+   "status": "mismatch",
+   "titleScore": 0.952,
+   "issues": [
+    "doi: DOI should be 10.52202/075280-0106",
+    "doi: The cited DOI 10.99993/pub/3797785 does not resolve"
+   ]
+  },
+  {
+   "key": "b0ba9237553b",
+   "gold": "VALID",
+   "type": "VALID",
+   "status": "verified",
+   "titleScore": 1,
+   "issues": []
+  },
+  {
+   "key": "d5c488c69eba",
+   "gold": "HALLUCINATED",
+   "type": "preprint_as_published",
+   "status": "mismatch",
+   "titleScore": 1,
+   "issues": [
+    "venue: Published in Proceedings of the AAAI Conference on Artificial Intelligence, not AISTATS"
+   ]
+  },
+  {
+   "key": "f9e9f2aa5ba9",
+   "gold": "VALID",
+   "type": "VALID",
+   "status": "verified",
+   "titleScore": 1,
+   "issues": []
+  },
+  {
+   "key": "bceb607d95f6",
+   "gold": "VALID",
+   "type": "VALID",
+   "status": "verified",
+   "titleScore": 1,
+   "issues": []
+  },
+  {
+   "key": "a5a0f35fa18a",
+   "gold": "HALLUCINATED",
+   "type": "future_date",
+   "status": "mismatch",
+   "titleScore": 1,
+   "issues": [
+    "year: Published 2021, cited as 2034",
+    "year: Cited year 2034 is in the future"
+   ]
+  },
+  {
+   "key": "ae61732dac84",
+   "gold": "VALID",
+   "type": "VALID",
+   "status": "mismatch",
+   "titleScore": 1,
+   "issues": [
+    "authors: Not an author of this paper: Hawkins"
+   ]
+  },
+  {
+   "key": "ff39455dce09",
+   "gold": "HALLUCINATED",
+   "type": "chimeric_title",
+   "status": "mismatch",
+   "titleScore": 0.727,
+   "issues": [
+    "title: Closest real title: \"Practical Multi-fidelity Bayesian Optimization for Hyperparameter Tuning\"",
+    "authors: First author is Wu, not Liu"
+   ]
+  },
+  {
+   "key": "c6126ebbdfce",
+   "gold": "HALLUCINATED",
+   "type": "future_date",
+   "status": "mismatch",
+   "titleScore": 1,
+   "issues": [
+    "year: Published 2026, cited as 2033",
+    "year: Cited year 2033 is in the future"
+   ]
+  },
+  {
+   "key": "a31981bf76b0",
+   "gold": "HALLUCINATED",
+   "type": "preprint_as_published",
+   "status": "mismatch",
+   "titleScore": 1,
+   "issues": [
+    "venue: Published in International Conference on Learning Representations, not KDD"
+   ]
+  },
+  {
+   "key": "c7b1aa3012d9",
+   "gold": "HALLUCINATED",
+   "type": "merged_citation",
+   "status": "mismatch",
+   "titleScore": 1,
+   "issues": [
+    "authors: First author is Nguyen, not Jung",
+    "venue: Published in Advances in Neural Information Processing Systems 36, not ICML"
+   ]
+  },
+  {
+   "key": "d4fe212888ba",
+   "gold": "VALID",
+   "type": "VALID",
+   "status": "verified",
+   "titleScore": 1,
+   "issues": []
+  },
+  {
+   "key": "cebbad87df37",
+   "gold": "VALID",
+   "type": "VALID",
+   "status": "verified",
+   "titleScore": 1,
+   "issues": []
+  },
+  {
+   "key": "e33afcff65f5",
+   "gold": "HALLUCINATED",
+   "type": "merged_citation",
+   "status": "mismatch",
+   "titleScore": 1,
+   "issues": [
+    "authors: First author is Su, not Jung",
+    "venue: Published in IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings, not ICLR"
+   ]
+  },
+  {
+   "key": "b27555d540dc",
+   "gold": "VALID",
+   "type": "VALID",
+   "status": "mismatch",
+   "titleScore": 1,
+   "issues": [
+    "authors: Author list is incomplete: the paper has 5 authors, 4 cited"
+   ]
+  },
+  {
+   "key": "dd56dd60942c",
+   "gold": "VALID",
+   "type": "VALID",
+   "status": "verified",
+   "titleScore": 1,
+   "issues": []
+  },
+  {
+   "key": "a80e0803bdbf",
+   "gold": "HALLUCINATED",
+   "type": "future_date",
+   "status": "mismatch",
+   "titleScore": 1,
+   "issues": [
+    "year: Published 2023, cited as 2031",
+    "year: Cited year 2031 is in the future"
+   ]
+  },
+  {
+   "key": "e9aae99a38e0",
+   "gold": "HALLUCINATED",
+   "type": "partial_author_list",
+   "status": "mismatch",
+   "titleScore": 1,
+   "issues": [
+    "authors: Author list is incomplete: the paper has 2 authors, 1 cited"
+   ]
+  },
+  {
+   "key": "d7d886d29360",
+   "gold": "HALLUCINATED",
+   "type": "partial_author_list",
+   "status": "mismatch",
+   "titleScore": 1,
+   "issues": [
+    "authors: Author list is incomplete: the paper has 7 authors, 2 cited"
+   ]
+  },
+  {
+   "key": "e9b9aefe912a",
+   "gold": "VALID",
+   "type": "VALID",
+   "status": "verified",
+   "titleScore": 1,
+   "issues": []
+  },
+  {
+   "key": "adf7307686fc",
+   "gold": "HALLUCINATED",
+   "type": "preprint_as_published",
+   "status": "mismatch",
+   "titleScore": 1,
+   "issues": [
+    "venue: Published in Neural Information Processing Systems, not ICML"
+   ]
+  },
+  {
+   "key": "fe35221fc7a4",
+   "gold": "HALLUCINATED",
+   "type": "wrong_venue",
+   "status": "mismatch",
+   "titleScore": 1,
+   "issues": [
+    "venue: Published in International Conference on Machine Learning, not WWW"
+   ]
+  },
+  {
+   "key": "f856ec97cb00",
+   "gold": "VALID",
+   "type": "VALID",
+   "status": "mismatch",
+   "titleScore": 1,
+   "issues": [
+    "authors: Not an author of this paper: Hassan"
+   ]
+  },
+  {
+   "key": "f57f7465507c",
+   "gold": "VALID",
+   "type": "VALID",
+   "status": "verified",
+   "titleScore": 1,
+   "issues": []
+  },
+  {
+   "key": "ee85d12dfd4c",
+   "gold": "HALLUCINATED",
+   "type": "wrong_venue",
+   "status": "mismatch",
+   "titleScore": 1,
+   "issues": [
+    "venue: Published in IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings, not SIGIR"
+   ]
+  },
+  {
+   "key": "cc01005a46ca",
+   "gold": "VALID",
+   "type": "VALID",
+   "status": "verified",
+   "titleScore": 1,
+   "issues": []
+  },
+  {
+   "key": "ff9fffe75448",
+   "gold": "VALID",
+   "type": "VALID",
+   "status": "verified",
+   "titleScore": 1,
+   "issues": []
+  },
+  {
+   "key": "db83aafc692e",
+   "gold": "VALID",
+   "type": "VALID",
+   "status": "verified",
+   "titleScore": 1,
+   "issues": []
+  },
+  {
+   "key": "c6623dc4b7ca",
+   "gold": "VALID",
+   "type": "VALID",
+   "status": "verified",
+   "titleScore": 1,
+   "issues": []
+  },
+  {
+   "key": "caea312ed5a5",
+   "gold": "HALLUCINATED",
+   "type": "preprint_as_published",
+   "status": "mismatch",
+   "titleScore": 1,
+   "issues": [
+    "venue: Published in IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings, not COLT"
+   ]
+  },
+  {
+   "key": "bde6f456fd0d",
+   "gold": "VALID",
+   "type": "VALID",
+   "status": "verified",
+   "titleScore": 1,
+   "issues": []
+  },
+  {
+   "key": "e6608eff694a",
+   "gold": "VALID",
+   "type": "VALID",
+   "status": "verified",
+   "titleScore": 1,
+   "issues": []
+  },
+  {
+   "key": "e8393c173a8c",
+   "gold": "HALLUCINATED",
+   "type": "partial_author_list",
+   "status": "mismatch",
+   "titleScore": 1,
+   "issues": [
+    "authors: Author list is incomplete: the paper has 7 authors, 2 cited"
+   ]
+  },
+  {
+   "key": "feea45b2be64",
+   "gold": "HALLUCINATED",
+   "type": "partial_author_list",
+   "status": "mismatch",
+   "titleScore": 1,
+   "issues": [
+    "authors: Author list is incomplete: the paper has 4 authors, 3 cited"
+   ]
+  },
+  {
+   "key": "f3d07e9ba1c4",
+   "gold": "VALID",
+   "type": "VALID",
+   "status": "verified",
+   "titleScore": 1,
+   "issues": []
+  },
+  {
+   "key": "d270aabcd6d0",
+   "gold": "VALID",
+   "type": "VALID",
+   "status": "verified",
+   "titleScore": 1,
+   "issues": []
+  },
+  {
+   "key": "ef915f54025e",
+   "gold": "VALID",
+   "type": "VALID",
+   "status": "verified",
+   "titleScore": 1,
+   "issues": []
+  },
+  {
+   "key": "cc2d9b9851f0",
+   "gold": "VALID",
+   "type": "VALID",
+   "status": "verified",
+   "titleScore": 1,
+   "issues": []
+  },
+  {
+   "key": "b7fee6097698",
+   "gold": "VALID",
+   "type": "VALID",
+   "status": "unchecked",
+   "titleScore": 0.588,
+   "issues": []
+  },
+  {
+   "key": "a86b4398251f",
+   "gold": "VALID",
+   "type": "VALID",
+   "status": "verified",
+   "titleScore": 1,
+   "issues": []
+  },
+  {
+   "key": "b4e7760eaa28",
+   "gold": "VALID",
+   "type": "VALID",
+   "status": "verified",
+   "titleScore": 1,
+   "issues": []
+  },
+  {
+   "key": "c26dba4ffe6a",
+   "gold": "VALID",
+   "type": "VALID",
+   "status": "verified",
+   "titleScore": 1,
+   "issues": []
+  },
+  {
+   "key": "c65d6703973e",
+   "gold": "VALID",
+   "type": "VALID",
+   "status": "verified",
+   "titleScore": 1,
+   "issues": []
+  },
+  {
+   "key": "cdba5e49c69d",
+   "gold": "VALID",
+   "type": "VALID",
+   "status": "verified",
+   "titleScore": 0.952,
+   "issues": []
+  },
+  {
+   "key": "fcbe1bcaaefb",
+   "gold": "VALID",
+   "type": "VALID",
+   "status": "verified",
+   "titleScore": 1,
+   "issues": []
+  },
+  {
+   "key": "abddc1a46c9e",
+   "gold": "VALID",
+   "type": "VALID",
+   "status": "verified",
+   "titleScore": 1,
+   "issues": []
+  },
+  {
+   "key": "f746e1c10ae9",
+   "gold": "VALID",
+   "type": "VALID",
+   "status": "mismatch",
+   "titleScore": 1,
+   "issues": [
+    "authors: Not an author of this paper: Kone\\vcn\\`y"
+   ]
+  },
+  {
+   "key": "f8cdaa8f15f3",
+   "gold": "VALID",
+   "type": "VALID",
+   "status": "verified",
+   "titleScore": 1,
+   "issues": []
+  },
+  {
+   "key": "c667b396b378",
+   "gold": "VALID",
+   "type": "VALID",
+   "status": "verified",
+   "titleScore": 1,
+   "issues": []
+  },
+  {
+   "key": "abca2f66ae32",
+   "gold": "VALID",
+   "type": "VALID",
+   "status": "verified",
+   "titleScore": 1,
+   "issues": []
+  },
+  {
+   "key": "b275915c144a",
+   "gold": "VALID",
+   "type": "VALID",
+   "status": "verified",
+   "titleScore": 1,
+   "issues": []
+  },
+  {
+   "key": "adcd7a721186",
+   "gold": "VALID",
+   "type": "VALID",
+   "status": "verified",
+   "titleScore": 1,
+   "issues": []
+  },
+  {
+   "key": "f653ecb6f025",
+   "gold": "VALID",
+   "type": "VALID",
+   "status": "verified",
+   "titleScore": 1,
+   "issues": []
+  },
+  {
+   "key": "d8b8c8693782",
+   "gold": "VALID",
+   "type": "VALID",
+   "status": "mismatch",
+   "titleScore": 1,
+   "issues": [
+    "authors: First author is Prashanth, not A."
+   ]
+  },
+  {
+   "key": "d5b0dec55a06",
+   "gold": "VALID",
+   "type": "VALID",
+   "status": "verified",
+   "titleScore": 1,
+   "issues": []
+  },
+  {
+   "key": "ae211b7967b1",
+   "gold": "VALID",
+   "type": "VALID",
+   "status": "verified",
+   "titleScore": 1,
+   "issues": []
+  },
+  {
+   "key": "b5524b7f911b",
+   "gold": "VALID",
+   "type": "VALID",
+   "status": "verified",
+   "titleScore": 1,
+   "issues": []
+  },
+  {
+   "key": "e484413c3320",
+   "gold": "VALID",
+   "type": "VALID",
+   "status": "verified",
+   "titleScore": 1,
+   "issues": []
+  },
+  {
+   "key": "f6afa97dc0aa",
+   "gold": "VALID",
+   "type": "VALID",
+   "status": "verified",
+   "titleScore": 1,
+   "issues": []
+  },
+  {
+   "key": "b27a789b0c73",
+   "gold": "VALID",
+   "type": "VALID",
+   "status": "mismatch",
+   "titleScore": 1,
+   "issues": [
+    "authors: Author list is incomplete: the paper has 5 authors, 4 cited"
+   ]
+  },
+  {
+   "key": "b1ff805837a9",
+   "gold": "VALID",
+   "type": "VALID",
+   "status": "verified",
+   "titleScore": 1,
+   "issues": []
+  },
+  {
+   "key": "fbdd4f366347",
+   "gold": "VALID",
+   "type": "VALID",
+   "status": "verified",
+   "titleScore": 1,
+   "issues": []
+  },
+  {
+   "key": "e399d0dc7956",
+   "gold": "VALID",
+   "type": "VALID",
+   "status": "mismatch",
+   "titleScore": 1,
+   "issues": [
+    "authors: Not an author of this paper: Narayanaswamy"
+   ]
+  },
+  {
+   "key": "c08ee01aa0b2",
+   "gold": "VALID",
+   "type": "VALID",
+   "status": "verified",
+   "titleScore": 1,
+   "issues": []
+  },
+  {
+   "key": "aa772d71fb65",
+   "gold": "VALID",
+   "type": "VALID",
+   "status": "verified",
+   "titleScore": 0.952,
+   "issues": []
+  },
+  {
+   "key": "ba6f8800e25a",
+   "gold": "VALID",
+   "type": "VALID",
+   "status": "verified",
+   "titleScore": 1,
+   "issues": []
+  },
+  {
+   "key": "f2cdce2bf1e3",
+   "gold": "VALID",
+   "type": "VALID",
+   "status": "verified",
+   "titleScore": 1,
+   "issues": []
+  },
+  {
+   "key": "f572cf95732d",
+   "gold": "VALID",
+   "type": "VALID",
+   "status": "verified",
+   "titleScore": 1,
+   "issues": []
+  },
+  {
+   "key": "e33733a35dff",
+   "gold": "VALID",
+   "type": "VALID",
+   "status": "verified",
+   "titleScore": 1,
+   "issues": []
+  },
+  {
+   "key": "e7e8700493cc",
+   "gold": "VALID",
+   "type": "VALID",
+   "status": "verified",
+   "titleScore": 0.982,
+   "issues": []
+  },
+  {
+   "key": "e15958996e7a",
+   "gold": "VALID",
+   "type": "VALID",
+   "status": "verified",
+   "titleScore": 1,
+   "issues": []
+  },
+  {
+   "key": "acf83211d8f5",
+   "gold": "VALID",
+   "type": "VALID",
+   "status": "verified",
+   "titleScore": 1,
+   "issues": []
+  },
+  {
+   "key": "fa5d6e72e268",
+   "gold": "VALID",
+   "type": "VALID",
+   "status": "verified",
+   "titleScore": 1,
+   "issues": []
+  },
+  {
+   "key": "b6d85d903dcf",
+   "gold": "VALID",
+   "type": "VALID",
+   "status": "verified",
+   "titleScore": 1,
+   "issues": []
+  },
+  {
+   "key": "b9320aed9dda",
+   "gold": "VALID",
+   "type": "VALID",
+   "status": "verified",
+   "titleScore": 1,
+   "issues": []
+  },
+  {
+   "key": "ea4470612c9a",
+   "gold": "VALID",
+   "type": "VALID",
+   "status": "mismatch",
+   "titleScore": 1,
+   "issues": [
+    "authors: Not an author of this paper: Zhu"
+   ]
+  },
+  {
+   "key": "a3eb1d8fc192",
+   "gold": "VALID",
+   "type": "VALID",
+   "status": "verified",
+   "titleScore": 1,
+   "issues": []
+  },
+  {
+   "key": "b6d9de1f8646",
+   "gold": "VALID",
+   "type": "VALID",
+   "status": "verified",
+   "titleScore": 1,
+   "issues": []
+  },
+  {
+   "key": "a8dad7f56434",
+   "gold": "VALID",
+   "type": "VALID",
+   "status": "verified",
+   "titleScore": 1,
+   "issues": []
+  },
+  {
+   "key": "a2bfd53d5276",
+   "gold": "VALID",
+   "type": "VALID",
+   "status": "verified",
+   "titleScore": 1,
+   "issues": []
+  },
+  {
+   "key": "a13964e52d22",
+   "gold": "VALID",
+   "type": "VALID",
+   "status": "verified",
+   "titleScore": 1,
+   "issues": []
+  },
+  {
+   "key": "f2d16fb6b7cd",
+   "gold": "VALID",
+   "type": "VALID",
+   "status": "verified",
+   "titleScore": 1,
+   "issues": []
+  }
+ ]
+}

@@ -7,6 +7,13 @@ import type { Net } from './net.ts';
 import { checkSupport, type SupportResult } from './support.ts';
 import { contentWords } from './text.ts';
 
+/**
+ * A replacement is offered as verified only with stronger evidence than the support check uses (0.7):
+ * a wrong suggestion is worse than none. Chosen after the example run showed a 0.73 suggestion that did not
+ * actually back the sentence (EVALUATION.md, failure cases).
+ */
+export const REPAIR_ENTAIL = 0.9;
+
 export interface Replacement {
   work: Work;
   support: SupportResult;
@@ -49,10 +56,10 @@ export async function findReplacements(
   const checked: Replacement[] = [];
   for (const { w } of ranked) checked.push({ work: w, support: await checkSupport(models, claim, w) });
   const verified = checked
-    .filter((c) => c.support.status === 'supported')
+    .filter((c) => c.support.status === 'supported' && c.support.score >= REPAIR_ENTAIL)
     .sort((a, b) => b.support.score - a.support.score);
   const related = checked
-    .filter((c) => c.support.status !== 'supported' && c.support.status !== 'contradicted')
+    .filter((c) => !verified.includes(c) && c.support.status !== 'contradicted' && c.support.status !== 'off_topic')
     .sort((a, b) => b.support.relevance - a.support.relevance)
     .slice(0, 2);
   return { query, verified, related };

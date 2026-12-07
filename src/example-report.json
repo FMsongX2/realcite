@@ -9,10 +9,11 @@
      "Diekelmann",
      "Born"
     ],
+    "authorCount": 2,
     "etAl": false,
-    "year": 2010,
     "title": "The memory function of sleep",
-    "venue": "Nature Reviews Neuroscience"
+    "venue": "Nature Reviews Neuroscience",
+    "year": 2010
    },
    "existence": {
     "status": "verified",
@@ -43,10 +44,11 @@
      "Hershner",
      "Chervin"
     ],
+    "authorCount": 2,
     "etAl": false,
-    "year": 2014,
     "title": "Causes and consequences of sleepiness among college students",
-    "venue": "Nature and Science of Sleep"
+    "venue": "Nature and Science of Sleep",
+    "year": 2014
    },
    "existence": {
     "status": "verified",
@@ -77,10 +79,11 @@
      "Thompson",
      "Nguyen"
     ],
+    "authorCount": 2,
     "etAl": false,
-    "year": 2021,
     "title": "Bedtime screen light and next-day alertness in undergraduates: A randomized controlled trial",
-    "venue": "Journal of Sleep and Learning"
+    "venue": "Journal of Sleep and Learning",
+    "year": 2021
    },
    "existence": {
     "status": "likely_fabricated",
@@ -102,10 +105,11 @@
      "Walker",
      "Stickgold"
     ],
+    "authorCount": 2,
     "etAl": false,
-    "year": 2004,
     "title": "Sleep-dependent learning and memory consolidation",
-    "venue": "Neuron"
+    "venue": "Neuron",
+    "year": 2004
    },
    "existence": {
     "status": "verified",
@@ -138,10 +142,11 @@
      "Jolesz",
      "Walker"
     ],
+    "authorCount": 5,
     "etAl": false,
-    "year": 2005,
     "title": "A deficit in the ability to form new human memories without sleep",
-    "venue": "Nature Neuroscience"
+    "venue": "Nature Neuroscience",
+    "year": 2005
    },
    "existence": {
     "status": "mismatch",
@@ -228,7 +233,8 @@
    "checks": [
     {
      "refIndex": 2,
-     "support": null
+     "support": null,
+     "reason": "missing"
     }
    ],
    "needsRepair": true,
@@ -285,32 +291,6 @@
        "evidence": "When using LE-tablets, participants rated themselves as less sleepy in the evenings (P = 0.030) and less alert in the first hour after awakening on the following mornings (P < 0.001). These findings demonstrate that evening use of LE-tablets can induce delays in self-selected bedtimes, suppress melatonin secretion, and impair next-morning alertness, which may impact the health, performance, and safety of users.",
        "score": 0.9486306436403003,
        "relevance": 0.6690075738605729,
-       "abstractSource": "OpenAlex"
-      }
-     },
-     {
-      "work": {
-       "source": "openalex",
-       "title": "Pre-bedtime activities and light-emitting screen use in university students and their relationships with self-reported sleep duration and quality",
-       "authors": [
-        "Huiberts",
-        "Opperhuizen",
-        "Schlangen"
-       ],
-       "year": 2022,
-       "venue": "Lighting Research & Technology",
-       "doi": "10.1177/14771535221074725",
-       "url": "https://doi.org/10.1177/14771535221074725",
-       "abstract": "In a three-day field study among 61 university students, we collected data on self-reported light-emitting screen activities (watching TV/series and using social media) and other behaviours (physical activity and food intake) during the 2 hours before bedtime and examined interrelations with self-reported sleep duration and quality. Students spent on average 19 minutes on screens using social media and 29 minutes watching TV/series before going to bed. Linear mixed model analyses revealed that a 10-minute increase in pre-bedtime social media use was associated with a significant decrease in sleep duration of 7 minutes, while 10 extra minutes of watching TV/series tended to increase sleep duration by 3 minutes. Physical activity and food intake before bedtime, and total screen time in bed were not significantly related to sleep duration. Subjective sleep quality was not significantly correlated with any of the investigated pre-sleep activities. In line with previous research, these findings suggest that the influence of pre-bedtime light-emitting screen use on sleep duration might be (partly) attributable to differences in screen activities. Discriminating between various types of screen activities is important when researching and developing recommendations for pre-bedtime behavioural strategies that are supportive for sleep, (school) performance and health.",
-       "abstractSource": "OpenAlex",
-       "type": "article",
-       "citedBy": 15
-      },
-      "support": {
-       "status": "supported",
-       "evidence": "Students spent on average 19 minutes on screens using social media and 29 minutes watching TV/series before going to bed. Linear mixed model analyses revealed that a 10-minute increase in pre-bedtime social media use was associated with a significant decrease in sleep duration of 7 minutes, while 10 extra minutes of watching TV/series tended to increase sleep duration by 3 minutes.",
-       "score": 0.7267726117486373,
-       "relevance": 0.6260368842496183,
        "abstractSource": "OpenAlex"
       }
      }
@@ -480,5 +460,6 @@
    "needsRepair": false
   }
  ],
- "bodyProvided": true
+ "bodyProvided": true,
+ "failures": []
 }

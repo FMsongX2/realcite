@@ -8,10 +8,12 @@
     "build": "tsc && vite build",
     "preview": "vite preview",
     "eval:hallmark-dev": "node eval/hallmark.ts eval/data/hallmark-dev_public.jsonl dev_public 8 60",
-    "eval:hallmark-test-b": "node eval/hallmark.ts eval/data/hallmark-test_public.jsonl test_public-unseen 10 99 eval/results/hallmark-test_public-v1.json",
+    "eval:hallmark-test-b": "node eval/hallmark.ts eval/data/hallmark-test_public.jsonl test_public-B-v3 10 99 eval/results/hallmark-test_public-v1.json",
     "eval:scifact": "node eval/scifact.ts dev && node eval/scifact.ts train 300",
     "eval:repair": "node eval/repair.ts 30",
-    "eval:report": "node eval/report.ts"
+    "eval:report": "node eval/report.ts",
+    "eval:parse": "node eval/parse-formats.ts 200",
+    "test": "node --test test/"
   },
   "devDependencies": {
     "@types/node": "^26.6.11",

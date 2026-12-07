@@ -2,12 +2,12 @@
 // and compare fields. Deterministic given the same API responses.
 
 import { matchSemanticScholar, searchCrossref, workByArxiv, workByDoi, type Work } from './lookup.ts';
-import type { Net } from './net.ts';
+import { LookupError, type Net } from './net.ts';
 import type { RefEntry } from './parse.ts';
 import { contentWords, familyKey, titleSimilarity } from './text.ts';
 import { compareVenue, isPreprintVenue } from './venue.ts';
 
-export type ExistenceStatus = 'verified' | 'mismatch' | 'not_in_index' | 'likely_fabricated';
+export type ExistenceStatus = 'verified' | 'mismatch' | 'not_in_index' | 'likely_fabricated' | 'unchecked';
 
 export interface Issue {
   field: 'title' | 'authors' | 'year' | 'doi' | 'venue';
@@ -30,7 +30,7 @@ export const THRESHOLDS = {
 };
 
 const NON_INDEXED_CUES =
-  /\b(press|publisher|publishing|edition|ed\.|eds\.|isbn|retrieved from|available at|accessed|blog|website|report|white paper|thesis|dissertation|wiley|springer-verlag|routledge|o'reilly)\b|https?:\/\/(?!doi\.org)/i;
+  /\b(?:press|publisher|publishing|edition|isbn|retrieved from|available at|accessed|blog|website|report|white paper|thesis|dissertation|wiley|springer-verlag|routledge|o'reilly)\b|\b(?:ed|eds)\.(?=\W|$)|https?:\/\/(?!doi\.org)/i;
 
 /** Fraction of candidate title words present in the raw reference (used when no title could be parsed). */
 function containment(raw: string, title: string): number {
@@ -66,7 +66,7 @@ function authorIssues(entry: RefEntry, w: Work, versions: Work[]): Issue[] {
     return [{ field: 'authors', message: `First author is ${w.authors[0]}, not ${entry.authors[0]}` }];
   if (missing.length)
     return [{ field: 'authors', message: `Not an author of this paper: ${missing.join(', ')}` }];
-  if (!entry.etAl && real.length > given.length && real.length <= 20)
+  if (!entry.etAl && real.length > Math.max(given.length, entry.authorCount) && real.length <= 20)
     return [{ field: 'authors', message: `Author list is incomplete: the paper has ${real.length} authors, ${given.length} cited` }];
   return [];
 }
@@ -107,7 +107,9 @@ async function venueIssue(net: Net, entry: RefEntry, versions: Work[]): Promise<
   let verdicts = agree(versions);
   if (verdicts.includes('same')) return null;
   if (entry.title) {
-    const s2 = await matchSemanticScholar(net, entry.title);
+    // Venue confirmation is best effort: if Semantic Scholar is unavailable, do not flag the venue.
+    const s2 = await matchSemanticScholar(net, entry.title).catch(() => undefined);
+    if (s2 === undefined) return null;
     if (s2 && titleSimilarity(entry.title, s2.title) >= THRESHOLDS.titleSame) {
       versions = [...versions, s2];
       verdicts = agree(versions);
@@ -125,32 +127,55 @@ async function venueIssue(net: Net, entry: RefEntry, versions: Work[]): Promise<
 /** Check whether a reference exists and whether its metadata matches the indexed record. */
 export async function checkExistence(net: Net, entry: RefEntry): Promise<ExistenceResult> {
   const candidates: Work[] = [];
+  const failed: string[] = [];
+  // A failed lookup is "not checked", never "absent": collect what answered and remember what did not.
+  const attempt = async <T>(source: string, f: () => Promise<T>): Promise<T | null> => {
+    try {
+      return await f();
+    } catch (err) {
+      if (!(err instanceof LookupError)) throw err;
+      failed.push(source);
+      return null;
+    }
+  };
   let doiRecord: Work | null = null;
   if (entry.doi) {
-    doiRecord = await workByDoi(net, entry.doi);
+    const doi = entry.doi;
+    doiRecord = await attempt('DOI registry', () => workByDoi(net, doi));
     if (doiRecord) candidates.push(doiRecord);
   }
   if (entry.arxiv) {
-    const ax = await workByArxiv(net, entry.arxiv);
+    const id = entry.arxiv;
+    const ax = await attempt('arXiv record', () => workByArxiv(net, id));
     if (ax) candidates.push(ax);
   }
-  candidates.push(...(await searchCrossref(net, entry)));
+  candidates.push(...((await attempt('Crossref', () => searchCrossref(net, entry))) ?? []));
   let scored = candidates.map((w) => ({ w, s: titleScore(entry, w) })).sort((a, b) => b.s - a.s);
   if ((!scored.length || scored[0].s < THRESHOLDS.titleSame) && entry.title) {
-    const s2 = await matchSemanticScholar(net, entry.title);
+    const title = entry.title;
+    const s2 = await attempt('Semantic Scholar', () => matchSemanticScholar(net, title));
     if (s2) scored = [...scored, { w: s2, s: titleScore(entry, s2) }].sort((a, b) => b.s - a.s);
   }
   const best = scored[0];
 
   // A DOI that resolves to an unrelated work is the strongest fabrication signal.
+  // The raw text is also checked, so a mis-parsed title cannot turn a correct DOI into a "different work".
   const doiPointsElsewhere =
-    entry.doi && doiRecord && entry.title && titleSimilarity(entry.title, doiRecord.title) < THRESHOLDS.doiTitleAgree;
-  const doiDead = entry.doi && !doiRecord;
+    !!entry.doi &&
+    !!doiRecord &&
+    !!entry.title &&
+    titleSimilarity(entry.title, doiRecord.title) < THRESHOLDS.doiTitleAgree &&
+    containment(entry.raw, doiRecord.title) < 0.8;
+  const doiDead = !!entry.doi && !doiRecord && !failed.includes('DOI registry');
 
   if (best && best.s >= THRESHOLDS.titleSame) {
     const versions = scored.filter((x) => x.s >= THRESHOLDS.titleSame).map((x) => x.w);
     // Prefer the version whose authors and year agree with the citation, so field checks are fair.
-    const doiConfirmed = !!(entry.doi && doiRecord && entry.title && titleSimilarity(entry.title, doiRecord.title) >= THRESHOLDS.titleSame);
+    const doiConfirmed = !!(
+      entry.doi &&
+      doiRecord &&
+      (titleSimilarity(entry.title ?? '', doiRecord.title) >= THRESHOLDS.titleSame || containment(entry.raw, doiRecord.title) >= 0.8)
+    );
     const match =
       versions.map((w) => ({ w, n: fieldIssues(entry, w, versions, doiConfirmed).length })).sort((a, b) => a.n - b.n)[0]?.w ??
       best.w;
@@ -193,6 +218,14 @@ export async function checkExistence(net: Net, entry: RefEntry): Promise<Existen
         },
       ],
       reason: 'No indexed work has this title, and its DOI is invalid or belongs to another paper.',
+    };
+  }
+  if (failed.length) {
+    return {
+      status: 'unchecked',
+      titleScore: score,
+      issues: [],
+      reason: `Could not finish the check: ${failed.join(', ')} did not answer. Try again later.`,
     };
   }
   if (NON_INDEXED_CUES.test(entry.raw) || !entry.title) {

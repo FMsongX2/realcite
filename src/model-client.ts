@@ -19,6 +19,14 @@ export class WorkerModels implements Models {
   onProgress: (p: LoadProgress) => void = () => {};
 
   constructor() {
+    // A worker that fails to start or to deserialize a message would otherwise leave every request pending forever.
+    const failAll = (why: string) => {
+      for (const p of this.pending.values()) p.reject(new Error(why));
+      this.pending.clear();
+      this.loading = null;
+    };
+    this.worker.onerror = (e) => failAll(`model worker failed: ${e.message || 'unknown error'}`);
+    this.worker.onmessageerror = () => failAll('model worker sent an unreadable message');
     this.worker.onmessage = (e: MessageEvent<WorkerResponse>) => {
       const msg = e.data;
       if ('progress' in msg) {

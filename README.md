@@ -67,13 +67,15 @@ Tool capabilities are summarized from their documentation and from [Badalova & M
 npm install
 npm run dev                    # the app
 npm run eval:hallmark-dev      # existence check, development sample (rules tuned here)
-npm run eval:hallmark-test-b   # existence check, unseen test sample B
+npm run eval:hallmark-test-b   # existence check, test sample B (current rules)
+npm run eval:parse             # parser accuracy per citation style (offline)
+npm test                       # parser unit tests
 npm run eval:scifact           # support check, SciFact dev + held-out train claims
 npm run eval:repair            # repair step (uses ~10 OpenAlex credits per claim)
 npm run eval:report            # regenerate the tables in EVALUATION.md
 ```
 
-`eval/results/hallmark-test_public-v1.json` is the frozen run of the v1 rules on test sample A and is kept as recorded.
+`eval/results/hallmark-test_public-v1.json` (v1 rules, test sample A) and `hallmark-test_public-unseen-v2.json` (v2 rules, test sample B while it was still unseen) are kept as recorded.
 
 Node 22.18+ runs the TypeScript evaluation scripts directly (type stripping).
 

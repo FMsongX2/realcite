@@ -1,6 +1,6 @@
 // Bibliographic lookups against public indexes. All network access goes through Net.
 
-import type { Net } from './net.ts';
+import { LookupError, type Net } from './net.ts';
 import { cleanDoi, type RefEntry } from './parse.ts';
 
 export interface Work {
@@ -117,27 +117,32 @@ interface S2Match {
   data?: { paperId: string; title: string; year?: number; venue?: string; authors?: { name: string }[]; externalIds?: { DOI?: string } }[];
 }
 
-/** Semantic Scholar title match: covers preprints and venues Crossref misses. Best effort (shared rate limit). */
+/**
+ * Semantic Scholar title match: covers preprints and venues Crossref misses. Its keyless pool is shared and often
+ * busy, so it gets two attempts; failures throw LookupError so the caller can report "not checked".
+ */
 export async function matchSemanticScholar(net: Net, title: string): Promise<Work | null> {
+  let res: S2Match | null;
   try {
-    const res = await net.json<S2Match>(
+    res = await net.json<S2Match>(
       `https://api.semanticscholar.org/graph/v1/paper/search/match?query=${encodeURIComponent(title)}&fields=title,year,venue,authors,externalIds`,
+      2,
     );
-    const p = res?.data?.[0];
-    if (!p) return null;
-    const doi = p.externalIds?.DOI ? cleanDoi(p.externalIds.DOI) : undefined;
-    return {
-      source: 'semanticscholar',
-      title: p.title,
-      authors: (p.authors ?? []).map((a) => familyOf(a.name)),
-      year: p.year,
-      venue: p.venue || undefined,
-      doi,
-      url: doi ? `https://doi.org/${doi}` : `https://www.semanticscholar.org/paper/${p.paperId}`,
-    };
-  } catch {
-    return null;
+  } catch (err) {
+    throw err instanceof LookupError ? err : new LookupError(String(err));
   }
+  const p = res?.data?.[0];
+  if (!p) return null;
+  const doi = p.externalIds?.DOI ? cleanDoi(p.externalIds.DOI) : undefined;
+  return {
+    source: 'semanticscholar',
+    title: p.title,
+    authors: (p.authors ?? []).map((a) => familyOf(a.name)),
+    year: p.year,
+    venue: p.venue || undefined,
+    doi,
+    url: doi ? `https://doi.org/${doi}` : `https://www.semanticscholar.org/paper/${p.paperId}`,
+  };
 }
 
 /** OpenAlex relevance search with abstracts (10 credits per call). Used only by the repair step. */
@@ -162,21 +167,43 @@ function stripTags(s: string): string {
  */
 export async function withAbstract(net: Net, w: Work): Promise<Work> {
   if (w.abstract || !w.doi) return w;
-  const epmc = await net.json<EuropePmcSearch>(
-    `https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=${encodeURIComponent(`DOI:"${w.doi}"`)}&resultType=core&format=json&pageSize=1`,
-  );
-  const ep = epmc?.resultList?.result?.[0]?.abstractText;
-  if (ep && ep.length > 40) return { ...w, abstract: stripTags(ep), abstractSource: 'Europe PMC' };
-  const cr = await net.json<{ message: { abstract?: string } }>(`https://api.crossref.org/works/${encodeURIComponent(w.doi)}`);
-  const ca = cr?.message.abstract;
-  if (ca && ca.length > 40) return { ...w, abstract: stripTags(ca).replace(/^abstract\s*/i, ''), abstractSource: 'Crossref' };
-  try {
-    const s2 = await net.json<{ abstract?: string | null }>(
-      `https://api.semanticscholar.org/graph/v1/paper/DOI:${encodeURIComponent(w.doi)}?fields=abstract`,
-    );
-    if (s2?.abstract && s2.abstract.length > 40) return { ...w, abstract: s2.abstract, abstractSource: 'Semantic Scholar' };
-  } catch {
-    /* rate limited: leave without abstract */
+  const doi = w.doi;
+  const sources: [string, () => Promise<string | undefined>][] = [
+    [
+      'Europe PMC',
+      async () =>
+        (
+          await net.json<EuropePmcSearch>(
+            `https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=${encodeURIComponent(`DOI:"${doi}"`)}&resultType=core&format=json&pageSize=1`,
+            2,
+          )
+        )?.resultList?.result?.[0]?.abstractText,
+    ],
+    [
+      'Crossref',
+      async () =>
+        (await net.json<{ message: { abstract?: string } }>(`https://api.crossref.org/works/${encodeURIComponent(doi)}`, 2))?.message
+          .abstract,
+    ],
+    [
+      'Semantic Scholar',
+      async () =>
+        (
+          await net.json<{ abstract?: string | null }>(
+            `https://api.semanticscholar.org/graph/v1/paper/DOI:${encodeURIComponent(doi)}?fields=abstract`,
+            2,
+          )
+        )?.abstract ?? undefined,
+    ],
+  ];
+  for (const [name, get] of sources) {
+    try {
+      const text = await get();
+      if (text && text.length > 40)
+        return { ...w, abstract: stripTags(text).replace(/^abstract\s*/i, ''), abstractSource: name };
+    } catch {
+      /* this source is unavailable; try the next one */
+    }
   }
   return w;
 }

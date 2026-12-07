@@ -1,0 +1,40 @@
+{
+ "n": 200,
+ "results": {
+  "APA": {
+   "entries": 200,
+   "parsedEntries": 199,
+   "titleCorrect": 0.995,
+   "yearCorrect": 0.995,
+   "firstAuthorCorrect": 0.995
+  },
+  "APA (chatbot Markdown)": {
+   "entries": 200,
+   "parsedEntries": 200,
+   "titleCorrect": 1,
+   "yearCorrect": 1,
+   "firstAuthorCorrect": 0.995
+  },
+  "MLA": {
+   "entries": 200,
+   "parsedEntries": 199,
+   "titleCorrect": 0.995,
+   "yearCorrect": 0.995,
+   "firstAuthorCorrect": 0.995
+  },
+  "IEEE": {
+   "entries": 200,
+   "parsedEntries": 200,
+   "titleCorrect": 1,
+   "yearCorrect": 1,
+   "firstAuthorCorrect": 0.995
+  },
+  "Vancouver": {
+   "entries": 200,
+   "parsedEntries": 200,
+   "titleCorrect": 0.985,
+   "yearCorrect": 0.985,
+   "firstAuthorCorrect": 0.97
+  }
+ }
+}
