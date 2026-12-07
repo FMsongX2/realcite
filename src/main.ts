@@ -56,6 +56,11 @@ function showBudget(s: NetStatus) {
   }
   if (s.openalexRemaining === undefined) return;
   const searches = Math.floor(s.openalexRemaining / 10);
+  if (searches === 0) {
+    budgetEl.textContent =
+      'OpenAlex search budget for today is used up, so replacement search is paused. Reference and support checks still work. Add your own free OpenAlex key in settings, or use “Try the example”.';
+    return;
+  }
   budgetEl.textContent = `OpenAlex budget left today: about ${searches} searches (${s.requests} requests made, ${s.cacheHits} answered from cache).`;
 }
 
@@ -67,7 +72,7 @@ models.onProgress = ({ loaded, total }) => {
   modelProgressEl.hidden = false;
   modelProgressEl.max = total;
   modelProgressEl.value = Math.min(loaded, total);
-  modelStatusEl.textContent = `Downloading the language models (one time, a few minutes): ${Math.round(loaded / 1e6)} of ${Math.round(total / 1e6)} MB. Reference checks continue meanwhile.`;
+  modelStatusEl.textContent = `Downloading the language models (one time, about 3–4 minutes; later runs take about 2 minutes): ${Math.round(loaded / 1e6)} of ${Math.round(total / 1e6)} MB. Reference checks continue meanwhile.`;
 };
 
 let lastReport: Report | null = null;

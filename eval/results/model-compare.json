@@ -1,0 +1,87 @@
+{
+ "threshold": 0.7,
+ "pairs": 640,
+ "results": {
+  "Xenova/nli-deberta-v3-xsmall": {
+   "confusion": {
+    "NOINFO": {
+     "contradiction": 54,
+     "neither": 75,
+     "supported": 2
+    },
+    "SWAPPED": {
+     "contradiction": 139,
+     "neither": 160,
+     "supported": 1
+    },
+    "SUPPORT": {
+     "contradiction": 48,
+     "supported": 44,
+     "neither": 46
+    },
+    "CONTRADICT": {
+     "contradiction": 59,
+     "supported": 3,
+     "neither": 9
+    }
+   },
+   "supportedFound": "44/138",
+   "supportedPrecision": 0.88,
+   "swappedCalledContradiction": "139/300"
+  },
+  "Xenova/nli-deberta-v3-small": {
+   "confusion": {
+    "NOINFO": {
+     "contradiction": 58,
+     "neither": 68,
+     "supported": 5
+    },
+    "SWAPPED": {
+     "contradiction": 150,
+     "neither": 148,
+     "supported": 2
+    },
+    "SUPPORT": {
+     "contradiction": 51,
+     "supported": 51,
+     "neither": 36
+    },
+    "CONTRADICT": {
+     "contradiction": 55,
+     "neither": 14,
+     "supported": 2
+    }
+   },
+   "supportedFound": "51/138",
+   "supportedPrecision": 0.85,
+   "swappedCalledContradiction": "150/300"
+  },
+  "Xenova/DeBERTa-v3-base-mnli-fever-anli": {
+   "confusion": {
+    "NOINFO": {
+     "contradiction": 38,
+     "neither": 90,
+     "supported": 3
+    },
+    "SWAPPED": {
+     "contradiction": 47,
+     "neither": 251,
+     "supported": 2
+    },
+    "SUPPORT": {
+     "contradiction": 28,
+     "neither": 49,
+     "supported": 61
+    },
+    "CONTRADICT": {
+     "contradiction": 55,
+     "neither": 13,
+     "supported": 3
+    }
+   },
+   "supportedFound": "61/138",
+   "supportedPrecision": 0.8840579710144928,
+   "swappedCalledContradiction": "47/300"
+  }
+ }
+}

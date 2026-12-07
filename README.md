@@ -1,6 +1,6 @@
 # RealCite — turn ghost citations into real ones
 
-**Live demo:** https://fmsongx2.github.io/realcite/ · **Video (1:27):** https://youtu.be/A6mrmU6xAFI · **Evaluation:** [EVALUATION.md](EVALUATION.md) · Built for [AI OpenBuild 2026](https://ai-openbuild.devpost.com/)
+**Live demo:** https://fmsongx2.github.io/realcite/ · **Video (1:27):** https://youtu.be/dTC7XcZfVzo · **Evaluation:** [EVALUATION.md](EVALUATION.md) · Built for [AI OpenBuild 2026](https://ai-openbuild.devpost.com/)
 
 Chatbots invent references, and even real references are often cited for claims the paper never makes. RealCite takes a paragraph and its reference list and answers three questions for every citation:
 
@@ -38,13 +38,13 @@ flowchart LR
 
 ### Model choice
 
-The NLI model was chosen before building the UI by running three browser-ready models on the same 640 SciFact claim–abstract pairs (Node, same transformers.js runtime, best single abstract sentence, entailment threshold 0.7):
+The NLI model was chosen before building the UI by running three browser-ready models on the same 640 SciFact claim–abstract pairs (Node, same transformers.js runtime, best single abstract sentence, entailment threshold 0.7; reproduce with `node eval/model-compare.ts`):
 
 | Model (int8 ONNX) | Download | Supporting abstracts found | Precision of "supported" | Unrelated (swapped) abstracts labelled "contradiction" |
 |---|---|---|---|---|
 | nli-deberta-v3-xsmall | 87 MB | 32% (44/138) | 88% | 46% (139/300) |
-| nli-deberta-v3-small | 142 MB | 36% (49/138) | 84% | 50% (151/300) |
-| **DeBERTa-v3-base-mnli-fever-anli** | 244 MB | **43% (59/138)** | **88%** | **16% (47/300)** |
+| nli-deberta-v3-small | 142 MB | 37% (51/138) | 85% | 50% (150/300) |
+| **DeBERTa-v3-base-mnli-fever-anli** | 244 MB | **44% (61/138)** | **88%** | **16% (47/300)** |
 
 The base model trained on MNLI, FEVER and ANLI finds more support at the same precision and produces three times fewer spurious contradictions. The app then adds sentence-pair windows and an embedding relevance check; the final numbers from the app's own code are in [EVALUATION.md](EVALUATION.md) (86% precision, 50–59% recall, no swapped abstract accepted as support).
 

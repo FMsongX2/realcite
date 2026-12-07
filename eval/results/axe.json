@@ -1,8 +1,38 @@
 {
  "tool": "axe-core 4.10.2",
  "date": "2026-12-07",
- "page": "local build, example results loaded, dark color scheme, 1280px",
- "violations": [],
- "passes": 42,
- "fixed_before_this_run": ["heading-order (h5 under h3 in repair box)"]
+ "page": "https://fmsongx2.github.io/realcite/ (main 9cb5d38) with the example results loaded",
+ "runs": [
+  {
+   "viewport_px": 1280,
+   "color_scheme": "light",
+   "horizontal_scroll": false,
+   "violations": [],
+   "passes": 42
+  },
+  {
+   "viewport_px": 1280,
+   "color_scheme": "dark",
+   "horizontal_scroll": false,
+   "violations": [],
+   "passes": 42
+  },
+  {
+   "viewport_px": 390,
+   "color_scheme": "light",
+   "horizontal_scroll": false,
+   "violations": [],
+   "passes": 42
+  },
+  {
+   "viewport_px": 390,
+   "color_scheme": "dark",
+   "horizontal_scroll": false,
+   "violations": [],
+   "passes": 42
+  }
+ ],
+ "fixed_before_these_runs": [
+  "heading-order (h5 under h3 in the repair box)"
+ ]
 }

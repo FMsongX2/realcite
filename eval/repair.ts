@@ -1,18 +1,21 @@
 // Repair-step evaluation: treat SciFact dev claims that have a supporting abstract as sentences whose
 // citation was fabricated, and measure how often the repair step finds a real paper it verifies as support.
 // Each suggestion is written out with its evidence sentence for manual review (eval/results/repair-review.md).
-// Usage: node eval/repair.ts [n=40]   (needs eval/data/scifact from eval/scifact.ts; uses ~10 OpenAlex credits per claim)
+// Usage: node eval/repair.ts [n=30] [split=dev]   (needs eval/data/scifact from eval/scifact.ts; ~10 OpenAlex credits per claim)
+// dev was used to choose the 0.9 threshold; train claims are a held-out check.
 import fs from 'node:fs';
 import { loadModels } from '../src/core/hf-models.ts';
 import { Net } from '../src/core/net.ts';
 import { findReplacements } from '../src/core/repair.ts';
 import { fileStore } from './node-store.ts';
 
-const n = Number(process.argv[2] ?? 40);
+const n = Number(process.argv[2] ?? 30);
+const split = process.argv[3] ?? 'dev';
+const suffix = split === 'dev' ? '' : `-${split}`;
 const dir = new URL('./data/scifact/data/', import.meta.url).pathname;
 interface Claim { id: number; claim: string; evidence?: Record<string, { label: string }[]> }
 const claims = fs
-  .readFileSync(`${dir}claims_dev.jsonl`, 'utf8')
+  .readFileSync(`${dir}claims_${split}.jsonl`, 'utf8')
   .trim()
   .split('\n')
   .map((l) => JSON.parse(l) as Claim)
@@ -36,9 +39,9 @@ store.flush();
 const found = rows.filter((r) => r.verified.length).length;
 const summary = { claims: rows.length, withVerifiedReplacement: found, rate: found / rows.length, openalexRemaining: net.status.openalexRemaining };
 console.log(JSON.stringify(summary, null, 1));
-fs.writeFileSync(new URL('./results/repair-scifact.json', import.meta.url), JSON.stringify({ summary, rows }, null, 1));
+fs.writeFileSync(new URL(`./results/repair-scifact${suffix}.json`, import.meta.url), JSON.stringify({ summary, rows }, null, 1));
 const md = rows
   .filter((r) => r.verified.length)
   .map((r, i) => `### ${i + 1}. ${r.claim}\n\n- Top suggestion: ${r.verified[0].title}${r.verified[0].doi ? ` (https://doi.org/${r.verified[0].doi})` : ''}\n- Entailment: ${r.verified[0].score}\n- Evidence: ${r.verified[0].evidence}\n- Manual check: \n`)
   .join('\n');
-fs.writeFileSync(new URL('./results/repair-review.md', import.meta.url), `# Repair suggestions for manual review\n\n${md}`);
+fs.writeFileSync(new URL(`./results/repair-review${suffix}.md`, import.meta.url), `# Repair suggestions for manual review\n\n${md}`);

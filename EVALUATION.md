@@ -75,6 +75,18 @@ Every number below comes from running the scripts in `eval/` with the same TypeS
 - "Contradicted" precision: 51.5% (50/97; 95% CI 41.7%–61.2%)
 - Node CPU time: 500 ms per claim–abstract pair
 
+### Model choice (NLI models compared on the same pairs)
+
+SciFact dev, 640 claim–abstract pairs; best single abstract sentence; "supported" if max entailment ≥ 0.7 and ≥ max contradiction. Script: `eval/model-compare.ts`.
+
+| Model | Supporting abstracts found | Precision of "supported" | Swapped (unrelated) abstracts labelled "contradiction" |
+|---|---|---|---|
+| Xenova/nli-deberta-v3-xsmall | 31.9% (44/138; 95% CI 24.7%–40.1%) | 88.0% | 139/300 |
+| Xenova/nli-deberta-v3-small | 37.0% (51/138; 95% CI 29.4%–45.3%) | 85.0% | 150/300 |
+| Xenova/DeBERTa-v3-base-mnli-fever-anli | 44.2% (61/138; 95% CI 36.2%–52.5%) | 88.4% | 47/300 |
+
+<p>Table 5. NLI model comparison used to choose the model</p>
+
 ### Parser on the formats students paste (offline)
 
 200 real references (HALLMARK valid entries) rendered in each style and pasted as one list.
@@ -94,6 +106,8 @@ Every number below comes from running the scripts in `eval/` with the same TypeS
 - Claims whose citation is treated as fabricated: 30 SciFact dev claims that have a supporting abstract.
 - A verified replacement was found for 36.7% (11/30; 95% CI 21.9%–54.5%).
 - Manual review of the top suggestion (builder read each evidence sentence): 9 support, 1 partly, 1 do not, i.e. 81.8% (9/11; 95% CI 52.3%–94.9%) clearly supportive. Details: [eval/results/repair-review.md](eval/results/repair-review.md).
+
+- Held out (first 30 SciFact train claims with a supporting abstract, threshold fixed beforehand): verified replacement for 50.0% (15/30; 95% CI 33.2%–66.8%); by hand 10 support, 4 partly, 1 do not, i.e. 66.7% (10/15; 95% CI 41.7%–84.8%) clearly supportive. Details: [eval/results/repair-review-train.md](eval/results/repair-review-train.md).
 
 <!-- tables:end -->
 
@@ -138,9 +152,9 @@ The HALLMARK numbers did not move (Table 1, last row), because that benchmark us
 
 ## Browser check
 
-- The example in `src/example.ts` was run live in a desktop browser (Orca/Chromium, WebAssembly). The verdicts matched the Node run in `src/example-report.json` sentence by sentence.
+- The example in `src/example.ts` was run live in a desktop browser (Orca/Chromium, WebAssembly). The verdicts matched the Node run in `src/example-report.json` sentence by sentence; entailment scores differed by a few percentage points (for example 100% vs 99%), which did not change any verdict.
 - First run including the one-time download of about 270 MB of models: 184 s on a local build and 232 s on the deployed GitHub Pages site, both on the development machine while other evaluation jobs were using the CPU. A second run with the models cached took 120 s for the 5-sentence example (inference is single-threaded WebAssembly; GitHub Pages does not send the headers that multi-threading needs, and a service-worker workaround stalled model loading in our test, so it was not shipped).
-- Accessibility: axe-core 4.10.2 reported no violations on the results page (`eval/results/axe.json`); all controls are reachable by keyboard with a visible focus ring; the layout has no horizontal scroll at 375 px.
+- Accessibility: axe-core 4.10.2 reported no violations on the deployed results page at 1280 px and 390 px, in light and dark color schemes (`eval/results/axe.json`); all controls are reachable by keyboard with a visible focus ring; no horizontal scroll at 375 px (local build) or 390 px (deployed).
 
 ## Limits of this evaluation
 

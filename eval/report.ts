@@ -92,6 +92,20 @@ for (const [name, file] of [
   lines.push(`- Node CPU time: ${summary.msPerPair} ms per claim–abstract pair\n`);
 }
 
+if (fs.existsSync(new URL('./results/model-compare.json', import.meta.url))) {
+  const mc = R('model-compare.json') as { threshold: number; pairs: number; results: Record<string, { confusion: Record<string, Record<string, number>>; supportedPrecision: number }> };
+  lines.push('### Model choice (NLI models compared on the same pairs)\n');
+  lines.push(`SciFact dev, ${mc.pairs} claim–abstract pairs; best single abstract sentence; "supported" if max entailment ≥ ${mc.threshold} and ≥ max contradiction. Script: \`eval/model-compare.ts\`.\n`);
+  lines.push('| Model | Supporting abstracts found | Precision of "supported" | Swapped (unrelated) abstracts labelled "contradiction" |');
+  lines.push('|---|---|---|---|');
+  for (const [id, r] of Object.entries(mc.results)) {
+    const sup = r.confusion.SUPPORT;
+    const total = Object.values(sup).reduce((a, b) => a + b, 0);
+    lines.push(`| ${id} | ${wilson(sup.supported ?? 0, total)} | ${pct(r.supportedPrecision)} | ${(r.confusion.SWAPPED.contradiction ?? 0)}/300 |`);
+  }
+  lines.push('\n<p>Table 5. NLI model comparison used to choose the model</p>\n');
+}
+
 const pf = R('parse-formats.json') as { n: number; results: Record<string, { parsedEntries: number; titleCorrect: number; yearCorrect: number; firstAuthorCorrect: number }> };
 lines.push('### Parser on the formats students paste (offline)\n');
 lines.push(`${pf.n} real references (HALLMARK valid entries) rendered in each style and pasted as one list.\n`);
@@ -109,6 +123,15 @@ lines.push('### Repair step\n');
 lines.push(`- Claims whose citation is treated as fabricated: ${rep.summary.claims} SciFact dev claims that have a supporting abstract.`);
 lines.push(`- A verified replacement was found for ${wilson(rep.summary.withVerifiedReplacement, rep.summary.claims)}.`);
 lines.push(`- Manual review of the top suggestion (builder read each evidence sentence): ${supports} support, ${partly} partly, ${nots} do not, i.e. ${wilson(supports, supports + partly + nots)} clearly supportive. Details: [eval/results/repair-review.md](eval/results/repair-review.md).\n`);
+
+if (fs.existsSync(new URL('./results/repair-scifact-train.json', import.meta.url))) {
+  const rt = R('repair-scifact-train.json') as { summary: { claims: number; withVerifiedReplacement: number } };
+  const rv = fs.readFileSync(new URL('./results/repair-review-train.md', import.meta.url), 'utf8');
+  const sp = (rv.match(/Manual check: Supports/g) ?? []).length;
+  const pa = (rv.match(/Manual check: Partly/g) ?? []).length;
+  const no = (rv.match(/Manual check: Does not support/g) ?? []).length;
+  lines.push(`- Held out (first ${rt.summary.claims} SciFact train claims with a supporting abstract, threshold fixed beforehand): verified replacement for ${wilson(rt.summary.withVerifiedReplacement, rt.summary.claims)}; by hand ${sp} support, ${pa} partly, ${no} do not, i.e. ${wilson(sp, sp + pa + no)} clearly supportive. Details: [eval/results/repair-review-train.md](eval/results/repair-review-train.md).\n`);
+}
 
 const out = new URL('../EVALUATION.md', import.meta.url);
 const doc = fs.readFileSync(out, 'utf8');
